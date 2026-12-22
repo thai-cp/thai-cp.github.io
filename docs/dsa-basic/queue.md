@@ -264,7 +264,3 @@ dq.pop_front();    // 1
 ## โจทย์
 
 - [Josephus Problem I](https://cses.fi/problemset/task/2162)
-
-## ที่มา
-
-widget และหัวข้อ Deque มาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (คัดมาบางส่วนและจัดรูปแบบใหม่)

@@ -98,7 +98,3 @@ priority_queue<int, vector<int>, greater<int>> minHeap;
 
 - [Room Allocation](https://cses.fi/problemset/task/1164)
 - [Machine](https://programming.in.th/tasks/1021)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Heap](https://tossatree.com/cp-website/2008_heap.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

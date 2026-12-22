@@ -138,7 +138,3 @@ greedy แตะขีดจำกัดแล้ว จึงไม่มีใ
 - [CF 1486D: Max Median](https://codeforces.com/contest/1486/problem/D)
 - [CF 1360D: Buying Shovels](https://codeforces.com/problemset/problem/1360/D)
 - [Candy](https://leetcode.com/problems/candy/)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Greedy](https://tossatree.com/cp-website/3000_greedy-algorithm.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

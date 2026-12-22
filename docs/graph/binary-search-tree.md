@@ -99,7 +99,3 @@ int main() {
 - [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
 - [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
 - [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Binary Search Tree](https://tossatree.com/cp-website/2003_binary-search-tree.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

@@ -245,9 +245,6 @@ bool valid(const string& s) {
 - [สามวงเล็บ (threeparen)](https://programming.in.th/tasks/1121)
 - [เติมวงเล็บ](https://programming.in.th/tasks/1169)
 - [มาซู่ (mazu)](https://programming.in.th/tasks/1069)
-
-**ฝึกเพิ่ม**
-
 - [Nearest Smaller Values](https://cses.fi/problemset/task/1645)
 - [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
 - [Min Stack](https://leetcode.com/problems/min-stack/)
@@ -255,7 +252,3 @@ bool valid(const string& s) {
 - [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
 - [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 - [CF 5C: Longest Regular Bracket Sequence](https://codeforces.com/problemset/problem/5/C)
-
-## ที่มา
-
-widget และหัวข้อการประยุกต์ใช้ มาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (คัดมาบางส่วนและจัดรูปแบบใหม่)

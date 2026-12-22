@@ -275,8 +275,6 @@ int main() {
 
 ## โจทย์ฝึกฝน (Practice Problems)
 
-**ฝึกเพิ่ม**
-
 - [Factory Machines](https://cses.fi/problemset/task/1620)
 - [Array Division](https://cses.fi/problemset/task/1085)
 - [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)

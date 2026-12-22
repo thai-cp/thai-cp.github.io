@@ -83,7 +83,3 @@ cout << tail.size();
 - [CF 10D: LCIS](https://codeforces.com/problemset/problem/10/D)
 - [EDPC Q: Flowers](https://atcoder.jp/contests/dp/tasks/dp_q)
 - [ABC360 G: Suitable Edit for LIS](https://atcoder.jp/contests/abc360/tasks/abc360_g)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Dynamic Programming](https://tossatree.com/cp-website/3003_dynamic-programming.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

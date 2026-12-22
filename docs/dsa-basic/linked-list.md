@@ -147,8 +147,6 @@ Linked list คือ ระบบการจัดเก็บข้อมู�
 
 ## โจทย์ฝึกฝน (Practice Problems)
 
-**ฝึกเพิ่ม**
-
 - [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
 - [Delete the Middle Node](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/)
 - [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)

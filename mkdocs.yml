@@ -14,6 +14,7 @@ nav:
       - อะไรคือ Competitive Programming?: general/intro-cp.md
       - สอวน. คอมพิวเตอร์: general/posn.md
       - แหล่งเรียนรู้: general/resources.md
+      - ที่มาและสัญญาอนุญาต: credits.md
   - การเขียนโปรแกรมเบื้องต้น:
       - บทนำ: beginner/general/intro.md
       - วิธีการรันโปรแกรม: beginner/general/run-code.md

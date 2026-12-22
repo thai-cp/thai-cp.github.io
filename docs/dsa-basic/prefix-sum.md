@@ -85,8 +85,6 @@ int main() {
 
 ## โจทย์เพิ่มเติม
 
-**ฝึกเพิ่ม**
-
 - [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
 - [Forest Queries (2 มิติ)](https://cses.fi/problemset/task/1652)
 - [CF 295A: Greg and Array (difference array)](https://codeforces.com/problemset/problem/295/A)

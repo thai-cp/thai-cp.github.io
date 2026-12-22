@@ -343,14 +343,13 @@ Time Complexity : $\mathcal{O}(n + m)$
 
 ## โจทย์
 
-**ฝึกเพิ่ม**
 
-- [Counting Rooms](https://cses.fi/problemset/task/1192)
-- [Labyrinth](https://cses.fi/problemset/task/1193)
-- [Building Roads](https://cses.fi/problemset/task/1666)
-- [Message Route](https://cses.fi/problemset/task/1667)
-- [Building Teams](https://cses.fi/problemset/task/1668)
-- [Round Trip](https://cses.fi/problemset/task/1669)
-- [Monsters](https://cses.fi/problemset/task/1194)
-- [Course Schedule](https://cses.fi/problemset/task/1679)
-- [EDPC G: Longest Path (DP บน DAG)](https://atcoder.jp/contests/dp/tasks/dp_g)
+* [Counting Rooms](https://cses.fi/problemset/task/1192)
+* [Labyrinth](https://cses.fi/problemset/task/1193)
+* [Building Roads](https://cses.fi/problemset/task/1666)
+* [Message Route](https://cses.fi/problemset/task/1667)
+* [Building Teams](https://cses.fi/problemset/task/1668)
+* [Round Trip](https://cses.fi/problemset/task/1669)
+* [Monsters](https://cses.fi/problemset/task/1194)
+* [Course Schedule](https://cses.fi/problemset/task/1679)
+* [EDPC G: Longest Path (DP บน DAG)](https://atcoder.jp/contests/dp/tasks/dp_g)

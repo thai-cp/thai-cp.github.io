@@ -162,7 +162,3 @@ int factorial(int n) { return n * factorial(n - 1); }  // ไม่มี base c
 - [Apple Division](https://cses.fi/problemset/task/1623)
 - [Domino (TOI6)](https://programming.in.th/tasks/toi6_domino)
 - [Sport (TOI8)](https://programming.in.th/tasks/toi8_sport)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Recursion](https://tossatree.com/cp-website/1004_recursion.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

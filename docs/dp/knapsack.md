@@ -64,7 +64,3 @@ cout << dp[n][W];
 - [NOI 2018 Knapsack](https://oj.uz/problem/view/NOI18_knapsack)
 - [Book Shop](https://cses.fi/problemset/task/1158)
 - [Money Sums](https://cses.fi/problemset/task/1745)
-
-## ที่มา
-
-แนวคิด 0/1 knapsack มาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Dynamic Programming ขั้นสูง](https://tossatree.com/cp-website/4000_dp.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

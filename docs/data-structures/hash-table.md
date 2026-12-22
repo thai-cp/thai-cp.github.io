@@ -111,7 +111,3 @@ seen.insert(42);
 
 - [Sum of Two Values](https://cses.fi/problemset/task/1640)
 - [Playlist](https://cses.fi/problemset/task/1141)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Hash Table](https://tossatree.com/cp-website/2011_hash-table.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

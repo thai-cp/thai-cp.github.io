@@ -179,9 +179,6 @@ DP แบบอื่น ๆ ใช้สี่ขั้นตอนเดีย
 - [Grid Paths I](https://cses.fi/problemset/task/1638)
 - [Nugget Number](https://programming.in.th/tasks/1003)
 - [Go to School (TOI10)](https://programming.in.th/tasks/toi10_goschool)
-
-**ฝึกเพิ่ม**
-
 - [EDPC A: Frog 1](https://atcoder.jp/contests/dp/tasks/dp_a)
 - [EDPC B: Frog 2](https://atcoder.jp/contests/dp/tasks/dp_b)
 - [EDPC C: Vacation](https://atcoder.jp/contests/dp/tasks/dp_c)
@@ -197,7 +194,3 @@ DP แบบอื่น ๆ ใช้สี่ขั้นตอนเดีย
 - [EDPC K: Stones](https://atcoder.jp/contests/dp/tasks/dp_k)
 - [Counting Towers](https://cses.fi/problemset/task/2413)
 - [Counting Numbers](https://cses.fi/problemset/task/2220)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Dynamic Programming](https://tossatree.com/cp-website/3003_dynamic-programming.html) และหัวข้อ Grid paths จาก[บท Dynamic Programming ขั้นสูง](https://tossatree.com/cp-website/4000_dp.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (จัดรูปแบบใหม่ เพิ่มลิงก์และโจทย์จาก programming.in.th)

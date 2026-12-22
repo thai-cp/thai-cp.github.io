@@ -68,7 +68,3 @@ cout << dp[0][n - 1];
 - [CF 607B: Zuma](https://codeforces.com/problemset/problem/607/B)
 - [Empty String](https://cses.fi/problemset/task/1080)
 - [CF 149D: Coloring Brackets](https://codeforces.com/problemset/problem/149/D)
-
-## ที่มา
-
-แนวคิดหลักมาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Dynamic Programming ขั้นสูง](https://tossatree.com/cp-website/4000_dp.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (จัดรูปแบบใหม่) ส่วนหัวข้ออื่นเขียนโดย Pasit Sangprachathanarak

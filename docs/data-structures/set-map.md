@@ -112,7 +112,3 @@ cout << best << ' ' << freq[best];  // a 3
 - [Josephus Problem II (ordered set)](https://cses.fi/problemset/task/2163)
 - [Sliding Window Median](https://cses.fi/problemset/task/1076)
 - [CF 1041C: Coffee Break](https://codeforces.com/problemset/problem/1041/C)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Set & Map](https://tossatree.com/cp-website/2007_set-map.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)

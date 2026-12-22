@@ -86,7 +86,3 @@ pq.push({first, second});
 - [Flight Discount (Dijkstra)](https://cses.fi/problemset/task/1195)
 - [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
 - [IPO](https://leetcode.com/problems/ipo/)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Priority Queue](https://tossatree.com/cp-website/2006_priority-queue.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (จัดรูปแบบใหม่ เพิ่มลิงก์และโจทย์จาก programming.in.th)

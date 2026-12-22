@@ -126,7 +126,3 @@ int height(Node* t) {  // ความสูง (tree ว่าง = -1, node �
 - [CF 580C: Kefa and Park](https://codeforces.com/problemset/problem/580/C)
 - [EDPC P: Independent Set](https://atcoder.jp/contests/dp/tasks/dp_p)
 - [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
-
-## ที่มา
-
-เนื้อหาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Binary Tree](https://tossatree.com/cp-website/2004_binary-tree.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
