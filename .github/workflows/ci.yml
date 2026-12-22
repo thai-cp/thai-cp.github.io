@@ -1,77 +1,77 @@
 name: ci
 on:
   push:
-    branches:
-      - master
-      - main
-      - dev
+    branches: [main, dev]
   pull_request:
 permissions:
-  contents: write
+  contents: read
+# superseded PR runs are cancelled; a deploy in progress is never interrupted
 concurrency:
-  group: docs-deploy-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: ${{ github.workspace }}
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
+    - uses: actions/setup-python@v7
       with:
-        fetch-depth: 0
-    - name: Configure Git Credentials
-      if: github.event_name == 'push'
-      run: |
-        git config user.name github-actions[bot]
-        git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-    - uses: actions/setup-python@v6
-      with:
-        python-version: "3.12"
+        python-version: "3.15"
         cache: pip
-    - run: echo "PYTHONPATH=$PWD" >> $GITHUB_ENV
     - run: pip install -r requirements.txt
+    - name: Lint
+      run: pipx run ruff check .
     - name: Test extensions and published solutions
       run: python -m unittest discover -s tests
     - name: Build docs
       env:
         SITE_URL: ${{ github.ref == 'refs/heads/dev' && 'https://thai-cp.github.io/dev/' || 'https://thai-cp.github.io/' }}
       run: zensical build --clean --strict
-    - name: Checkout gh-pages
+    - uses: actions/upload-artifact@v7
       if: github.event_name == 'push'
+      with:
+        name: site
+        path: site
+        retention-days: 1
+
+  # main is published at the root of gh-pages, dev under /dev/
+  deploy:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v7
+      with:
+        ref: gh-pages
+    - uses: actions/download-artifact@v8
+      with:
+        name: site
+        path: ${{ runner.temp }}/site
+    - name: Publish to gh-pages
+      env:
+        SITE: ${{ runner.temp }}/site
       run: |
-        git fetch origin gh-pages || true
-        mkdir deploy
-        cd deploy
-        git init
-        git config --global user.name "github-actions[bot]"
-        git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-        git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
-        git fetch origin gh-pages
-        if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
-          git checkout -B gh-pages origin/gh-pages
+        if [ "$GITHUB_REF_NAME" = main ]; then
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name dev -exec rm -rf {} +
+          cp -r "$SITE/." .
         else
-          git checkout --orphan gh-pages
+          rm -rf dev
+          cp -r "$SITE" dev
         fi
-    - name: Deploy main
-      if: github.ref == 'refs/heads/main'
-      run: |
-        cd deploy
-        find . -mindepth 1 -maxdepth 1 ! -name .git ! -name dev -exec rm -rf {} +
-        cp -r ../site/* .
         touch .nojekyll
-        git add .
-        git commit -m "Deploy main (${GITHUB_SHA})" || true
-        git pull --rebase origin gh-pages
-        git push origin gh-pages
-    - name: Deploy dev
-      if: github.ref == 'refs/heads/dev'
-      run: |
-        cd deploy
-        rm -rf dev
-        mkdir -p dev
-        cp -r ../site/* dev/
-        touch .nojekyll
-        git add dev
-        git add .nojekyll
-        git commit -m "Deploy dev (${GITHUB_SHA})" || true
+        git add -A
+        if git diff --cached --quiet; then
+          echo "Nothing to deploy"
+          exit 0
+        fi
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git commit -m "Deploy $GITHUB_REF_NAME ($GITHUB_SHA)"
         git pull --rebase origin gh-pages
         git push origin gh-pages
