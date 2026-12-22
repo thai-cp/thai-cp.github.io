@@ -1,5 +1,6 @@
 import re
 import yaml
+from html import escape
 import os
 from pathlib import Path
 from markdown.extensions import Extension as MDXExtension
@@ -57,7 +58,8 @@ class ProblemAllPreprocessor(MDXPreprocessor):
                 continue
 
             file_path = self.problems_dir / f"{pid}.md"
-            title, source, difficulty, link = pid, None, "?", None
+            title, source, difficulty, link = pid, None, "Not rated", None
+            tags = []
 
             if file_path.exists():
                 try:
@@ -79,8 +81,9 @@ class ProblemAllPreprocessor(MDXPreprocessor):
 
                     title = meta.get("title", pid) or pid
                     source = meta.get("source")
-                    difficulty = meta.get("difficulty", "?") or "?"
+                    difficulty = meta.get("difficulty") or "Not rated"
                     link = meta.get("link")
+                    tags = meta.get("tags") or []
 
             problems.append(
                 {
@@ -89,33 +92,38 @@ class ProblemAllPreprocessor(MDXPreprocessor):
                     "source": source,
                     "difficulty": difficulty,
                     "link": link,
+                    "tags": tags,
                 }
             )
 
         problems.sort(key=lambda x: natural_sort_key(x["pid"]))
 
         for p in problems:
-            pid = p["pid"]
-            title = p["title"]
-            source = p["source"]
-            difficulty = p["difficulty"]
+            source = str(p["source"] or "Other")
+            data = {
+                "difficulty": str(p["difficulty"]),
+                "source": source,
+                "tags": "|".join(str(t) for t in p["tags"]),
+            }
+            attrs = " ".join(f'data-{k}="{escape(v)}"' for k, v in data.items())
+            title = f"<strong>{escape(str(p['title']))}</strong>"
             link = p["link"]
+            if link:
+                # this list only appears on problems/, one folder below the root
+                href = f"..{link}" if link.startswith("/") else link
+                title = f'<a href="{escape(href)}" target="_blank" rel="noopener noreferrer">{title}</a>'
             rows.append(
-                f'-   <a href="{link}" target="_blank" rel="noopener noreferrer">**{title}**</a>'
-                if link
-                else title
-            )
-            rows.append("    ---")
-            rows.append(f"    **Source**: {source}")
-            rows.append(f"    **Difficulty**: {difficulty}")
-            rows.append(
-                f'    <a href="/problems/{pid}/" target="_blank" rel="noopener noreferrer">**View Solution** :material-open-in-new:</a>'
+                f"<li {attrs}><p>{title}</p><hr>"
+                f"<p><strong>Source</strong>: {escape(source)}<br>"
+                f"<strong>Difficulty</strong>: {escape(data['difficulty'])}<br>"
+                f'<a href="{escape(p["pid"])}/" target="_blank" rel="noopener noreferrer"><strong>View Solution</strong></a></p></li>'
             )
 
-        table = '<div class="grid cards" markdown>'
-        table += "\n\n".join(rows)
-        table += "\n\n</div>"
-        return table
+        return (
+            '<div class="grid cards" id="problem-list">\n<ul>\n'
+            + "\n".join(rows)
+            + "\n</ul>\n</div>"
+        )
 
 
 def makeExtension(**kwargs):

@@ -65,11 +65,11 @@ class ProblemTagPreprocessor(MDXPreprocessor):
                     link = meta.get("link")
 
             problem_cell = (
-                f'<a href="{link}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                f"[{title}]({link}){{target=_blank}}"
                 if link
                 else title
             )
-            solution_cell = f'<a href="/problems/{pid}/" target="_blank" rel="noopener noreferrer">View</a>'
+            solution_cell = f"[View](/problems/{pid}.md){{target=_blank}}"
 
             rows.append(
                 f"| {problem_cell} | {source} | {difficulty} | {solution_cell} |"

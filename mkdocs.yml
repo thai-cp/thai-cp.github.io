@@ -1,5 +1,10 @@
 site_name: Thailand Competitive Programming Wiki
-site_url: https://thai-cp.github.io/dev/
+site_url: !ENV [SITE_URL, "https://thai-cp.github.io/"]
+
+# lets the custom tags link from the docs root, so links survive under /dev/
+validation:
+  links:
+    absolute_links: relative_to_docs
 
 nav:
   - Home: index.md
@@ -138,6 +143,7 @@ extra_css:
   - css/custom.css
 
 extra_javascript:
+  - js/problem-filter.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 extra:

@@ -72,7 +72,7 @@ class ProblemInfoPreprocessor(MDXPreprocessor):
         rows.append('!!! note ""')
         if link:
             rows.append(
-                f'    <a href="{link}" target="_blank" rel="noopener noreferrer">**View Problem Statement** :material-open-in-new:</a>\n'
+                f"    [**View Problem Statement** :material-open-in-new:]({link}){{target=_blank}}\n"
             )
         if source_display:
             rows.append(f"    **Source**: {source_display}\n")
