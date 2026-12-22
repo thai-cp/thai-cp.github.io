@@ -59,7 +59,7 @@ level:
     ```cpp
     // นำข้อมูลออกจาก Queue
     void pop(queue &q) {
-        if (stack == nullptr) return;
+        if (q.front == nullptr) return;
         node* temp = q.front;
         q.front = q.front->next;
         if (q.front == nullptr) q.back = nullptr;
@@ -163,7 +163,9 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
 
     ```cpp
     #include <queue>
-    
+
+    using namespace std;
+
     int main() {
         queue<int> q;
     }

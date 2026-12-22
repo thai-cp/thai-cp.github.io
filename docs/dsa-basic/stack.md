@@ -123,7 +123,7 @@ level:
         push(stack, 30);
 
         cout << "Stack top: " << top(stack) << endl;
-        cout << "Popped: " << pop(stack) << endl;
+        pop(stack);
         cout << "Stack top after pop: " << top(stack) << endl;
     }
     ```
@@ -138,7 +138,9 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
 
     ```cpp
     #include <stack>
-    
+
+    using namespace std;
+
     int main() {
         stack<int> st;
     }

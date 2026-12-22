@@ -346,6 +346,8 @@ factorial(5)
     ```cpp
     #include <iostream>
 
+    using namespace std;
+
     int factorial(int n) {
         return n * factorial(n - 1);
     }

@@ -1,5 +1,5 @@
 ---
-title: Graph Representaion
+title: Graph Representation
 author: Thanabadee Thara-ngoen (Mingyuanz)
 level:
 ---

@@ -71,9 +71,11 @@ for (initialization; condition; update) {
 ```cpp
 #include <iostream>
 
+using namespace std;
+
 int main() {
     int x, fac = 1;
-    cin >> x // รับค่า x
+    cin >> x; // รับค่า x
     for (int i = 1; i <= x; i++) { // ลูปตั้งแต่ 1 ถึง x
         fac *= i; // คูณค่า i เข้าไปในคำตอบ
     }

@@ -43,6 +43,8 @@ for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
     ```cpp
     #include <iostream>
 
+    using namespace std;
+
     int main() {
         int n;
         cin >> n;

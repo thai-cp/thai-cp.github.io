@@ -43,7 +43,7 @@ int age = 20; // ค่าของตัวแปรชื่อ age เป็�
 
     เพื่อเป็นตัวอย่าง สามารถรันโค้ดดังต่อไปนี้
 
-    ```c
+    ```cpp
     #include <iostream>
     #include <iomanip>
 

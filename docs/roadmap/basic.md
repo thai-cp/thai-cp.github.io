@@ -13,28 +13,6 @@ title: พื้นฐาน (Basic)
 - [บทนำ](../beginner/general/intro.md)
 - [วิธีการรันโปรแกรม](../beginner/general/run-code.md)
 
-<!-- ### การเขียนโปรแกรมภาษา C
-
-(สามารถอ่านหรือไม่อ่านก็ได้ แต่ควรอ่าน หากศูนย์บังคับให้ใช้ C)
-
-- [Hello, World!](../beginner/c/hello-world.md)
-- [ตัวแปร ชนิดข้อมูล และตัวดำเนินการ](../beginner/c/variable.md)
-- [การส่งออกและนำเข้าข้อมูล](../beginner/c/input-output.md)
-- [คำสั่ง if - else](../beginner/c/if-else.md)
-- [คำสั่งวนซ้ำ (For Loop)](../beginner/c/for-loop.md)
-- [ตัวแปรชุด และสายอักขระ](../beginner/c/array.md)
-- [ฟังก์ชัน](../beginner/c/function.md) -->
-
-<!-- ### การเขียนโปรแกรมภาษา C++
-- [Hello, World!](../beginner/cpp/hello-world.md)
-- [ตัวแปร ชนิดข้อมูล และตัวดำเนินการ](../beginner/cpp/variable.md)
-- [การส่งออกและนำเข้าข้อมูล](../beginner/cpp/input-output.md)
-- [คำสั่ง if - else](../beginner/cpp/if-else.md)
-- [คำสั่งวนซ้ำ (For Loop)](../beginner/cpp/for-loop.md)
-- [ตัวแปรชุด และสายอักขระ](../beginner/cpp/array.md)
-- [ฟังก์ชัน](../beginner/cpp/function.md)
-- [STL](../beginner/cpp/stl.md) -->
-
 <div class="grid cards" markdown>
 
 - ### การเขียนโปรแกรมภาษา C
@@ -46,7 +24,7 @@ title: พื้นฐาน (Basic)
     - [คำสั่งวนซ้ำ (Loops)](../beginner/c/loops.md)
     - [ตัวแปรชุด และสายอักขระ](../beginner/c/array.md)
     - [ฟังก์ชัน](../beginner/c/function.md)
-    - [ตัวแปรโครงสร้าง (Struct)](../beginner/cpp/struct.md)
+    - [ตัวแปรโครงสร้าง (Struct)](../beginner/c/struct.md)
     - [ตัวชี้ (Pointer)](../beginner/c/pointer.md)
 
     (สามารถอ่านหรือไม่อ่านก็ได้ แต่ควรอ่าน หากศูนย์บังคับให้ใช้ C)
@@ -80,6 +58,6 @@ title: พื้นฐาน (Basic)
 
 ## โจทย์เพิ่มเติม
 
-- โจทย์ข้อ **00XX ทุกข้อ** ใน [PROGRAMMING.IN.TH](https://programming.in.th) โดยสามารถดูเฉลยได้ที่ `https://thai-cp.github.io/problems/[id]` เช่น `https://thai-cp.github.io/problems/0043`
+- โจทย์ข้อ **00XX ทุกข้อ** ใน [PROGRAMMING.IN.TH](https://programming.in.th) โดยสามารถดูเฉลยได้ที่ `https://thai-cp.github.io/problems/prog-[id]/` เช่น `https://thai-cp.github.io/problems/prog-0043/`
 
 !unfinished
