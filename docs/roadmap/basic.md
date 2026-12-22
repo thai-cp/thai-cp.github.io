@@ -56,6 +56,18 @@ title: พื้นฐาน (Basic)
 - [Stack](../dsa-basic/stack.md)
 - [Queue](../dsa-basic/queue.md)
 
+## Dynamic Programming
+
+- [Introduction to DP](../dp/intro.md)
+- [Knapsack](../dp/knapsack.md)
+- [Longest Common Subsequence (LCS)](../dp/lcs.md)
+- [Longest Increasing Subsequence (LIS)](../dp/lis.md)
+- [Interval DP](../dp/interval.md)
+
+## เทคนิคอื่น ๆ
+
+- [Greedy](../misc/greedy.md)
+
 ## โจทย์เพิ่มเติม
 
 - โจทย์ข้อ **00XX ทุกข้อ** ใน [PROGRAMMING.IN.TH](https://programming.in.th) โดยสามารถดูเฉลยได้ที่ `https://thai-cp.github.io/problems/prog-[id]/` เช่น `https://thai-cp.github.io/problems/prog-0043/`

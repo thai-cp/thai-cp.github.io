@@ -49,6 +49,14 @@ nav:
       - Introduction to Graph: dsa-basic/graph-terminology.md
       - Graph Representation: dsa-basic/graph-representation.md
       - Graph Traversal: dsa-basic/graph-traversal.md
+  - Dynamic Programming:
+      - Introduction to DP: dp/intro.md
+      - Knapsack: dp/knapsack.md
+      - LCS: dp/lcs.md
+      - LIS: dp/lis.md
+      - Interval DP: dp/interval.md
+  - อื่น ๆ:
+      - Greedy: misc/greedy.md
   - โจทย์: problems/index.md
 
 theme:
