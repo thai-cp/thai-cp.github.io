@@ -1,0 +1,414 @@
+/* Styles for docs/js/widgets/*.js. Adapted from https://github.com/tj-14/cp-website
+   (MIT License, Copyright (c) 2023-2026 Tossaporn Saengja). Colours follow the theme. */
+.widget {
+    --text: var(--md-default-fg-color);
+    --muted: var(--md-default-fg-color--light);
+    --surface: var(--md-default-bg-color);
+    --surface-alt: var(--md-code-bg-color);
+    --surface-hover: #dcebfa;
+    --border: var(--md-default-fg-color--lightest);
+    --border-strong: var(--md-default-fg-color--lighter);
+    --link: #007bff;
+    --nav-link: var(--md-typeset-a-color);
+    --nav-accent: #1769aa;
+    --repeat-surface: #fbe3e1;
+    --repeat-border: #c0392b;
+    --memo-surface: #e3f4e6;
+    --memo-border: #2e8b47;
+}
+
+[data-md-color-scheme="slate"] .widget {
+    --surface-hover: #27313c;
+    --link: #6db3f2;
+    --nav-accent: #7fb8e6;
+    --repeat-surface: #4a2624;
+    --repeat-border: #e57368;
+    --memo-surface: #1f3d29;
+    --memo-border: #6cc785;
+}
+
+/* The diagrams are drawn on white: invert them in dark mode, keeping hues. */
+[data-md-color-scheme="slate"] .diagram {
+    filter: invert(1) hue-rotate(180deg);
+    mix-blend-mode: screen;
+}
+
+.widget {
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--nav-accent);
+    border-radius: 6px;
+    background-color: var(--surface-alt);
+    padding: 1rem 1.1rem;
+    margin: 1.25rem 0;
+}
+
+.widget-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    margin: 0.5rem 0;
+}
+
+.widget [hidden] {
+    display: none;
+}
+
+.widget input,
+.widget select {
+    font: inherit;
+    padding: 0.2rem 0.4rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+.widget input[type="number"] {
+    width: 4.5rem;
+}
+
+.widget button {
+    font: inherit;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background-color: var(--surface);
+    color: var(--nav-link);
+    cursor: pointer;
+}
+
+.widget button:hover:not(:disabled) {
+    background-color: var(--surface-hover);
+}
+
+.widget button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.widget-table {
+    overflow-x: auto;
+}
+
+/* The theme wraps tables present at load in its own scroll box, whose negative
+   margin makes .widget-table scroll as well: keep only the outer scrollbar. */
+.md-typeset .widget-table .md-typeset__scrollwrap {
+    margin: 0;
+    overflow: visible;
+}
+
+.md-typeset .widget-table .md-typeset__table {
+    padding: 0;
+}
+
+.md-typeset .widget-table table {
+    width: auto;
+    margin: 0.5rem 0;
+}
+
+.md-typeset .widget-table th,
+.md-typeset .widget-table td {
+    min-width: 2.2rem;
+    padding: 0.35rem 0.5rem;
+    text-align: center;
+    border: 1px solid var(--border);
+    font-family: var(--md-code-font-family, monospace);
+}
+
+.md-typeset .widget-table td.is-path {
+    background-color: var(--memo-surface);
+    box-shadow: inset 0 0 0 2px var(--memo-border);
+}
+
+.md-typeset .widget-table td.is-read {
+    background-color: var(--surface-hover);
+    box-shadow: inset 0 0 0 2px var(--link);
+}
+
+.md-typeset .widget-table td.is-current {
+    box-shadow: inset 0 0 0 2px var(--nav-accent);
+    font-weight: bold;
+}
+
+.widget-explain,
+.widget-summary {
+    font-family: var(--md-code-font-family, monospace);
+    font-size: 0.9rem;
+    min-height: 1.5em;
+    margin: 0.5rem 0;
+}
+
+.widget-score {
+    color: var(--muted);
+}
+
+.rt-tree svg {
+    display: block;
+    margin: 0.5rem auto;
+    font-family: var(--md-code-font-family, monospace);
+    font-size: 13px;
+}
+
+.rt-edge {
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.rt-node rect {
+    fill: var(--surface);
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.rt-node text {
+    fill: var(--text);
+    text-anchor: middle;
+}
+
+.rt-node .rt-value {
+    fill: var(--muted);
+    font-size: 12px;
+}
+
+.rt-node.is-repeat rect {
+    fill: var(--repeat-surface);
+    stroke: var(--repeat-border);
+}
+
+.rt-node.is-memo rect {
+    fill: var(--memo-surface);
+    stroke: var(--memo-border);
+    stroke-dasharray: 4 3;
+}
+
+.rt-node.is-active rect {
+    stroke: var(--nav-accent);
+    stroke-width: 2.5;
+}
+
+.rt-node.is-current rect {
+    stroke-width: 3.5;
+}
+
+.sq-view {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.5rem;
+    margin: 0.75rem 0;
+}
+
+.sq-col p {
+    margin: 0 0 0.4rem;
+}
+
+.sq-stack {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 4px;
+    min-height: 2rem;
+}
+
+.sq-queue,
+.sq-text {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.sq-item,
+.sq-char {
+    display: inline-block;
+    min-width: 2.2rem;
+    padding: 0.25rem 0.5rem;
+    text-align: center;
+    border: 1.5px solid var(--border-strong);
+    border-radius: 4px;
+    background-color: var(--surface);
+    font-family: var(--md-code-font-family, monospace);
+}
+
+.sq-item.is-end {
+    border-color: var(--nav-accent);
+    background-color: var(--surface-hover);
+    font-weight: bold;
+}
+
+.sq-char {
+    min-width: 1.6rem;
+    padding: 0.25rem;
+}
+
+.sq-char.is-done {
+    color: var(--muted);
+}
+
+.sq-char.is-current {
+    border-color: var(--nav-accent);
+    border-width: 3px;
+}
+
+.hp-tree svg,
+.bst-tree svg {
+    display: block;
+    margin: 0.5rem auto;
+    max-width: 100%;
+    height: auto;
+    font-family: var(--md-code-font-family, monospace);
+    font-size: 14px;
+}
+
+.hp-edge,
+.bst-edge {
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.hp-node circle,
+.bst-node circle {
+    fill: var(--surface);
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.hp-node text,
+.bst-node text {
+    fill: var(--text);
+    text-anchor: middle;
+}
+
+.bst-node.is-path circle {
+    stroke: var(--link);
+    stroke-width: 2.5;
+}
+
+.hp-node.is-hl circle,
+.bst-node.is-hl circle {
+    fill: var(--surface-hover);
+    stroke: var(--nav-accent);
+    stroke-width: 3.5;
+}
+
+.hp-array {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    justify-content: center;
+    margin: 0.5rem 0;
+}
+
+.hp-cell {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 2.2rem;
+    padding: 0.15rem 0.35rem;
+    border: 1.5px solid var(--border-strong);
+    border-radius: 4px;
+    background-color: var(--surface);
+    font-family: var(--md-code-font-family, monospace);
+}
+
+.hp-cell small {
+    color: var(--muted);
+    font-size: 0.65rem;
+}
+
+.hp-cell.is-hl {
+    border-color: var(--nav-accent);
+    border-width: 3px;
+    background-color: var(--surface-hover);
+}
+
+.ht-table {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin: 0.75rem 0;
+    font-family: var(--md-code-font-family, monospace);
+}
+
+.ht-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.ht-row.is-hl {
+    background-color: var(--surface-hover);
+    box-shadow: inset 3px 0 0 var(--nav-accent);
+}
+
+.ht-index {
+    min-width: 2rem;
+    color: var(--muted);
+    text-align: right;
+    padding-right: 0.4rem;
+}
+
+.ht-key {
+    display: inline-block;
+    min-width: 2.2rem;
+    padding: 0.15rem 0.4rem;
+    text-align: center;
+    border: 1.5px solid var(--border-strong);
+    border-radius: 4px;
+    background-color: var(--surface);
+}
+
+.ht-row.is-hl .ht-key {
+    border-color: var(--nav-accent);
+}
+
+.ht-arrow,
+.ht-empty {
+    color: var(--muted);
+}
+
+.iv-timeline svg {
+    display: block;
+    margin: 0.5rem auto;
+    max-width: 100%;
+    height: auto;
+    font-family: var(--md-code-font-family, monospace);
+    font-size: 12px;
+}
+
+.iv-job rect {
+    fill: var(--surface);
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.iv-job text {
+    fill: var(--text);
+}
+
+.iv-time,
+.iv-tick {
+    text-anchor: middle;
+}
+
+.iv-tick {
+    fill: var(--muted);
+    font-size: 11px;
+}
+
+.iv-job.is-chosen rect {
+    fill: var(--memo-surface);
+    stroke: var(--memo-border);
+}
+
+.iv-job.is-rejected rect {
+    fill: var(--repeat-surface);
+    stroke: var(--repeat-border);
+    stroke-dasharray: 4 3;
+}
+
+.iv-job.is-current rect {
+    stroke-width: 3.5;
+}

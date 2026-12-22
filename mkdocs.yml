@@ -112,10 +112,18 @@ markdown_extensions:
 
 extra_css:
   - css/custom.css
+  - css/widgets.css
 
 extra_javascript:
   - js/problem-filter.js
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - js/widgets/bst.js
+  - js/widgets/coin-change.js
+  - js/widgets/hash-table.js
+  - js/widgets/heap.js
+  - js/widgets/interval-scheduling.js
+  - js/widgets/recursion-tree.js
+  - js/widgets/stack-queue.js
+  - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
 
 extra:
   analytics:
