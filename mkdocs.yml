@@ -40,15 +40,24 @@ nav:
   - โครงสร้างข้อมูลและอัลกอริทึมพื้นฐาน:
       - Complexity Analysis: dsa-basic/complexity.md
       - Intro to Data Structures: dsa-basic/intro-ds.md
+      - Recursion: dsa-basic/recursion.md
       - Binary Search: dsa-basic/binary-search.md
       - Sorting Algorithms: dsa-basic/sorting.md
       - Prefix Sum: dsa-basic/prefix-sum.md
       - Linked List: dsa-basic/linked-list.md
       - Stack: dsa-basic/stack.md
       - Queue: dsa-basic/queue.md
+  - โครงสร้างข้อมูล:
+      - Heap: data-structures/heap.md
+      - Priority Queue: data-structures/priority-queue.md
+      - Set & Map: data-structures/set-map.md
+      - Hash Table: data-structures/hash-table.md
+  - กราฟ:
       - Introduction to Graph: dsa-basic/graph-terminology.md
       - Graph Representation: dsa-basic/graph-representation.md
       - Graph Traversal: dsa-basic/graph-traversal.md
+      - Binary Tree: graph/binary-tree.md
+      - Binary Search Tree: graph/binary-search-tree.md
   - Dynamic Programming:
       - Introduction to DP: dp/intro.md
       - Knapsack: dp/knapsack.md
