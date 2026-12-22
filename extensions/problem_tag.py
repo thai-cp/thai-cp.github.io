@@ -1,5 +1,6 @@
 import re
 from pathlib import Path
+
 from markdown.extensions import Extension as MDXExtension
 from markdown.preprocessors import Preprocessor as MDXPreprocessor
 

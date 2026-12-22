@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FENCE = re.compile(r"^([ \t]*)```[ \t]*(c\+\+|cpp|c)(?![\w+])[^\n]*\n(.*?)^\1```", re.M | re.S)
+FENCE = re.compile(r"^([ \t]*)```[ \t]*(c\+\+|cpp|c)(?![\w+])[^\n]*\n(.*?)^\1```", re.MULTILINE | re.DOTALL)
 COMPILERS = {"c": ["gcc", "-std=gnu17"], "cpp": ["g++", "-std=gnu++17"]}
 
 
@@ -33,7 +33,7 @@ def check(program, tmp):
     source.write_text(code, encoding="utf-8")
     built = subprocess.run(
         [*COMPILERS[lang], str(source), "-o", str(exe), "-lm"],
-        capture_output=True, text=True, errors="replace",
+        capture_output=True, text=True, errors="replace", check=False,
     )
     if built.returncode:
         return [f"{name} does not compile:\n{built.stderr[:600]}"]
