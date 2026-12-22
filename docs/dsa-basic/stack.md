@@ -210,6 +210,52 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
     }
     ```
 
+## ลองเล่น
+
+ลองใส่ค่าชุดเดียวกันลงทั้ง stack และ queue แล้วกด pop เพื่อเทียบว่าแต่ละตัวนำค่าใดออก
+
+<div class="widget" data-widget="stack-queue"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
+## การประยุกต์ใช้
+
+### ตรวจวงเล็บ
+
+ข้อความ `{[()()]}` มีวงเล็บถูกต้องหรือไม่ อ่านทีละตัว ถ้าเป็นวงเล็บเปิดให้ push ถ้าเป็นวงเล็บปิดต้องคู่กับตัวบนสุดของ stack แล้ว pop เมื่ออ่านจบ stack ต้องว่าง (เลือกโหมด “ตรวจวงเล็บด้วย stack” ใน widget ด้านบนเพื่อดูทีละขั้น)
+
+```cpp
+bool valid(const string& s) {
+    stack<char> st;
+    for (char c : s) {
+        if (c == '(' || c == '[' || c == '{') {
+            st.push(c);
+        } else {
+            if (st.empty()) return false;
+            char open = st.top();
+            st.pop();
+            if ((c == ')' && open != '(') || (c == ']' && open != '[') ||
+                (c == '}' && open != '{')) return false;
+        }
+    }
+    return st.empty();
+}
+```
+
 ## โจทย์
 
-!unfinished
+- [สามวงเล็บ (threeparen)](https://programming.in.th/tasks/1121)
+- [เติมวงเล็บ](https://programming.in.th/tasks/1169)
+- [มาซู่ (mazu)](https://programming.in.th/tasks/1069)
+
+**ฝึกเพิ่ม**
+
+- [Nearest Smaller Values](https://cses.fi/problemset/task/1645)
+- [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
+- [Min Stack](https://leetcode.com/problems/min-stack/)
+- [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
+- [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
+- [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+- [CF 5C: Longest Regular Bracket Sequence](https://codeforces.com/problemset/problem/5/C)
+
+## ที่มา
+
+widget และหัวข้อการประยุกต์ใช้ มาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (คัดมาบางส่วนและจัดรูปแบบใหม่)

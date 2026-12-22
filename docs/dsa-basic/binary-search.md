@@ -272,3 +272,15 @@ int main() {
     - ควรคิดถึงเคสพิเศษ ก่อนลงมือเขียนโค้ด เช่น $n=0, m=0$ (ซึ่งในโจทย์ข้อนี้ไม่มี)
 
 !problems [CSES-1620, c2-ds66-3M, prog-1107, CSES-2422, TOI19-merge, CF-1486D, o58-evergreen]
+
+## โจทย์ฝึกฝน (Practice Problems)
+
+**ฝึกเพิ่ม**
+
+- [Factory Machines](https://cses.fi/problemset/task/1620)
+- [Array Division](https://cses.fi/problemset/task/1085)
+- [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
+- [CF 1201C: Maximum Median](https://codeforces.com/problemset/problem/1201/C)
+- [Multiplication Table](https://cses.fi/problemset/task/2422)
+- [ABC149 E: Handshake](https://atcoder.jp/contests/abc149/tasks/abc149_e)
+- [CF 1370D: Odd-Even Subsequence](https://codeforces.com/problemset/problem/1370/D)

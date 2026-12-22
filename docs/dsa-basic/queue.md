@@ -242,6 +242,29 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
     }
     ```
 
+## ลองเล่น
+
+ลองใส่ค่าชุดเดียวกันลงทั้ง stack และ queue แล้วกด pop เพื่อเทียบว่าแต่ละตัวนำค่าใดออก
+
+<div class="widget" data-widget="stack-queue"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
+## Deque
+
+`deque` (double-ended queue) เพิ่มและนำออกได้ **ทั้งสองด้าน** ใน $O(1)$ และเข้าถึง `dq[i]` ได้เหมือน vector
+
+```cpp
+deque<int> dq;
+dq.push_back(1);   // 1
+dq.push_back(2);   // 1 2
+dq.push_front(0);  // 0 1 2
+dq.pop_back();     // 0 1
+dq.pop_front();    // 1
+```
+
 ## โจทย์
 
-!unfinished
+- [Josephus Problem I](https://cses.fi/problemset/task/2162)
+
+## ที่มา
+
+widget และหัวข้อ Deque มาจาก [คู่มือโอลิมปิกคอมพิวเตอร์: Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ใช้สัญญาอนุญาต [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (คัดมาบางส่วนและจัดรูปแบบใหม่)

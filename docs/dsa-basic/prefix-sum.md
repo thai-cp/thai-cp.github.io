@@ -85,4 +85,11 @@ int main() {
 
 ## โจทย์เพิ่มเติม
 
-!unfinished
+**ฝึกเพิ่ม**
+
+- [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
+- [Forest Queries (2 มิติ)](https://cses.fi/problemset/task/1652)
+- [CF 295A: Greg and Array (difference array)](https://codeforces.com/problemset/problem/295/A)
+- [Subarray Divisibility](https://cses.fi/problemset/task/1662)
+- [CF 466C: Number of Ways](https://codeforces.com/problemset/problem/466/C)
+- [CF 816B: Karen and Coffee](https://codeforces.com/problemset/problem/816/B)
