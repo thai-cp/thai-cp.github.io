@@ -1,8 +1,9 @@
 import re
-import yaml
 from pathlib import Path
 from markdown.extensions import Extension as MDXExtension
 from markdown.preprocessors import Preprocessor as MDXPreprocessor
+
+from extensions.problem_meta import load_meta
 
 
 class ProblemTagExtension(MDXExtension):
@@ -40,35 +41,11 @@ class ProblemTagPreprocessor(MDXPreprocessor):
     def build_table(self, problem_ids):
         rows = []
         for pid in problem_ids:
-            file_path = self.problems_dir / f"{pid}.md"
+            meta = load_meta(self.problems_dir / f"{pid}.md")
+            title, link = meta["title"], meta.get("link")
+            source, difficulty = meta.get("source"), meta["difficulty"]
 
-            title, source, difficulty, link = pid, None, "?", None
-
-            if file_path.exists():
-                with open(file_path, encoding="utf-8") as f:
-                    lines = f.readlines()
-
-                if lines and lines[0].strip() == "---":
-                    meta_lines = []
-                    for line in lines[1:]:
-                        if line.strip() == "---":
-                            break
-                        meta_lines.append(line)
-                    try:
-                        meta = yaml.safe_load("".join(meta_lines)) or {}
-                    except yaml.YAMLError:
-                        meta = {}
-
-                    title = meta.get("title", pid) or pid
-                    source = meta.get("source")
-                    difficulty = meta.get("difficulty", "?") or "?"
-                    link = meta.get("link")
-
-            problem_cell = (
-                f"[{title}]({link}){{target=_blank}}"
-                if link
-                else title
-            )
+            problem_cell = f"[{title}]({link}){{target=_blank}}" if link else title
             solution_cell = f"[View](/problems/{pid}.md){{target=_blank}}"
 
             rows.append(

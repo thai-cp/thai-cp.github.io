@@ -1,8 +1,9 @@
 import re
-import yaml
 from pathlib import Path
 from markdown.extensions import Extension as MDXExtension
 from markdown.preprocessors import Preprocessor as MDXPreprocessor
+
+from extensions.problem_meta import load_meta
 
 
 class ProblemInfoExtension(MDXExtension):
@@ -31,37 +32,17 @@ class ProblemInfoPreprocessor(MDXPreprocessor):
             if match:
                 problem_id = match.group(1).strip()
                 html = self.build_info(problem_id)
-                if html is not None:
-                    new_lines.append(html)
+                new_lines.append(html)
             else:
                 new_lines.append(line)
         return new_lines
 
-    def build_info(self, pid: str) -> str | None:
+    def build_info(self, pid: str) -> str:
         rows = []
-        file_path = self.problems_dir / f"{pid}.md"
-
-        if not file_path.exists():
-            return None
-
-        with open(file_path, encoding="utf-8") as f:
-            lines = f.readlines()
-
-        if not (lines and lines[0].strip() == "---"):
-            return None
-
-        meta_lines = []
-        for line in lines[1:]:
-            if line.strip() == "---":
-                break
-            meta_lines.append(line)
-        try:
-            meta = yaml.safe_load("".join(meta_lines)) or {}
-        except yaml.YAMLError:
-            meta = {}
+        meta = load_meta(self.problems_dir / f"{pid}.md")
 
         source = meta.get("source")
-        difficulty = meta.get("difficulty", "?") or "?"
+        difficulty = meta["difficulty"]
         link = meta.get("link")
         extsol = meta.get("extsol")
         fsource = meta.get("fsource")
@@ -76,8 +57,7 @@ class ProblemInfoPreprocessor(MDXPreprocessor):
             )
         if source_display:
             rows.append(f"    **Source**: {source_display}\n")
-        if difficulty:
-            rows.append(f"    **Difficulty**: {difficulty}\n")
+        rows.append(f"    **Difficulty**: {difficulty}\n")
         if tags:
             rows.append(f"    **Tags**: {', '.join(tags)}\n")
         if prereq:

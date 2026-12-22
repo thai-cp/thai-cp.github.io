@@ -1,10 +1,11 @@
 import re
-import yaml
 from html import escape
 import os
 from pathlib import Path
 from markdown.extensions import Extension as MDXExtension
 from markdown.preprocessors import Preprocessor as MDXPreprocessor
+
+from extensions.problem_meta import load_meta
 
 _NAT_SPLIT_RE = re.compile(r"(\d+)")
 
@@ -57,42 +58,16 @@ class ProblemAllPreprocessor(MDXPreprocessor):
             if pid == "index":
                 continue
 
-            file_path = self.problems_dir / f"{pid}.md"
-            title, source, difficulty, link = pid, None, "Not rated", None
-            tags = []
-
-            if file_path.exists():
-                try:
-                    with open(file_path, encoding="utf-8") as fobj:
-                        lines = fobj.readlines()
-                except OSError:
-                    lines = []
-
-                if lines and lines[0].strip() == "---":
-                    meta_lines = []
-                    for line in lines[1:]:
-                        if line.strip() == "---":
-                            break
-                        meta_lines.append(line)
-                    try:
-                        meta = yaml.safe_load("".join(meta_lines)) or {}
-                    except yaml.YAMLError:
-                        meta = {}
-
-                    title = meta.get("title", pid) or pid
-                    source = meta.get("source")
-                    difficulty = meta.get("difficulty") or "Not rated"
-                    link = meta.get("link")
-                    tags = meta.get("tags") or []
+            meta = load_meta(self.problems_dir / f)
 
             problems.append(
                 {
                     "pid": pid,
-                    "title": title,
-                    "source": source,
-                    "difficulty": difficulty,
-                    "link": link,
-                    "tags": tags,
+                    "title": meta["title"],
+                    "source": meta.get("source"),
+                    "difficulty": meta["difficulty"],
+                    "link": meta.get("link"),
+                    "tags": meta.get("tags") or [],
                 }
             )
 

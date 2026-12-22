@@ -51,6 +51,12 @@ class ProblemTags(unittest.TestCase):
         self.assertIn('href="../assets/x.pdf"', html)
         self.assertIn("A &quot;quoted&quot; &lt;title&gt;", html)
 
+    def test_mistyped_problem_id_fails(self):
+        with self.assertRaises(FileNotFoundError):
+            ProblemTagPreprocessor(self.dir).run(["!problems [a, nope]"])
+        with self.assertRaises(FileNotFoundError):
+            ProblemInfoPreprocessor(self.dir).run(["!problem_info nope"])
+
 
 if __name__ == "__main__":
     unittest.main()
