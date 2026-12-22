@@ -23,7 +23,7 @@ function Start-MkDocsServer {
     $global:mkdocsJob = Start-Job -ScriptBlock {
         $env:PYTHONPATH = $using:PWD
         Set-Location $using:PWD
-        mkdocs serve
+        zensical serve
     }
     
     # Wait briefly for process to start and capture its ID

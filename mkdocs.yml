@@ -82,6 +82,7 @@ nav:
   - โจทย์: problems/index.md
 
 theme:
+  variant: classic # the Material for MkDocs look
   name: material
   custom_dir: overrides
   logo: assets/logo.png

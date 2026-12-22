@@ -34,7 +34,7 @@ jobs:
     - name: Build docs
       env:
         SITE_URL: ${{ github.ref == 'refs/heads/dev' && 'https://thai-cp.github.io/dev/' || 'https://thai-cp.github.io/' }}
-      run: mkdocs build -f mkdocs.yml --strict
+      run: zensical build --clean --strict
     - name: Checkout gh-pages
       if: github.event_name == 'push'
       run: |
