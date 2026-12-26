@@ -8,7 +8,7 @@ level:
 
 ## Queue
 
-**Queue** ใน C++ จะถูก include อยู่ใน library `<queue>` ซึ่ง Queue มีการทำงานแบบ "First In First Out" (FIFO) นั่นคือ เราจะนำข้อมูลใหม่มาใส่ตรงท้ายแถว แล้วเวลาจะนำข้อมูลออก จะนำออกมาทางด้านหน้าแถว ซึ่งทั้งการเพิ่มข้อมูล การเอาข้อมูลออก และการเรียกข้อมูลตัวแรก จะใช้ Time Complexity เพียง $O(1)$
+**Queue** ใน C++ จะถูก include อยู่ใน library `<queue>` ซึ่ง Queue มีการทำงานแบบ "First In First Out" (FIFO) นั่นคือ เราจะนำข้อมูลใหม่มาใส่ตรงท้ายแถว แล้วเวลาจะนำข้อมูลออก จะนำออกมาทางด้านหน้าแถว ซึ่งทั้งการเพิ่มข้อมูล การเอาข้อมูลออก และการเรียกข้อมูลตัวแรก จะใช้ Time Complexity เพียง $\mathcal{O}(1)$
 
 ### Operations
 
@@ -26,11 +26,11 @@ level:
         node* back;
     };
 
-    void init(queue &q) {
+    void init(queue &q){
         q.front = q.back = nullptr;
     }
 
-    int main() {
+    int main(){
         queue q;
         init(q);
     }
@@ -40,11 +40,11 @@ level:
 
     ```cpp
     // เพิ่มข้อมูลเข้า Queue
-    void push(queue &q, int val) {
+    void push(queue &q, int val){
         node* newNode = new node();
         newNode->data = val;
         newNode->next = nullptr;
-        if (q.back == nullptr) { // คิวว่าง
+        if (q.back == nullptr){ // คิวว่าง
             q.front = q.back = newNode;
         } 
         else {
@@ -58,7 +58,7 @@ level:
 
     ```cpp
     // นำข้อมูลออกจาก Queue
-    void pop(queue &q) {
+    void pop(queue &q){
         if (q.front == nullptr) return;
         node* temp = q.front;
         q.front = q.front->next;
@@ -71,7 +71,7 @@ level:
 
     ```cpp
     // เรียกค่าตัวหน้าสุดของ Queue
-    int front(queue &q) {
+    int front(queue &q){
         return q.front->data;
     }
     ```
@@ -80,7 +80,7 @@ level:
 
     ```cpp
     // ตรวจสอบว่า Queue ว่างหรือไม่
-    bool empty(queue &q) {
+    bool empty(queue &q){
         return q.front == nullptr;
     }
     ```
@@ -102,16 +102,16 @@ level:
         node* back;
     };
 
-    void init(queue &q) {
+    void init(queue &q){
         q.front = q.back = nullptr;
     }
 
     // เพิ่มข้อมูลเข้า Queue
-    void push(queue &q, int val) {
+    void push(queue &q, int val){
         node* newNode = new node();
         newNode->data = val;
         newNode->next = nullptr;
-        if (q.back == nullptr) { // คิวว่าง
+        if (q.back == nullptr){ // คิวว่าง
             q.front = q.back = newNode;
         } 
         else {
@@ -121,7 +121,7 @@ level:
     }
 
     // นำข้อมูลออกจาก Queue
-    void pop(queue &q) {
+    void pop(queue &q){
         if (q.front == nullptr) return;
         node* temp = q.front;
         q.front = q.front->next;
@@ -130,16 +130,16 @@ level:
     }
 
     // เรียกค่าตัวหน้าสุดของ Queue
-    int front(queue &q) {
+    int front(queue &q){
         return q.front->data;
     }
 
     // ตรวจสอบว่า Queue ว่างหรือไม่
-    bool empty(queue &q) {
+    bool empty(queue &q){
         return q.front == nullptr;
     }
 
-    int main() {
+    int main(){
         queue q;
         init(q);
 
@@ -166,7 +166,7 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
 
     using namespace std;
 
-    int main() {
+    int main(){
         queue<int> q;
     }
     ```
@@ -200,7 +200,7 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
 - `empty()`: ใช้ในการตรวจสอบว่า Queue ว่างหรือไม่
 
     ```cpp
-    if (q.empty()) {
+    if (q.empty()){
         cout << "Queue is empty!" << endl;
     }
     ```
@@ -219,7 +219,7 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
 
     using namespace std;
 
-    int main() {
+    int main(){
         queue<int> q;
 
         q.push(10);
@@ -234,7 +234,7 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
         cout << "Front after pop: " << q.front() << endl;
         cout << "Queue size: " << q.size() << endl;
         
-        if (!q.empty()) {
+        if (!q.empty()){
             cout << "Queue is not empty!" << endl;
         }
 
@@ -250,7 +250,7 @@ C++ มี Queue ที่มีการทำงานเหมือนกั
 
 ## Deque
 
-`deque` (double-ended queue) เพิ่มและนำออกได้ **ทั้งสองด้าน** ใน $O(1)$ และเข้าถึง `dq[i]` ได้เหมือน vector
+`deque` (double-ended queue) เพิ่มและนำออกได้ **ทั้งสองด้าน** ใน $\mathcal{O}(1)$ และเข้าถึง `dq[i]` ได้เหมือน vector
 
 ```cpp
 deque<int> dq;

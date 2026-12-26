@@ -11,7 +11,7 @@ author: Tossaporn Saengja
 
 ตัวอย่าง `1 5 3 2 8 9 3 6` มี LIS ยาว 4 เช่น `1 5 8 9` หรือ `1 2 3 6`
 
-## วิธี $O(n^{2})$
+## วิธี $\mathcal{O}(n^{2})$
 
 1. **State**: `dp[i]` = ความยาว LIS ที่ **ลงท้ายด้วย** `a[i]` พอดี
 2. **Transition**: ดูทุกตัวที่อยู่ก่อนหน้าและมีค่าน้อยกว่า `a[i]` แล้วต่อท้ายตัวที่ `dp[j]` มากที่สุด ได้ `dp[i] = dp[j] + 1` (ถ้าไม่มีตัวให้ต่อ `dp[i] = 1`)
@@ -24,15 +24,15 @@ author: Tossaporn Saengja
 
 ```cpp
 vector<int> dp(n, 1);
-for (int i = 0; i < n; i++) {
-    for (int j = 0; j < i; j++) {
+for (int i = 0; i < n; i++){
+    for (int j = 0; j < i; j++){
         if (a[j] < a[i]) dp[i] = max(dp[i], dp[j] + 1);
     }
 }
 cout << *max_element(dp.begin(), dp.end());
 ```
 
-## วิธี $O(n\log n)$
+## วิธี $\mathcal{O}(n\log n)$
 
 วิธีแรกช้าเกินไปเมื่อ $n$ ถึงหลักแสน วิธีนี้เร็วกว่าด้วย array ชื่อ `tail`
 
@@ -60,7 +60,7 @@ cout << *max_element(dp.begin(), dp.end());
 
 ```cpp
 vector<int> tail;
-for (int x : a) {
+for (int x : a){
     auto it = lower_bound(tail.begin(), tail.end(), x);
     if (it == tail.end()) tail.push_back(x);
     else *it = x;

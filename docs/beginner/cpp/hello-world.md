@@ -11,7 +11,7 @@ level:
 
 using namespace std;
 
-int main() {
+int main(){
     cout << "Hello, World!";
     return 0;
 }
@@ -34,7 +34,7 @@ int main() {
 ```cpp
 #include <iostream>
 using namespace std;
-int main() {cout << "Hello, World!"; return 0;}
+int main(){cout << "Hello, World!"; return 0;}
 ```
 
 แต่ก็ไม่ควรเพราะจะทำให้อ่านยากขึ้น
@@ -52,7 +52,7 @@ int main() {cout << "Hello, World!"; return 0;}
 
 using namespace std;
 
-int main() {
+int main(){
     cout << "Hello, World!"; // A code to output Hello, World! into the monitor
     return 0;
 }
@@ -66,7 +66,7 @@ int main() {
 using namespace std;
 
 /* Starting the program */
-int main() {
+int main(){
     cout << "Hello, World!";
     /*  A code to output
         Hello, World!

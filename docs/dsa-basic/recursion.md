@@ -11,8 +11,8 @@ Recursion คือการแก้ปัญหาโดยให้ฟัง�
 - **Recursive case**: ย่อยปัญหาให้เล็กลง เรียกตัวเองแก้ปัญหาที่เล็กกว่า แล้วนำคำตอบมารวมกัน
 
 ```cpp
-int solve(int n) {
-    if (n <= 1) {           // base case
+int solve(int n){
+    if (n <= 1){           // base case
         return ...;
     }
     return ... solve(n - 1) ...;  // recursive case: n ต้องเล็กลงทุกครั้ง
@@ -32,12 +32,12 @@ n \times (n - 1)! & \text{ otherwise}
 #include <bits/stdc++.h>
 using namespace std;
 
-int factorial(int n) {
+int factorial(int n){
     if (n <= 1) return 1;            // base case
     return n * factorial(n - 1);     // recursive case
 }
 
-int main() {
+int main(){
     cout << factorial(4);  // 24
 }
 ```
@@ -64,12 +64,12 @@ f(n - 1) + f(n - 2) & \text{ otherwise}
 ลำดับคือ $0,1,1,2,3,5,8,13,\cdots$
 
 ```cpp
-int fib(int n) {
+int fib(int n){
     if (n <= 1) return n;              // base case
     return fib(n - 1) + fib(n - 2);    // recursive case เรียกตัวเองสองครั้ง
 }
 
-int main() {
+int main(){
     cout << fib(4);  // 3
 }
 ```
@@ -86,9 +86,9 @@ int main() {
 
 | ฟังก์ชัน | จำนวนการเรียก | Time |
 |----|----|----|
-| `factorial(n)` | $n$ | $O(n)$|
-| `fib(n)` | โตประมาณ $1.6^{n}$ | $O(2^{n})$|
-| `fib(n)` + memoization | $2n - 1$ | $O(n)$|
+| `factorial(n)` | $n$ | $\mathcal{O}(n)$|
+| `fib(n)` | โตประมาณ $1.6^{n}$ | $\mathcal{O}(2^{n})$|
+| `fib(n)` + memoization | $2n - 1$ | $\mathcal{O}(n)$|
 
 `fib(40)` แบบไม่จำคำตอบเรียกฟังก์ชันกว่า 300 ล้านครั้ง การจำคำตอบที่เคยคำนวณ (memoization) คือจุดเริ่มต้นของ [Dynamic Programming](../dp/intro.md)
 
@@ -109,19 +109,19 @@ using namespace std;
 int n = 3, r = 3;
 int a[10];
 
-void gen(int d) {
-    if (d == n) {  // base case: ได้ลำดับครบ n ตัว
+void gen(int d){
+    if (d == n){  // base case: ได้ลำดับครบ n ตัว
         for (int i = 0; i < n; i++) cout << a[i] << ' ';
         cout << '\n';
         return;
     }
-    for (int v = 0; v < r; v++) {
+    for (int v = 0; v < r; v++){
         a[d] = v;    // เลือก
         gen(d + 1);  // ตัดสินใจตำแหน่งถัดไป
     }
 }
 
-int main() { gen(0); }
+int main(){ gen(0); }
 ```
 
 ผลลัพธ์มี $3^{3} = 27$ บรรทัด
@@ -136,7 +136,7 @@ int main() { gen(0); }
 ฟังก์ชันจะเรียกตัวเองไม่รู้จบจน call stack เต็ม (stack overflow)
 
 ```cpp
-int factorial(int n) { return n * factorial(n - 1); }  // ไม่มี base case
+int factorial(int n){ return n * factorial(n - 1); }  // ไม่มี base case
 ```
 
 จะเกิด error เช่น

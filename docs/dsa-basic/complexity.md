@@ -35,12 +35,12 @@ int d = a + b + c + 153;
 หากภายใน Loop มี Complexity $\mathcal{O}(1)$ และ Loop ทำงาน $n$ รอบ เราจะได้ Complexity รวมคือ $n\times\mathcal{O}(1)$ หรือก็คือ $\mathcal{O}(n)$
 
 ```cpp
-for (int i = 1; i <= n; i++) {
+for (int i = 1; i <= n; i++){
     // O(1)
 }
 
 int i = 0;
-while (i < n) {
+while (i < n){
     // O(1)
     i++;
 }
@@ -49,8 +49,8 @@ while (i < n) {
 ค่าคงที่ ไม่มีผลต่อการคำนวณ Complexity โดยโค้ดด้านล่าง ทั้งสอง ก็ยังคงมี Complexity เท่ากันคือ $\mathcal{O}(n)$ เหมือนเดิม
 
 ```cpp
-for (int i = 1; i <= 5*n + 17; i++) { /* O(1) */ }
-for (int i = 1; i <= n + 457737; i++) { /* O(1) */ }
+for (int i = 1; i <= 5*n + 17; i++){ /* O(1) */ }
+for (int i = 1; i <= n + 457737; i++){ /* O(1) */ }
 ```
 
 ### ลูปซ้อน (Nested Loops)
@@ -58,8 +58,8 @@ for (int i = 1; i <= n + 457737; i++) { /* O(1) */ }
 เราจะใช้วิธีเดียวกับการคำนวณ Complexity ของ Loop ปกติ
 
 ```cpp
-for (int i = 1; i <= n; i++) {
-    for (int j = 1; j <= m; j++) {
+for (int i = 1; i <= n; i++){
+    for (int j = 1; j <= m; j++){
         // O(1)
     }
 }
@@ -72,12 +72,12 @@ for (int i = 1; i <= n; i++) {
 Complexity รวมคือ max ของแต่ละลูป:
 
 ```cpp
-for (int i = 1; i <= n; i++) {
-    for (int j = 1; j <= n; j++) { 
+for (int i = 1; i <= n; i++){
+    for (int j = 1; j <= n; j++){ 
         /* O(1) */ 
     }
 }
-for (int i = 1; i <= n + 58834; i++) { 
+for (int i = 1; i <= n + 58834; i++){ 
     /* O(1) */ 
 }
 ```
@@ -87,12 +87,12 @@ for (int i = 1; i <= n + 58834; i++) {
 ### กรณีมี input หลายขนาด เช่น $n$ และ $m$
 
 ```cpp
-for (int i = 1; i <= n; i++) {
-    for (int j = 1; j <= n; j++) {
+for (int i = 1; i <= n; i++){
+    for (int j = 1; j <= n; j++){
             /* O(1) */ 
     }
 }
-for (int i = 1; i <= m; i++) {
+for (int i = 1; i <= m; i++){
     /* O(1) */ 
 }
 ```
@@ -107,7 +107,7 @@ for (int i = 1; i <= m; i++) {
 จงหา Complexity (Big O) ของโค้ดดังต่อไปนี้
 
 ```cpp
-for (int i = 1; i <= 12345; i++) {
+for (int i = 1; i <= 12345; i++){
     // O(1)
 }
 ```
@@ -116,8 +116,8 @@ for (int i = 1; i <= 12345; i++) {
     อย่าลืมว่าเราไม่นำค่าคงที่มาคิด ดังนั้น คำตอบต้องเป็นแค่ $\mathcal{O}(1)$
 
 ```cpp
-for (int i = 1; i <= n; i++) {
-    for (int j = i; j <= n; j++) {
+for (int i = 1; i <= n; i++){
+    for (int j = i; j <= n; j++){
         // O(1)
     }
 }

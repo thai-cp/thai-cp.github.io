@@ -45,10 +45,10 @@ Binary search tree (BST) คือ binary tree ที่ทุก node มีค
 
 ## ความเร็วขึ้นกับความสูง
 
-ทุก operation เดินจาก root ลงไปหนึ่งเส้นทาง จึงใช้เวลา $O(h)$ เมื่อ $h$ คือความสูงของ tree
+ทุก operation เดินจาก root ลงไปหนึ่งเส้นทาง จึงใช้เวลา $\mathcal{O}(h)$ เมื่อ $h$ คือความสูงของ tree
 
-- ถ้า tree **สมดุล** (balanced) $h \approx \log_{2}n$ ทุก operation เป็น $O(\log n)$
-- ถ้าใส่ค่าที่ **เรียงแล้ว** เช่น 10, 20, 30, … ทุกค่าจะต่อไปทางขวาเรื่อย ๆ จน tree กลายเป็นเส้นตรง $h = n - 1$ ทุก operation ช้าเป็น $O(n)$
+- ถ้า tree **สมดุล** (balanced) $h \approx \log_{2}n$ ทุก operation เป็น $\mathcal{O}(\log n)$
+- ถ้าใส่ค่าที่ **เรียงแล้ว** เช่น 10, 20, 30, … ทุกค่าจะต่อไปทางขวาเรื่อย ๆ จน tree กลายเป็นเส้นตรง $h = n - 1$ ทุก operation ช้าเป็น $\mathcal{O}(n)$
 
 [`set` และ `map`](../data-structures/set-map.md) ใน STL เป็น BST ที่ปรับตัวเองให้สมดุลเสมอ ในการแข่งขันจึงแทบไม่ต้องเขียน BST เอง
 
@@ -61,29 +61,29 @@ struct Node {
     Node* right = nullptr;
 };
 
-Node* insert(Node* t, int x) {  // คืน root ใหม่ของ subtree
+Node* insert(Node* t, int x){  // คืน root ใหม่ของ subtree
     if (t == nullptr) return new Node{x};
     if (x < t->key) t->left = insert(t->left, x);
     else if (x > t->key) t->right = insert(t->right, x);
     return t;  // x ซ้ำ: ไม่ใส่
 }
 
-bool contains(Node* t, int x) {
-    while (t != nullptr) {
+bool contains(Node* t, int x){
+    while (t != nullptr){
         if (x == t->key) return true;
         t = (x < t->key) ? t->left : t->right;
     }
     return false;
 }
 
-void inorder(Node* t) {
+void inorder(Node* t){
     if (t == nullptr) return;
     inorder(t->left);
     cout << t->key << ' ';
     inorder(t->right);
 }
 
-int main() {
+int main(){
     Node* root = nullptr;
     for (int x : {50, 30, 70, 20, 40, 60, 80}) root = insert(root, x);
     inorder(root);  // 20 30 40 50 60 70 80

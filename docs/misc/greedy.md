@@ -5,7 +5,7 @@ author: Tossaporn Saengja & Pasit Sangprachathanarak
 
 ปัญหา optimization หลายข้อแก้ได้โดยตัดสินใจทีละขั้น **Greedy** คือการเลือกตัวเลือกที่ดูดีที่สุด **ณ ตอนนั้น** เสมอ โดยไม่ย้อนกลับมาเปลี่ยน และหวังว่าการเลือกที่ดีที่สุดเฉพาะหน้า (local) จะนำไปสู่คำตอบที่ดีที่สุดโดยรวม (global)
 
-- ข้อดี: คิดง่าย เขียนสั้น และมักเร็ว (ส่วนใหญ่คือ sort แล้ววนหนึ่งรอบ $O(n\log n)$)
+- ข้อดี: คิดง่าย เขียนสั้น และมักเร็ว (ส่วนใหญ่คือ sort แล้ววนหนึ่งรอบ $\mathcal{O}(n\log n)$)
 - ข้อเสีย: **ไม่ได้ถูกเสมอไป** greedy ที่ดูสมเหตุสมผลหลายแบบให้คำตอบผิด จึงต้องมีเหตุผลว่าทำไมกฎที่เลือกถึงถูก
 
 ## Coin Change
@@ -46,8 +46,8 @@ vector<pair<int, int>> job;  // {end, start} เพื่อให้ sort ต�
 sort(job.begin(), job.end());
 
 int lastEnd = INT_MIN, count = 0;
-for (auto [end, start] : job) {
-    if (start >= lastEnd) {  // ไม่ชนกับงานล่าสุดที่เลือก
+for (auto [end, start] : job){
+    if (start >= lastEnd){  // ไม่ชนกับงานล่าสุดที่เลือก
         count++;
         lastEnd = end;
     }
@@ -65,7 +65,7 @@ Sort น้ำหนักแล้วพยายามจับคนที่
 ```cpp
 sort(w.begin(), w.end());
 int i = 0, j = n - 1, gondolas = 0;
-while (i <= j) {
+while (i <= j){
     if (i < j && w[i] + w[j] <= x) i++;  // คนเบาสุดนั่งไปกับคนหนักสุด
     j--;                                  // คนหนักสุดได้กระเช้าแล้ว
     gondolas++;

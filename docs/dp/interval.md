@@ -36,11 +36,11 @@ vector<long long> pre(n + 1, 0);
 for (int i = 0; i < n; i++) pre[i + 1] = pre[i] + a[i];
 
 vector<vector<long long>> dp(n, vector<long long>(n, 0));
-for (int len = 2; len <= n; len++) {
-    for (int l = 0; l + len - 1 < n; l++) {
+for (int len = 2; len <= n; len++){
+    for (int l = 0; l + len - 1 < n; l++){
         int r = l + len - 1;
         dp[l][r] = LLONG_MAX;
-        for (int k = l; k < r; k++) {  // จุดแบ่งของการรวมครั้งสุดท้าย
+        for (int k = l; k < r; k++){  // จุดแบ่งของการรวมครั้งสุดท้าย
             dp[l][r] = min(dp[l][r], dp[l][k] + dp[k + 1][r]);
         }
         dp[l][r] += pre[r + 1] - pre[l];
@@ -49,7 +49,7 @@ for (int len = 2; len <= n; len++) {
 cout << dp[0][n - 1];
 ```
 
-มีประมาณ $n^2$ ช่วง แต่ละช่วงลองจุดแบ่งได้ไม่เกิน $n$ จุด จึงใช้เวลา $O(n^3)$
+มีประมาณ $n^2$ ช่วง แต่ละช่วงลองจุดแบ่งได้ไม่เกิน $n$ จุด จึงใช้เวลา $\mathcal{O}(n^3)$
 
 ## ข้อผิดพลาดที่พบบ่อย
 

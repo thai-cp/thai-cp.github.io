@@ -21,10 +21,10 @@ Dynamic programming (DP) คือการแก้ปัญหาใหญ่�
 
 ลำดับ Fibonacci คือ $1,1,2,3,5,8,13,\cdots$ โดย $f(n) = f(n - 1) + f(n - 2)$
 
-ถ้าเขียน recursion ตรง ๆ จะเรียก `fib(n - 2)` ซ้ำหลายรอบมาก เช่น `fib(5)` เรียก `fib(3)` สองครั้ง และ `fib(2)` สามครั้ง จำนวนการเรียกฟังก์ชันจึงโตแบบ $O(2^{n})$
+ถ้าเขียน recursion ตรง ๆ จะเรียก `fib(n - 2)` ซ้ำหลายรอบมาก เช่น `fib(5)` เรียก `fib(3)` สองครั้ง และ `fib(2)` สามครั้ง จำนวนการเรียกฟังก์ชันจึงโตแบบ $\mathcal{O}(2^{n})$
 
 ```cpp
-long long fib(int n) {
+long long fib(int n){
     if (n <= 2) return 1;
     return fib(n - 1) + fib(n - 2);  // คำนวณ subproblem เดิมซ้ำ
 }
@@ -32,12 +32,12 @@ long long fib(int n) {
 
 ### Top-down (memoization)
 
-เก็บคำตอบที่เคยคำนวณไว้ใน array แล้วตอบทันทีเมื่อถูกถามซ้ำ แต่ละ $n$ คำนวณจริงเพียงครั้งเดียว จึงเหลือ $O(n)$
+เก็บคำตอบที่เคยคำนวณไว้ใน array แล้วตอบทันทีเมื่อถูกถามซ้ำ แต่ละ $n$ คำนวณจริงเพียงครั้งเดียว จึงเหลือ $\mathcal{O}(n)$
 
 ```cpp
 long long memo[91];  // 0 = ยังไม่เคยคำนวณ
 
-long long fib(int n) {
+long long fib(int n){
     if (n <= 2) return 1;
     if (memo[n] != 0) return memo[n];
     return memo[n] = fib(n - 1) + fib(n - 2);
@@ -51,7 +51,7 @@ long long fib(int n) {
 ```cpp
 long long dp[91];
 dp[1] = dp[2] = 1;
-for (int i = 3; i <= n; i++) {
+for (int i = 3; i <= n; i++){
     dp[i] = dp[i - 1] + dp[i - 2];
 }
 ```
@@ -97,9 +97,9 @@ Time complexity โดยประมาณคือ (จำนวน state) $\t
 const int INF = 1e9;
 vector<int> dp(n + 1, INF);
 dp[0] = 0;
-for (int i = 1; i <= n; i++) {
-    for (int c : coins) {
-        if (c <= i && dp[i - c] != INF) {
+for (int i = 1; i <= n; i++){
+    for (int c : coins){
+        if (c <= i && dp[i - c] != INF){
             dp[i] = min(dp[i], dp[i - c] + 1);
         }
     }
@@ -107,7 +107,7 @@ for (int i = 1; i <= n; i++) {
 cout << (dp[n] == INF ? -1 : dp[n]);
 ```
 
-Time complexity $O(nk)$ เพราะมี $n$ state และแต่ละ state ลอง $k$ เหรียญ
+Time complexity $\mathcal{O}(nk)$ เพราะมี $n$ state และแต่ละ state ลอง $k$ เหรียญ
 
 ## [Coin Combination](https://cses.fi/problemset/task/1635)
 
@@ -116,8 +116,8 @@ Time complexity $O(nk)$ เพราะมี $n$ state และแต่ละ
 ```cpp
 vector<long long> dp(n + 1, 0);
 dp[0] = 1;
-for (int i = 1; i <= n; i++) {
-    for (int c : coins) {
+for (int i = 1; i <= n; i++){
+    for (int c : coins){
         if (c <= i) dp[i] = (dp[i] + dp[i - c]) % MOD;
     }
 }
@@ -136,16 +136,16 @@ for (int i = 1; i <= n; i++) {
 
 ```cpp
 dp[0][0] = (grid[0][0] == '.');
-for (int r = 0; r < n; r++) {
-    for (int c = 0; c < n; c++) {
-        if (grid[r][c] == '*') { dp[r][c] = 0; continue; }
+for (int r = 0; r < n; r++){
+    for (int c = 0; c < n; c++){
+        if (grid[r][c] == '*'){ dp[r][c] = 0; continue; }
         if (r > 0) dp[r][c] = (dp[r][c] + dp[r - 1][c]) % MOD;
         if (c > 0) dp[r][c] = (dp[r][c] + dp[r][c - 1]) % MOD;
     }
 }
 ```
 
-Time complexity $O(n^{2})$
+Time complexity $\mathcal{O}(n^{2})$
 
 ## บทถัดไป
 

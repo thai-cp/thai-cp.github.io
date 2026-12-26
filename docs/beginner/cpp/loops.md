@@ -13,7 +13,7 @@ level:
 While Loop เหมาะกับการใช้ในกรณีที่เราไม่รู้จำนวนรอบที่แน่นอน หรือต้องการให้หยุดตามเงื่อนไข เช่นการทำซ้ำไปเรื่อยๆ จนกว่าค่าจะเป็น 1 มีโครงสร้างดังนี้
 
 ```cpp
-while (condition) {
+while (condition){
     // code ที่จะทำซ้ำ
 }
 ```
@@ -29,10 +29,10 @@ while (condition) {
 
 using namespace std;
 
-int main() {
+int main(){
     int x, n = 0;
     cin >> x; // รับค่า x
-    while (x > 1) { // ทำจนกว่า x จะเท่ากับ 1 ถึงหยุด
+    while (x > 1){ // ทำจนกว่า x จะเท่ากับ 1 ถึงหยุด
         n++; // เพิ่มค่า n
         x /= 2; // หารด้วย 2
     }
@@ -55,7 +55,7 @@ do {
 For Loop เหมาะกับการใช้เมื่อเรารู้จำนวนรอบที่แน่นอนในการทำ เช่น ต้องการรับค่า $10^6$ รอบ, ต้องการหาค่า Factorial ของจำนวนเต็ม $x$ (คือการคูณเลขตั้งแต่ 1 ถึง $x$) โดยโครงสร้างของ For Loop มีดังนี้
 
 ```cpp
-for (initialization; condition; update) {
+for (initialization; condition; update){
     // code ที่จะทำซ้ำ
 }
 ```
@@ -73,10 +73,10 @@ for (initialization; condition; update) {
 
 using namespace std;
 
-int main() {
+int main(){
     int x, fac = 1;
     cin >> x; // รับค่า x
-    for (int i = 1; i <= x; i++) { // ลูปตั้งแต่ 1 ถึง x
+    for (int i = 1; i <= x; i++){ // ลูปตั้งแต่ 1 ถึง x
         fac *= i; // คูณค่า i เข้าไปในคำตอบ
     }
     cout << fac << '\n';
@@ -88,7 +88,7 @@ int main() {
 - เราสามารถใส่ Loop ซ้อนใน Loop ได้ เช่น
 
 ```cpp
-for (int i = 1; i <= 5; i++) {
+for (int i = 1; i <= 5; i++){
     for (int j = 1; j <= 5; j++) cout << i * j << ' ';
     cout << '\n';
 }
@@ -111,7 +111,7 @@ cout << "This is inside the loop";
 cout << "This isn't inside the loop";
 
 // โค้ดข้างต้นทั้งหมดเทียบได้กับ
-// for (...) {
+// for (...){
 //     cout << "This is inside the loop";
 // }
 // cout << "This isn't inside the loop";
@@ -139,10 +139,10 @@ N = 4
 
     using namespace std;
 
-    int main() {
+    int main(){
         int N;
         cin >> N; // รับค่า N
-        for (int i = 1; i <= N; i++) { // ลูปสำหรับแต่ละแถว
+        for (int i = 1; i <= N; i++){ // ลูปสำหรับแต่ละแถว
             for (int j = 1; j <= i; j++) cout << '#'; // print # จำนวนเท่ากับเลขบรรทัดนั้นๆ
             cout << '\n';
         }

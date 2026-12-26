@@ -19,11 +19,11 @@ Function (ฟังก์ชัน) คือกลุ่มของคำส�
 
 using namespace std;
 
-void hello() { 
+void hello(){ 
     cout << "Hello!\n";
 }
 
-int main() {
+int main(){
     hello(); // เรียกใช้ฟังก์ชัน
 }
 // output คือ Hello!
@@ -38,11 +38,11 @@ int main() {
 
 using namespace std;
 
-void hello() { 
+void hello(){ 
     cout << "Hello!\n";
 }
 
-int main() {
+int main(){
     hello();
     hello();
     hello();
@@ -60,7 +60,7 @@ Hello!
 แน่นอนว่า ฟังก์ชันสามารถรับค่าเข้าไปประมวลผล และคืนค่าออกมาได้ ลองดูโครงสร้างฟังก์ชันดังต่อไปนี้
 
 ```cpp
-return_type function_name(parameter1, parameter2, ...) {
+return_type function_name(parameter1, parameter2, ...){
     // คำสั่งต่าง ๆ
     return value; // ส่งค่ากลับ (ถ้ามี)
 }
@@ -79,11 +79,11 @@ return_type function_name(parameter1, parameter2, ...) {
 using namespace std;
 
 // มี parameter แต่ไม่มี return
-void printSum(int a, int b) { 
+void printSum(int a, int b){ 
     cout << a << " + " << b << " = " << a+b << '\n';
 }
 
-int main() {
+int main(){
     printSum(5, 7); // output คือ "5 + 7 = 12"
 }
 ```
@@ -98,11 +98,11 @@ int main() {
 using namespace std;
 
 // มี parameter และมี return
-int add(int x, int y) { 
+int add(int x, int y){ 
     return x+y; 
 }
 
-int main() {
+int main(){
     int result = add(10, 20); // สามารถนำค่านี้ไปใช้ต่อได้
     cout << result << '\n'; // output คือ 30
 }
@@ -118,26 +118,26 @@ int main() {
 using namespace std;
 
 // ไม่มี parameter และไม่มี return
-void hello() { 
+void hello(){ 
     cout << "Hello!\n"; 
 }
 
 // มี parameter แต่ไม่มี return
-void printSum(int a, int b) { 
+void printSum(int a, int b){ 
     cout << a << " + " << b << " = " << b << '\n';
 }
 
 // ไม่มี parameter แต่มี return
-int getNum() { 
+int getNum(){ 
     return 42; 
 }
 
 // มี parameter และมี return
-int add(int x, int y) { 
+int add(int x, int y){ 
     return x+y; 
 }
 
-int main() {
+int main(){
     // เรียกใช้แต่ละฟังก์ชัน
     hello(); // output คือ "Hello!"
     
@@ -157,8 +157,8 @@ int main() {
     พิจารณาโค้ดตัวอย่างต่อไปนี้
 
     ```cpp
-    void checkAge(int age) {
-        if(age < 18) {
+    void checkAge(int age){
+        if(age < 18){
             cout << "Not allowed\n";
         } else {
             cout << "Allowed\n";
@@ -167,8 +167,8 @@ int main() {
     ```
 
     ```cpp
-    void checkAge(int age) {
-        if(age < 18) {
+    void checkAge(int age){
+        if(age < 18){
             cout << "Not allowed\n";
             return; // หยุดการทำงานของฟังก์ชันไปในตัว
         }
@@ -187,11 +187,11 @@ int main() {
 
     using namespace std;
 
-    float triangle_area(int H, int B) { // ประกาศฟังก์ชัน ชื่อว่า "triangle_area" ซึ่งรับค่าเป็นจำนวนเต็ม 2 ตัว และคืนค่าออกมาเป็นทศนิยม
+    float triangle_area(int H, int B){ // ประกาศฟังก์ชัน ชื่อว่า "triangle_area" ซึ่งรับค่าเป็นจำนวนเต็ม 2 ตัว และคืนค่าออกมาเป็นทศนิยม
         return ((float) H) * B / 2; // เปลี่ยน H ให้เป็นทศนิยมก่อน เพื่อที่จะได้คำตอบออกมาเป็นทศนิยม แล้วนำไปเข้าสูตร พื้นที่ = 1/2 * ฐาน * สูง
     }
 
-    int main() {
+    int main(){
         cout << fixed << setprecision(2) << triangle_area(5, 10); // จะได้ output ออกมาเป็น 25.00
     }
     ```
@@ -207,9 +207,9 @@ int main() {
 
 using namespace std;
 
-int main() {
+int main(){
     int x = 5;
-    if(x == 5) {
+    if(x == 5){
         int y = 2;
     }
     cout << y; // compile error
@@ -225,9 +225,9 @@ int main() {
 
 using namespace std;
 
-int main() {
+int main(){
     int x = 5, y;
-    if(x == 5) {
+    if(x == 5){
         y = 2;
     }
     cout << y; // output คือ 2
@@ -247,11 +247,11 @@ using namespace std;
 
 int count = 0;
 
-void increase_count() {
+void increase_count(){
     count = count + 1; // เพิ่มค่า count ด้วย 1
 }
 
-int main() {
+int main(){
     increase_count(); // count = 0 + 1 = 1
     increase_count(); // count = 1 + 1 = 2
     increase_count(); // count = 2 + 1 = 3
@@ -277,11 +277,11 @@ using namespace std;
 
 int add(int, int);
 
-int main() {
+int main(){
     cout << add(1, 2); // output คือ 3
 }
 
-int add(int x, int y) {
+int add(int x, int y){
     return x+y;
 }
 ```
@@ -295,7 +295,7 @@ prototype เป็นเหมือนประโยคที่บอกข�
 Recursive Function คือฟังก์ชันที่ เรียกใช้งานตัวเอง ภายในฟังก์ชันเดียวกัน ใช้เมื่อปัญหาสามารถแบ่งออกเป็นปัญหาย่อยๆ ที่มีลักษณะเหมือนกัน
 
 ```cpp
-return_type function_name(parameters) {
+return_type function_name(parameters){
     if (เงื่อนไขหยุดทำงาน)  // base case
         return ค่าบางอย่าง;
     else
@@ -315,12 +315,12 @@ return_type function_name(parameters) {
 
 using namespace std;
 
-int factorial(int n) {
+int factorial(int n){
     if (n == 0) return 1;        // base case คือ เมื่อ n เป็น 0 ให้คืนค่า 1
     return n * factorial(n - 1); // recursive case คือ เมื่อ n > 0 ให้คืนค่า n * factorial(n-1) [จาก n! = n * (n-1)!]
 }
 
-int main() {
+int main(){
     int num = 5;
     cout << num << "! = " << factorial(num); // จะได้ output คือ "5! = 120"
     return 0;
@@ -348,11 +348,11 @@ factorial(5)
 
     using namespace std;
 
-    int factorial(int n) {
+    int factorial(int n){
         return n * factorial(n - 1);
     }
 
-    int main() {
+    int main(){
         int num = 5;
         cout << num << "! = " << factorial(num);
         return 0;

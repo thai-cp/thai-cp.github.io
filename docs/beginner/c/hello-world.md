@@ -9,7 +9,7 @@ level:
 ```c
 #include <stdio.h>
 
-int main() {
+int main(){
     printf("Hello, World!");
     return 0;
 }
@@ -34,7 +34,7 @@ int main() {
 
 ```c
 #include <stdio.h>
-int main() {printf("Hello World"); return 0;}
+int main(){printf("Hello World"); return 0;}
 ```
 
 แต่ก็ไม่ควรเพราะจะทำให้อ่านยากขึ้น
@@ -50,7 +50,7 @@ int main() {printf("Hello World"); return 0;}
 ```c
 #include <stdio.h>
 
-int main() {
+int main(){
     printf("Hello, World!"); // A code to output Hello, World! into the monitor
     return 0;
 }
@@ -62,7 +62,7 @@ int main() {
 #include <stdio.h>
 
 /* Starting the program */
-int main() {
+int main(){
     printf("Hello, World!");
     /*  A code to output
         Hello, World!

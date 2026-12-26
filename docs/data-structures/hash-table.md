@@ -5,9 +5,9 @@ author: Tossaporn Saengja & Pasit Sangprachathanarak
 
 ## แนวคิด
 
-Array เข้าถึงช่องที่ $i$ ได้ใน $O(1)$ แต่ index ต้องเป็นจำนวนเต็มขนาดเล็ก ถ้าอยากใช้ชื่อคนหรือเลข 13 หลักเป็น index จะทำอย่างไร
+Array เข้าถึงช่องที่ $i$ ได้ใน $\mathcal{O}(1)$ แต่ index ต้องเป็นจำนวนเต็มขนาดเล็ก ถ้าอยากใช้ชื่อคนหรือเลข 13 หลักเป็น index จะทำอย่างไร
 
-**Hash table** แก้ปัญหานี้ด้วย **hash function** ซึ่งแปลง key ใด ๆ เป็นหมายเลขช่องของ array แล้วเก็บข้อมูลไว้ที่ช่องนั้น จึงค้นหา เพิ่ม และลบคู่ key-value ได้เฉลี่ย $O(1)$
+**Hash table** แก้ปัญหานี้ด้วย **hash function** ซึ่งแปลง key ใด ๆ เป็นหมายเลขช่องของ array แล้วเก็บข้อมูลไว้ที่ช่องนั้น จึงค้นหา เพิ่ม และลบคู่ key-value ได้เฉลี่ย $\mathcal{O}(1)$
 
 <figure markdown="span">
   ![Hash table แบบ chaining: key ที่ได้ช่องเดียวกันถูกเก็บต่อกันเป็น list](../assets/diagrams/hash-table.svg){ .diagram }
@@ -56,9 +56,9 @@ const int B = 97;
 
 string hash_table[B];
 
-int hash_function(string s) {
+int hash_function(string s){
     int sm = 0;
-    for (auto x : s) {
+    for (auto x : s){
         sm *= A;
         sm += int(x);
         sm %= B;
@@ -66,7 +66,7 @@ int hash_function(string s) {
     return sm;
 }
 
-int main() {
+int main(){
     string s = "ALLEY";
     printf("Hash value of %s is %d\n", s.c_str(), hash_function(s));
     hash_table[hash_function(s)] = s;
@@ -105,7 +105,7 @@ unordered_set<int> seen;
 seen.insert(42);
 ```
 
-ใช้งานเหมือน `map` และ `set` แต่ไม่เรียงลำดับและเร็วกว่า เฉลี่ย $O(1)$ ต่อครั้ง แต่ในกรณีที่เกิด Collision จะทำให้แต่ละ operation ช้าถึง $O(n)$
+ใช้งานเหมือน `map` และ `set` แต่ไม่เรียงลำดับและเร็วกว่า เฉลี่ย $\mathcal{O}(1)$ ต่อครั้ง แต่ในกรณีที่เกิด Collision จะทำให้แต่ละ operation ช้าถึง $\mathcal{O}(n)$
 
 ## โจทย์ฝึกฝน (Practice Problems)
 

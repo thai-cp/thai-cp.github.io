@@ -41,10 +41,10 @@ author: Tossaporn Saengja
 
 ```cpp
 vector<vector<int>> dp(n + 1, vector<int>(W + 1, 0));
-for (int i = 1; i <= n; i++) {
-    for (int c = 0; c <= W; c++) {
+for (int i = 1; i <= n; i++){
+    for (int c = 0; c <= W; c++){
         dp[i][c] = dp[i - 1][c];  // ไม่หยิบชิ้นที่ i
-        if (c >= w[i]) {          // หยิบชิ้นที่ i
+        if (c >= w[i]){          // หยิบชิ้นที่ i
             dp[i][c] = max(dp[i][c], dp[i - 1][c - w[i]] + v[i]);
         }
     }
@@ -52,7 +52,7 @@ for (int i = 1; i <= n; i++) {
 cout << dp[n][W];
 ```
 
-ตารางมีประมาณ $n \times W$ ช่อง แต่ละช่องเทียบแค่สองทาง จึงใช้เวลา $O(nW)$
+ตารางมีประมาณ $n \times W$ ช่อง แต่ละช่องเทียบแค่สองทาง จึงใช้เวลา $\mathcal{O}(nW)$
 
 ## โจทย์ฝึกฝน (Practice Problems)
 

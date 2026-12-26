@@ -21,17 +21,17 @@ author: Tossaporn Saengja
 
 ## Implementation
 
-- ภายในคือ [**heap**](heap.md)  ทุก operation จึงเป็น $O(\log n)$
+- ภายในคือ [**heap**](heap.md)  ทุก operation จึงเป็น $\mathcal{O}(\log n)$
 - ใช้ `priority_queue` ของ STL ได้เลย
 
 โดยปกติ `priority_queue<int>` ใน C++ เป็น max-heap คือค่ามากที่สุดอยู่ด้านบน ถ้าต้องการ min-heap ให้ใช้ `greater<int>`
 
 | operation  | STL    | time complexity          |
 |------------|--------|--------------------------|
-| เพิ่มข้อมูล    | `push` | $O(\log n)$ |
-| ดูค่าบนสุด    | `top`  | $O(1)$                   |
-| ลบค่าบนสุด   | `pop`  | $O(\log n)$ |
-| จำนวนสมาชิก | `size` | $O(1)$                   |
+| เพิ่มข้อมูล    | `push` | $\mathcal{O}(\log n)$ |
+| ดูค่าบนสุด    | `top`  | $\mathcal{O}(1)$                   |
+| ลบค่าบนสุด   | `pop`  | $\mathcal{O}(\log n)$ |
+| จำนวนสมาชิก | `size` | $\mathcal{O}(1)$                   |
 
 ## ตัวอย่าง (STL)
 
@@ -40,7 +40,7 @@ author: Tossaporn Saengja
 
 using namespace std;
 
-int main() {
+int main(){
     priority_queue<int, vector<int>, greater<int>> q;
     q.push(3);
     q.push(2);

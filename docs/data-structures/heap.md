@@ -24,7 +24,7 @@ Heap **ไม่ได้เรียงทั้งหมด** รู้แค�
 - ลูกซ้ายของ $i$ คือ $2i + 1$ และลูกขวาคือ $2i + 2$
 - parent ของ $i$ คือ $\left\lfloor \frac{i - 1}{2} \right\rfloor$
 
-Heap ที่มี $n$ node สูงประมาณ $\log_{2}n$ ชั้น การเพิ่มและลบเดินขึ้นหรือลงแค่เส้นทางเดียว จึงใช้เวลา $O(\log n)$
+Heap ที่มี $n$ node สูงประมาณ $\log_{2}n$ ชั้น การเพิ่มและลบเดินขึ้นหรือลงแค่เส้นทางเดียว จึงใช้เวลา $\mathcal{O}(\log n)$
 
 ## Operations (min-heap)
 
@@ -44,19 +44,19 @@ Heap ที่มี $n$ node สูงประมาณ $\log_{2}n$ ชั้�
 
 | Operation                            | เวลา                     |
 |--------------------------------------|--------------------------|
-| ดูค่าน้อยสุด (`top`)                     | $O(1)$                   |
-| insert (`push`)                      | $O(\log n)$ |
-| extract min (`pop`)                  | $O(\log n)$ |
+| ดูค่าน้อยสุด (`top`)                     | $\mathcal{O}(1)$                   |
+| insert (`push`)                      | $\mathcal{O}(\log n)$ |
+| extract min (`pop`)                  | $\mathcal{O}(\log n)$ |
 
 ## Implementation
 
 ```cpp
 vector<int> h;  // min-heap, index เริ่มที่ 0
 
-void push(int x) {
+void push(int x){
     h.push_back(x);
     int i = h.size() - 1;
-    while (i > 0) {
+    while (i > 0){
         int p = (i - 1) / 2;
         if (h[p] <= h[i]) break;
         swap(h[p], h[i]);  // sift up
@@ -64,12 +64,12 @@ void push(int x) {
     }
 }
 
-int pop() {            // คืนและลบค่าน้อยสุด (สมมติว่า heap ไม่ว่าง)
+int pop(){            // คืนและลบค่าน้อยสุด (สมมติว่า heap ไม่ว่าง)
     int top = h[0];
     h[0] = h.back();
     h.pop_back();
     int i = 0, n = h.size();
-    while (true) {
+    while (true){
         int l = 2 * i + 1, r = 2 * i + 2, c = i;
         if (l < n && h[l] < h[c]) c = l;
         if (r < n && h[r] < h[c]) c = r;  // c = ตัวที่น้อยสุดในสามตัว
@@ -83,7 +83,7 @@ int pop() {            // คืนและลบค่าน้อยสุด
 
 ## Heap sort
 
-Push ทุกค่าลง heap แล้ว pop ออกทีละตัว จะได้ค่าเรียงจากน้อยไปมาก ใช้เวลา $O(n\log n)$
+Push ทุกค่าลง heap แล้ว pop ออกทีละตัว จะได้ค่าเรียงจากน้อยไปมาก ใช้เวลา $\mathcal{O}(n\log n)$
 
 ## ใช้ใน STL
 

@@ -34,7 +34,7 @@ author: Tossaporn Saengja
 ## เมื่อไรใช้ tree
 
 - ข้อมูลที่มีลำดับชั้น เช่น ระบบไฟล์ ผังองค์กร
-- เมื่อรวมกับการจัดเรียงบางอย่าง เช่น BST หรือ heap จะค้นหา เพิ่ม และลบได้ใน $O(\log n)$
+- เมื่อรวมกับการจัดเรียงบางอย่าง เช่น BST หรือ heap จะค้นหา เพิ่ม และลบได้ใน $\mathcal{O}(\log n)$
 - โจทย์กราฟจำนวนมากเป็น tree (กราฟ connected ที่ไม่มี cycle)
 
 ## การเก็บ binary tree
@@ -81,7 +81,7 @@ int L[N], R[N];  // L[u], R[u] = ลูกซ้าย/ขวาของ u
 | Level order | ทีละชั้น (BFS)    | `1 2 3 4`                           |
 
 ```cpp
-void preorder(Node* t) {
+void preorder(Node* t){
     if (t == nullptr) return;
     cout << t->data << ' ';
     preorder(t->left);
@@ -97,18 +97,18 @@ void preorder(Node* t) {
 หลายคำถามเกี่ยวกับ tree ตอบได้จากคำตอบของ subtree ซ้ายและขวา
 
 ```cpp
-int size(Node* t) {    // จำนวน node
+int size(Node* t){    // จำนวน node
     if (t == nullptr) return 0;
     return 1 + size(t->left) + size(t->right);
 }
 
-int height(Node* t) {  // ความสูง (tree ว่าง = -1, node เดียว = 0)
+int height(Node* t){  // ความสูง (tree ว่าง = -1, node เดียว = 0)
     if (t == nullptr) return -1;
     return 1 + max(height(t->left), height(t->right));
 }
 ```
 
-ทั้งสองฟังก์ชันเยี่ยมทุก node ครั้งเดียว จึงเป็น $O(n)$
+ทั้งสองฟังก์ชันเยี่ยมทุก node ครั้งเดียว จึงเป็น $\mathcal{O}(n)$
 
 ## Tree ที่มีลูกกี่ตัวก็ได้
 

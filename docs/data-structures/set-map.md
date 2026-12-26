@@ -5,7 +5,7 @@ author: Tossaporn Saengja
 
 ## คำอธิบาย
 
-`set` และ `map` ใน STL เก็บข้อมูล **เรียงลำดับเสมอ** ค้นหา เพิ่ม และลบได้ใน $O(\log n)$ เพราะภายในเป็น [Binary Search Tree](../graph/binary-search-tree.md) ที่คุมความสูงไว้ให้
+`set` และ `map` ใน STL เก็บข้อมูล **เรียงลำดับเสมอ** ค้นหา เพิ่ม และลบได้ใน $\mathcal{O}(\log n)$ เพราะภายในเป็น [Binary Search Tree](../graph/binary-search-tree.md) ที่คุมความสูงไว้ให้
 
 - `set` เก็บ **key** ที่ไม่ซ้ำกัน เหมือนเซตในคณิตศาสตร์
 - `multiset` เหมือน `set` แต่เก็บค่าซ้ำได้
@@ -30,7 +30,7 @@ cout << *s.rbegin();         // 10 = ค่ามากสุด
 
 ### lower_bound & upper_bound
 
-เพราะข้อมูลเรียงอยู่แล้ว จึงหาค่าแรกที่ $\geq x$ หรือ $> x$ ได้ใน $O(\log n)$
+เพราะข้อมูลเรียงอยู่แล้ว จึงหาค่าแรกที่ $\geq x$ หรือ $> x$ ได้ใน $\mathcal{O}(\log n)$
 
 ```cpp
 set<int> s = {10, 20, 30};
@@ -41,7 +41,7 @@ if (it == s.end()) cout << "none";
 ```
 
 !!! warning "คำเตือน"
-    ต้องใช้ `s.lower_bound(x)` ไม่ใช่ `lower_bound(s.begin(), s.end(), x)` เพราะแบบหลังกับ set ใช้เวลา $O(n)$
+    ต้องใช้ `s.lower_bound(x)` ไม่ใช่ `lower_bound(s.begin(), s.end(), x)` เพราะแบบหลังกับ set ใช้เวลา $\mathcal{O}(n)$
 
 ## multiset
 
@@ -62,7 +62,7 @@ map<string, int> cnt;
 cnt["apple"] = 3;          // เพิ่มหรือแก้ค่า
 cnt["banana"]++;           // key ที่ยังไม่มี จะถูกสร้างด้วยค่า 0 ก่อน แล้ว ++ เป็น 1
 
-for (auto [key, value] : cnt) {   // เรียงตาม key
+for (auto [key, value] : cnt){   // เรียงตาม key
     cout << key << ' ' << value << '\n';
 }
 // apple 3
@@ -79,13 +79,13 @@ cnt.erase("apple");
 
 | Operation         | set / map                | vector ที่ไม่เรียง |
 |-------------------|--------------------------|----------------|
-| insert            | $O(\log n)$ | $O(1)$ ท้าย     |
-| ค้นหาว่ามี $x$ หรือไม่ | $O(\log n)$ | $O(n)$         |
-| erase ค่า $x$      | $O(\log n)$ | $O(n)$         |
-| ค่าน้อยสุด/มากสุด     | $O(1)$                   | $O(n)$         |
-| ค่าแรกที่ $\geq x$   | $O(\log n)$ | $O(n)$         |
+| insert            | $\mathcal{O}(\log n)$ | $\mathcal{O}(1)$ ท้าย     |
+| ค้นหาว่ามี $x$ หรือไม่ | $\mathcal{O}(\log n)$ | $\mathcal{O}(n)$         |
+| erase ค่า $x$      | $\mathcal{O}(\log n)$ | $\mathcal{O}(n)$         |
+| ค่าน้อยสุด/มากสุด     | $\mathcal{O}(1)$                   | $\mathcal{O}(n)$         |
+| ค่าแรกที่ $\geq x$   | $\mathcal{O}(\log n)$ | $\mathcal{O}(n)$         |
 
-ถ้าไม่ต้องการลำดับ `unordered_set` และ `unordered_map` ใช้ hash table (ดูบท [Hash Table](hash-table.md)) ซึ่งเร็วกว่า เฉลี่ย $O(1)$ ต่อครั้ง
+ถ้าไม่ต้องการลำดับ `unordered_set` และ `unordered_map` ใช้ hash table (ดูบท [Hash Table](hash-table.md)) ซึ่งเร็วกว่า เฉลี่ย $\mathcal{O}(1)$ ต่อครั้ง
 
 ## Frequency count
 
@@ -95,7 +95,7 @@ map<string, int> freq;
 for (const string& w : words) freq[w]++;
 
 string best;
-for (auto [w, c] : freq) {
+for (auto [w, c] : freq){
     if (best.empty() || c > freq[best]) best = w;
 }
 cout << best << ' ' << freq[best];  // a 3

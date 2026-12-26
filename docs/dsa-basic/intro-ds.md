@@ -60,7 +60,7 @@ vector <int> v;
 for (int i = 0; i < 10; i++) v.push_back(i); // push ค่าตั้งแต่ 0 ถึง 9 เข้าไปใน vector
 for (int i = 0; i < 10; i++) cout << v[i] << ' '; // จะส่งออก 0 1 2 3 4 5 6 7 8 9
 cout << '\n' << v.size() << '\n'; // จะส่งออก 10
-while (!v.empty()) { // เช็คว่า vector ว่างไหม
+while (!v.empty()){ // เช็คว่า vector ว่างไหม
     cout << v.back() << ' '; // ส่งออกตัวท้ายสุดของ vector
     v.pop_back(); // นำค่าท้ายสุดออก
 } // จะส่งออก 9 8 7 6 5 4 3 2 1 0
@@ -88,7 +88,7 @@ vector <vector <int>> q(10, vector <int>(10)); // ประกาศ 2D vector �
 หนึ่งในวิธีการลูปไปใน Array คือ
 
 ```cpp
-for (int i = 0; i < v.size(); i++) {
+for (int i = 0; i < v.size(); i++){
     // ...
 }
 ```
@@ -98,7 +98,7 @@ for (int i = 0; i < v.size(); i++) {
 เช่น `v.begin()` จะคืนค่าเป็น iterator ที่ตำแหน่งเริ่มต้นของ vector (index 0) ส่วน `v.end()` จะคืนค่าเป็น iterator ตำแหน่งที่มากกว่าตัวสุดท้ายของ vector อยู่ 1
 
 ```cpp
-for (vector<int>::iterator it = v.begin(); it != v.end(); it++) { // check ว่าเกินตัวสุดท้ายของ vector หรือยัง
+for (vector<int>::iterator it = v.begin(); it != v.end(); it++){ // check ว่าเกินตัวสุดท้ายของ vector หรือยัง
     // ...
 }
 ```
@@ -106,7 +106,7 @@ for (vector<int>::iterator it = v.begin(); it != v.end(); it++) { // check ว�
 แต่เราสามารถใช้ `auto` แทนการเขียน `vector<int>::iterator` ได้
 
 ```cpp
-for (auto it = v.begin(); it != v.end(); it++) { // check ว่าเกินตัวสุดท้ายของ vector หรือยัง
+for (auto it = v.begin(); it != v.end(); it++){ // check ว่าเกินตัวสุดท้ายของ vector หรือยัง
     // ...
 }
 ```
@@ -114,7 +114,7 @@ for (auto it = v.begin(); it != v.end(); it++) { // check ว่าเกิน�
 นอกจากนี้ เราสามารถลูปไปในทุกตัวของ vector ได้ โดย
 
 ```cpp
-for (auto &e : v) {
+for (auto &e : v){
     // ...
 }
 ```
