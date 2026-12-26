@@ -17,6 +17,8 @@ title: ที่มาและสัญญาอนุญาต
 | [Hash Table](data-structures/hash-table.md) | [Hash Table](https://tossatree.com/cp-website/2011_hash-table.html) | เนื้อหา |
 | [Binary Tree](graph/binary-tree.md) | [Binary Tree](https://tossatree.com/cp-website/2004_binary-tree.html) | เนื้อหา |
 | [Binary Search Tree](graph/binary-search-tree.md) | [Binary Search Tree](https://tossatree.com/cp-website/2003_binary-search-tree.html) | เนื้อหา |
+| [Disjoint Set Union](graph/dsu.md) | [Graph Algorithm](https://tossatree.com/cp-website/3100_graph-algorithm.html) | หัวข้อ Union-Find; ส่วนอื่นเขียนเพิ่ม |
+| [Shortest Path](graph/shortest-path.md) | [Graph Algorithm](https://tossatree.com/cp-website/3100_graph-algorithm.html) | หัวข้อ Weighted shortest path; เพิ่มตัวอย่างและหัวข้อเพิ่ม state |
 | [Introduction to DP](dp/intro.md) | [Dynamic Programming](https://tossatree.com/cp-website/3003_dynamic-programming.html), [Dynamic Programming ขั้นสูง](https://tossatree.com/cp-website/4000_dp.html) | เนื้อหา รวมหัวข้อ Grid paths; เพิ่มลิงก์และโจทย์จาก programming.in.th |
 | [Knapsack](dp/knapsack.md) | [Dynamic Programming ขั้นสูง](https://tossatree.com/cp-website/4000_dp.html) | แนวคิด 0/1 knapsack |
 | [LIS](dp/lis.md) | [Dynamic Programming](https://tossatree.com/cp-website/3003_dynamic-programming.html) | เนื้อหา |

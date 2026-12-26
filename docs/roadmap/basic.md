@@ -71,6 +71,8 @@ title: พื้นฐาน (Basic)
 - [Graph Traversal](../graph/graph-traversal.md)
 - [Binary Tree](../graph/binary-tree.md)
 - [Binary Search Tree](../graph/binary-search-tree.md)
+- [Disjoint Set Union](../graph/dsu.md)
+- [Shortest Path](../graph/shortest-path.md)
 
 ## Dynamic Programming
 
