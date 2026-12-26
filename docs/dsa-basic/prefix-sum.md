@@ -61,21 +61,21 @@ Prefix Sum คือโครงสร้างข้อมูลที่ช่
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
+int main(){
    ios::sync_with_stdio(false);
    cin.tie(nullptr);
 
    int n;
    cin >> n;
    vector<long long> a(n+1, 0), prefix(n+1, 0);
-   for (int i = 1; i <= n; i++) {
+   for (int i = 1; i <= n; i++){
        cin >> a[i];
        prefix[i] = prefix[i-1] + a[i];
    }
 
    int q;
    cin >> q;
-   while (q--) {
+   while (q--){
        int l, r;
        cin >> l >> r;
        cout << prefix[r] - prefix[l-1] << "\n";
@@ -85,4 +85,9 @@ int main() {
 
 ## โจทย์เพิ่มเติม
 
-!unfinished
+- [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
+- [Forest Queries (2 มิติ)](https://cses.fi/problemset/task/1652)
+- [CF 295A: Greg and Array (difference array)](https://codeforces.com/problemset/problem/295/A)
+- [Subarray Divisibility](https://cses.fi/problemset/task/1662)
+- [CF 466C: Number of Ways](https://codeforces.com/problemset/problem/466/C)
+- [CF 816B: Karen and Coffee](https://codeforces.com/problemset/problem/816/B)

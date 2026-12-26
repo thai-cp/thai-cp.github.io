@@ -1,83 +1,80 @@
 site_name: Thailand Competitive Programming Wiki
-site_url: https://thai-cp.github.io/dev/
+site_url: !ENV [SITE_URL, "https://thai-cp.github.io/"]
+
+# lets the custom tags link from the docs root, so links survive under /dev/
+validation:
+  links:
+    absolute_links: relative_to_docs
 
 nav:
   - Home: index.md
-  #- ทั่วไป (General):
-  #    - อะไรคือ Competitive Programming?: general/intro-cp.md
-  #    - สอวน. คอมพิวเตอร์: general/posn.md
-  #    - แหล่งเรียนรู้: general/resources.md
-  #- เริ่มต้น (Beginner):
-  #    - ทั่วไป:
-  #        - บทนำ: beginner/general/intro.md
-  #        - วิธีการรันโปรแกรม: beginner/general/run-code.md
-  #    - การเขียนโปรแกรมภาษา C:
-  #        - Hello, World!: beginner/c/hello-world.md
-  #        - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/c/variable.md
-  #        - การส่งออกและนำเข้าข้อมูล: beginner/c/input-output.md
-  #        - คำสั่ง if - else: beginner/c/if-else.md
-  #        - คำสั่งวนซ้ำ (Loop): beginner/c/loops.md
-  #        - ตัวแปรชุด และสายอักขระ: beginner/c/array.md
-  #        - ฟังก์ชัน: beginner/c/function.md
-  #        - ตัวแปรโครงสร้าง (Struct): beginner/c/struct.md
-  #        - ตัวชี้ (Pointer): beginner/c/pointer.md
-  #    - การเขียนโปรแกรมภาษา C++:
-  #        - Hello, World!: beginner/cpp/hello-world.md
-  #        - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/cpp/variable.md
-  #        - การส่งออกและนำเข้าข้อมูล: beginner/cpp/input-output.md
-  #        - คำสั่ง if - else: beginner/cpp/if-else.md
-  #        - คำสั่งวนซ้ำ (Loop): beginner/cpp/loops.md
-  #        - ตัวแปรชุด และสายอักขระ: beginner/cpp/array.md
-  #        - ฟังก์ชัน: beginner/cpp/function.md
-  #        - ตัวแปรโครงสร้าง (Struct): beginner/cpp/struct.md
-  #        - ตัวชี้ (Pointer): beginner/cpp/pointer.md
-    # - คณิตศาสตร์พื้นฐาน:
-
   - Road Map:
-     - พื้นฐาน (Basic): roadmap/basic.md
+      - พื้นฐาน (Basic): roadmap/basic.md
   - ทั่วไป:
-     - อะไรคือ Competitive Programming?: general/intro-cp.md
-     - สอวน. คอมพิวเตอร์: general/posn.md
-     - แหล่งเรียนรู้: general/resources.md
+      - อะไรคือ Competitive Programming?: general/intro-cp.md
+      - สอวน. คอมพิวเตอร์: general/posn.md
+      - แหล่งเรียนรู้: general/resources.md
+      - ที่มาและสัญญาอนุญาต: credits.md
   - การเขียนโปรแกรมเบื้องต้น:
-     - บทนำ: beginner/general/intro.md
-     - วิธีการรันโปรแกรม: beginner/general/run-code.md
-     - การเขียนโปรแกรมภาษา C:
-       - Hello, World!: beginner/c/hello-world.md
-       - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/c/variable.md
-       - การส่งออกและนำเข้าข้อมูล: beginner/c/input-output.md
-       - คำสั่ง if - else: beginner/c/if-else.md
-       - คำสั่งวนซ้ำ (Loop): beginner/c/loops.md
-       - ตัวแปรชุด และสายอักขระ: beginner/c/array.md
-       - ฟังก์ชัน: beginner/c/function.md
-       - ตัวแปรโครงสร้าง (Struct): beginner/c/struct.md
-       - ตัวชี้ (Pointer): beginner/c/pointer.md
-     - การเขียนโปรแกรมภาษา C++:
-       - Hello, World!: beginner/cpp/hello-world.md
-       - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/cpp/variable.md
-       - การส่งออกและนำเข้าข้อมูล: beginner/cpp/input-output.md
-       - คำสั่ง if - else: beginner/cpp/if-else.md
-       - คำสั่งวนซ้ำ (Loop): beginner/cpp/loops.md
-       - ตัวแปรชุด และสายอักขระ: beginner/cpp/array.md
-       - ฟังก์ชัน: beginner/cpp/function.md
-       - ตัวแปรโครงสร้าง (Struct): beginner/cpp/struct.md
-       - ตัวชี้ (Pointer): beginner/cpp/pointer.md
+      - บทนำ: beginner/general/intro.md
+      - วิธีการรันโปรแกรม: beginner/general/run-code.md
+      - การเขียนโปรแกรมภาษา C:
+          - Hello, World!: beginner/c/hello-world.md
+          - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/c/variable.md
+          - การส่งออกและนำเข้าข้อมูล: beginner/c/input-output.md
+          - คำสั่ง if - else: beginner/c/if-else.md
+          - คำสั่งวนซ้ำ (Loop): beginner/c/loops.md
+          - ตัวแปรชุด และสายอักขระ: beginner/c/array.md
+          - ฟังก์ชัน: beginner/c/function.md
+          - ตัวแปรโครงสร้าง (Struct): beginner/c/struct.md
+          - ตัวชี้ (Pointer): beginner/c/pointer.md
+      - การเขียนโปรแกรมภาษา C++:
+          - Hello, World!: beginner/cpp/hello-world.md
+          - ตัวแปร ชนิดข้อมูล และตัวดำเนินการ: beginner/cpp/variable.md
+          - การส่งออกและนำเข้าข้อมูล: beginner/cpp/input-output.md
+          - คำสั่ง if - else: beginner/cpp/if-else.md
+          - คำสั่งวนซ้ำ (Loop): beginner/cpp/loops.md
+          - ตัวแปรชุด และสายอักขระ: beginner/cpp/array.md
+          - ฟังก์ชัน: beginner/cpp/function.md
+          - ตัวแปรโครงสร้าง (Struct): beginner/cpp/struct.md
+          - ตัวชี้ (Pointer): beginner/cpp/pointer.md
   - โครงสร้างข้อมูลและอัลกอริทึมพื้นฐาน:
-       - Complexity Analysis: dsa-basic/complexity.md
-       - Intro to Data Structures: dsa-basic/intro-ds.md
-       - Binary Search: dsa-basic/binary-search.md
-       - Sorting Algorithms: dsa-basic/sorting.md
-       - Prefix Sum: dsa-basic/prefix-sum.md
-       - Linked List: dsa-basic/linked-list.md
-       - Stack: dsa-basic/stack.md
-       - Queue: dsa-basic/queue.md
-       - Introduction to Graph: dsa-basic/graph-terminology.md
-       - Graph Representaion: dsa-basic/graph-representation.md
-       - Graph Traversal: dsa-basic/graph-traversal.md
+      - Complexity Analysis: dsa-basic/complexity.md
+      - Intro to Data Structures: dsa-basic/intro-ds.md
+      - Recursion: dsa-basic/recursion.md
+      - Binary Search: dsa-basic/binary-search.md
+      - Sorting Algorithms: dsa-basic/sorting.md
+      - Prefix Sum: dsa-basic/prefix-sum.md
+      - Linked List: dsa-basic/linked-list.md
+      - Stack: dsa-basic/stack.md
+      - Queue: dsa-basic/queue.md
+  - โครงสร้างข้อมูล:
+      - Heap: data-structures/heap.md
+      - Priority Queue: data-structures/priority-queue.md
+      - Set & Map: data-structures/set-map.md
+      - Hash Table: data-structures/hash-table.md
+  - กราฟ:
+      - Introduction to Graph: graph/graph-terminology.md
+      - Graph Representation: graph/graph-representation.md
+      - Graph Traversal: graph/graph-traversal.md
+      - Binary Tree: graph/binary-tree.md
+      - Binary Search Tree: graph/binary-search-tree.md
+      - Disjoint Set Union: graph/dsu.md
+      - Shortest Path: graph/shortest-path.md
+  - Dynamic Programming:
+      - Introduction to DP: dp/intro.md
+      - Knapsack: dp/knapsack.md
+      - LCS: dp/lcs.md
+      - LIS: dp/lis.md
+      - Interval DP: dp/interval.md
+  - อื่น ๆ:
+      - Greedy: misc/greedy.md
   - โจทย์: problems/index.md
 
 theme:
+  variant: classic
   name: material
+  language: th
   custom_dir: overrides
   logo: assets/logo.png
   favicon: assets/logo.png
@@ -89,13 +86,13 @@ theme:
       accent: light green
       toggle:
         icon: material/weather-night
-        name: Switch to Light Mode
+        name: Switch to Dark Mode
     - scheme: slate
       primary: green
       accent: light green
       toggle:
         icon: material/weather-sunny
-        name: Switch to Dark Mode
+        name: Switch to Light Mode
   features:
     - navigation.tabs
     - navigation.expand
@@ -110,7 +107,6 @@ markdown_extensions:
       pygments_lang_class: true
   - pymdownx.inlinehilite
   - pymdownx.snippets
-  - pymdownx.superfences
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -136,9 +132,20 @@ markdown_extensions:
 
 extra_css:
   - css/custom.css
+  - css/widgets.css
 
 extra_javascript:
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - js/mermaid-labels.js
+  - js/problem-filter.js
+  - js/widgets/bst.js
+  - js/widgets/coin-change.js
+  - js/widgets/graph.js
+  - js/widgets/hash-table.js
+  - js/widgets/heap.js
+  - js/widgets/interval-scheduling.js
+  - js/widgets/recursion-tree.js
+  - js/widgets/stack-queue.js
+  - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
 
 extra:
   analytics:

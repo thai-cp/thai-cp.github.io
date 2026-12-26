@@ -6,6 +6,7 @@ author: Pakin Olanraktham
 ## เนื้อหา
 
 - **[Thai CP Wiki](https://thai-cp.github.io/)**
+- [คู่มือโอลิมปิกคอมพิวเตอร์](https://tossatree.com/cp-website/) โดย Tossaporn Saengja
 - [Competitive Programmer's Handbook (CPH)](https://cses.fi/book/book.pdf) (ภาษาอังกฤษ)
 - [USACO.guide](https://usaco.guide) (ภาษาอังกฤษ)
 

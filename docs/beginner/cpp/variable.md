@@ -43,13 +43,13 @@ int age = 20; // ค่าของตัวแปรชื่อ age เป็�
 
     เพื่อเป็นตัวอย่าง สามารถรันโค้ดดังต่อไปนี้
 
-    ```c
+    ```cpp
     #include <iostream>
     #include <iomanip>
 
     using namespace std;
 
-    int main() {
+    int main(){
         float a = 0.1;
         cout << fixed << setprecision(10) << a; // ให้แสดงผลทศนิยม 10 หลักของตัวแปร a
     }

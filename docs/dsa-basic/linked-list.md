@@ -144,3 +144,12 @@ Linked list คือ ระบบการจัดเก็บข้อมู�
 
     !!! warning "หมายเหตุ"
         - เนื่องจากในตัวอย่าง และ linked list ส่วนมาก จะเป็น linked list ทางเดียว (เนื่องจากการเขียน 2-way linked list นั้นทั้งเพิ่มขั้นตอนและเปลือง memory) ทำให้ head ของ list สำคัญมาก ๆ ในการเข้าถึง node ต่าง ๆ ใน list จึงไม่ควรแก้ไขข้อมูลใน head node หรือย้ายตำแหน่งของ *head โดยไม่มีเหตุจำเป็นที่สมควร
+
+## โจทย์ฝึกฝน (Practice Problems)
+
+- [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+- [Delete the Middle Node](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/)
+- [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)
+- [Reorder List](https://leetcode.com/problems/reorder-list/)
+- [LRU Cache](https://leetcode.com/problems/lru-cache/)
+- [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/)
