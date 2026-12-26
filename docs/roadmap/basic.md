@@ -66,9 +66,9 @@ title: พื้นฐาน (Basic)
 
 ## กราฟ
 
-- [Introduction to Graph](../dsa-basic/graph-terminology.md)
-- [Graph Representation](../dsa-basic/graph-representation.md)
-- [Graph Traversal](../dsa-basic/graph-traversal.md)
+- [Introduction to Graph](../graph/graph-terminology.md)
+- [Graph Representation](../graph/graph-representation.md)
+- [Graph Traversal](../graph/graph-traversal.md)
 - [Binary Tree](../graph/binary-tree.md)
 - [Binary Search Tree](../graph/binary-search-tree.md)
 

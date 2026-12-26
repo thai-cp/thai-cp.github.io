@@ -112,7 +112,7 @@ int height(Node* t) {  // ความสูง (tree ว่าง = -1, node �
 
 ## Tree ที่มีลูกกี่ตัวก็ได้
 
-โจทย์หลายข้อไม่จำกัดจำนวนลูก ให้เก็บเป็นกราฟแล้วใช้ DFS จากบท [Graph Traversal](../dsa-basic/graph-traversal.md) ได้เลย
+โจทย์หลายข้อไม่จำกัดจำนวนลูก ให้เก็บเป็นกราฟแล้วใช้ DFS จากบท [Graph Traversal](graph-traversal.md) ได้เลย
 
 ## โจทย์ฝึกฝน (Practice Problems)
 
