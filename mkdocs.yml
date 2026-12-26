@@ -133,6 +133,7 @@ extra_css:
   - css/widgets.css
 
 extra_javascript:
+  - js/mermaid-labels.js
   - js/problem-filter.js
   - js/widgets/bst.js
   - js/widgets/coin-change.js
