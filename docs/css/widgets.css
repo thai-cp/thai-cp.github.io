@@ -412,3 +412,75 @@
 .iv-job.is-current rect {
     stroke-width: 3.5;
 }
+
+.widget button[aria-disabled="true"] {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.gw-graph svg {
+    display: block;
+    margin: 0.5rem auto;
+    max-width: 100%;
+    height: auto;
+    font-family: var(--md-code-font-family, monospace);
+    font-size: 14px;
+}
+
+.gw-graph text {
+    fill: var(--text);
+    text-anchor: middle;
+}
+
+.gw-graph marker path {
+    fill: var(--muted);
+}
+
+.gw-edge line {
+    stroke: var(--muted);
+    stroke-width: 1.5;
+}
+
+.gw-edge.is-hl line {
+    stroke: var(--nav-accent);
+    stroke-width: 4;
+}
+
+.gw-edge.is-hl text {
+    font-weight: bold;
+}
+
+.gw-node circle {
+    fill: var(--surface);
+    stroke: var(--border-strong);
+    stroke-width: 1.5;
+}
+
+.gw-node.is-done circle {
+    fill: var(--memo-surface);
+    stroke: var(--memo-border);
+}
+
+.gw-node.is-hl circle {
+    fill: var(--surface-hover);
+    stroke: var(--nav-accent);
+    stroke-width: 3.5;
+}
+
+.md-typeset .gw-table table:not([class]) th,
+.md-typeset .gw-table table:not([class]) td {
+    min-width: 2.2rem;
+}
+
+.gw-edge.is-tree line {
+    stroke: var(--memo-border);
+    stroke-width: 3;
+}
+
+.gw-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    min-height: 2.4rem;
+}

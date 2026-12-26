@@ -137,6 +137,7 @@ extra_javascript:
   - js/problem-filter.js
   - js/widgets/bst.js
   - js/widgets/coin-change.js
+  - js/widgets/graph.js
   - js/widgets/hash-table.js
   - js/widgets/heap.js
   - js/widgets/interval-scheduling.js

@@ -76,6 +76,10 @@ Time Complexity : $\mathcal{O}(n + m)$
 > Example: DFS บน Graph ทั่วไป
 <img src="../../assets/graph-traversal/dfs-recursive.webp" alt = "" width="800">
 
+กด “ขั้นถัดไป” เพื่อดู recursive DFS ทีละขั้น เส้นสีเขียวคือ edge ของ DFS tree
+
+<div class="widget" data-widget="dfs"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
 ### DFS บน tree โดยการเขียน Recursive Function
 
 * ถ้า DFS บน tree ไม่จําเป็นต้องเก็บค่า visited ใน array ก็ได้ แต่ recursive โดยส่งต่อเลข vertex ของ parent แทน  
@@ -195,6 +199,10 @@ Time Complexity : $\mathcal{O}(n + m)$
 * เมื่อมีการ loop ต่อไปเรื่อยๆ จะมี vertex ในกราฟที่ถูกเยี่ยมมากขึ้นเรื่อยๆ จนสุดท้าย loop จะทำงานเสร็จเมื่อทุก vertex ที่ไปหาได้จากจุดเริ่มต้นนั้นถูกเยี่ยมหมดแล้ว
 * สังเกตว่าเมื่อจด vertex ปัจจุบันว่า visited ไว้ก่อนที่จะสำรวจต่อไป ทำให้ระหว่างสำรวจต่อ จะไม่มีการสำรวจจาก vertex เดิมซ้ำอีกแล้ว
 
+กด “ขั้นถัดไป” เพื่อดูว่าใน stack มีอะไรบ้าง ลำดับที่เยี่ยมไม่เหมือนแบบ recursive เพราะ stack หยิบตัวที่ใส่ทีหลังสุดออกก่อน
+
+<div class="widget" data-widget="dfs-stack"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
 ### DFS บนกราฟที่ไม่เชื่อมต่อกันทั้งหมด
 
 * สำหรับกราฟที่ไม่เชื่อมต่อกันทั้งหมด การสำรวจโดยเริ่มจาก vertex เริ่มต้นเพียงจุดเดียวอาจสำรวจได้ไม่ครบทั้งกราฟ เพราะอาจมีบาง vertex ที่เข้าถึงจากจุดเริ่มต้นไม่ได้
@@ -203,7 +211,7 @@ Time Complexity : $\mathcal{O}(n + m)$
 > Code: ตัวอย่างการสำรวจกราฟที่ไม่เชื่อมต่อกันทั้งหมด โดยใช้ DFS
 
 ```c++
-for(int src=0; src<n; src++) {
+for(int src=0; src<n; src++){
     // หากสำรวจ vertex นั้นไปแล้วให้ข้าม
     if(visited[src]) continue;
 
@@ -307,6 +315,10 @@ Time Complexity : $\mathcal{O}(n + m)$
 > Example: BFS บน Graph ทั่วไป
 <img src="../../assets/graph-traversal/bfs-queue.webp" alt="" width="800">
 
+กด “ขั้นถัดไป” เพื่อดูว่าใน queue มีอะไรบ้าง สังเกตว่า BFS เยี่ยม vertex ที่อยู่ใกล้จุดเริ่มต้นครบก่อน
+
+<div class="widget" data-widget="bfs"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
 ### BFS บนกราฟที่ไม่เชื่อมต่อกันทั้งหมด
 
 * สำหรับกราฟที่ไม่เชื่อมต่อกันทั้งหมด การสำรวจโดยเริ่มจาก vertex เริ่มต้นเพียงจุดเดียวอาจสำรวจได้ไม่ครบทั้งกราฟ เพราะอาจมีบาง vertex ที่เข้าถึงจากจุดเริ่มต้นไม่ได้
@@ -342,7 +354,6 @@ for(int src=0; src<n; src++){
 Time Complexity : $\mathcal{O}(n + m)$
 
 ## โจทย์
-
 
 * [Counting Rooms](https://cses.fi/problemset/task/1192)
 * [Labyrinth](https://cses.fi/problemset/task/1193)
