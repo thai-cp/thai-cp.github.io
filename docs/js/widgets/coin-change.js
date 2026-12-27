@@ -177,6 +177,14 @@ const CoinChange = (() => {
             const base = readInputs(root);
             const guessMode = root.querySelector('[name="guess-mode"]').checked;
             if (!base) {
+                // drop the old run so no control can act on inputs no longer shown
+                s = null;
+                root.querySelector(".widget-table").innerHTML = "";
+                root.querySelector(".widget-summary").textContent = "";
+                root.querySelector(".guess-row").hidden = true;
+                ["back", "next", "all"].forEach((act) => {
+                    root.querySelector(`[data-act="${act}"]`).disabled = true;
+                });
                 root.querySelector(".widget-explain").textContent =
                     "ใส่เหรียญเป็นจำนวนเต็ม 1-50 คั่นด้วย , และ n ระหว่าง 1-40";
                 return;
@@ -210,8 +218,8 @@ const CoinChange = (() => {
         };
         root.addEventListener("click", (event) => {
             const act = event.target.dataset?.act;
-            if (!act || !s) return;
             if (act === "reset") return reset();
+            if (!act || !s) return;
             s.message = "";
             actions[act]();
             render(root, s);
@@ -219,7 +227,7 @@ const CoinChange = (() => {
         root.querySelector('[name="guess"]').addEventListener(
             "keydown",
             (event) => {
-                if (event.key !== "Enter") return;
+                if (event.key !== "Enter" || !s) return;
                 checkGuess(root, s);
                 render(root, s);
             },

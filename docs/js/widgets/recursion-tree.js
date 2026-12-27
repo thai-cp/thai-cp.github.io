@@ -210,7 +210,8 @@ const RecursionTree = (() => {
             const input = root.querySelector('[name="n"]');
             const memoBox = root.querySelector('[name="memo"]');
             input.max = fn.max;
-            const n = Math.min(Math.max(Number(input.value) || 0, 0), fn.max);
+            const whole = Math.trunc(Number(input.value)) || 0;
+            const n = Math.min(Math.max(whole, 0), fn.max);
             input.value = n;
             memoBox.disabled = key !== "fib";
             const t = trace(key, n, key === "fib" && memoBox.checked);

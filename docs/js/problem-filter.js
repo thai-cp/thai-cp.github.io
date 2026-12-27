@@ -80,6 +80,8 @@ document.addEventListener("DOMContentLoaded", () => {
         clear.hidden = !keys.some((key) => chosen.get(key));
     };
     form.addEventListener("change", apply);
+    // Enter on a radio submits the form, which would reload the page and drop the filters
+    form.addEventListener("submit", (event) => event.preventDefault());
     // the radios are only restored after the reset event has finished
     form.addEventListener("reset", () => setTimeout(apply));
     list.before(form);

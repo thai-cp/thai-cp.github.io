@@ -196,7 +196,10 @@ const HashTable = (() => {
         root.addEventListener("click", (event) => {
             const act = event.target.dataset?.act;
             if (!act) return;
-            const k = Number(val("key")) || 0;
+            // slots are indexed by k mod m, so only whole keys work
+            const k = Math.trunc(Number(val("key"))) || 0;
+            if (act === "insert" || act === "search")
+                root.querySelector('[name="key"]').value = k;
             if (act === "insert") {
                 s.frames = insert(s.table, k);
                 s.table = s.frames.at(-1).t;
