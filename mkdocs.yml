@@ -100,6 +100,33 @@ theme:
     # - navigation.sections
     # - navigation.instant
 
+# listing plugins turns off the default ones, so search has to be named
+plugins:
+  - search
+  # the beginner lessons used to live under prog-basic/
+  - redirects:
+      redirect_maps:
+        prog-basic/index.md: beginner/general/intro.md
+        prog-basic/run-code.md: beginner/general/run-code.md
+        prog-basic/c/array.md: beginner/c/array.md
+        prog-basic/c/function.md: beginner/c/function.md
+        prog-basic/c/hello-world.md: beginner/c/hello-world.md
+        prog-basic/c/if-else.md: beginner/c/if-else.md
+        prog-basic/c/input-output.md: beginner/c/input-output.md
+        prog-basic/c/loops.md: beginner/c/loops.md
+        prog-basic/c/pointer.md: beginner/c/pointer.md
+        prog-basic/c/struct.md: beginner/c/struct.md
+        prog-basic/c/variable.md: beginner/c/variable.md
+        prog-basic/cpp/array.md: beginner/cpp/array.md
+        prog-basic/cpp/function.md: beginner/cpp/function.md
+        prog-basic/cpp/hello-world.md: beginner/cpp/hello-world.md
+        prog-basic/cpp/if-else.md: beginner/cpp/if-else.md
+        prog-basic/cpp/input-output.md: beginner/cpp/input-output.md
+        prog-basic/cpp/loops.md: beginner/cpp/loops.md
+        prog-basic/cpp/pointer.md: beginner/cpp/pointer.md
+        prog-basic/cpp/struct.md: beginner/cpp/struct.md
+        prog-basic/cpp/variable.md: beginner/cpp/variable.md
+
 markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true

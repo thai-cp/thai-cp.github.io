@@ -74,7 +74,7 @@ Time Complexity : $\mathcal{O}(n + m)$
 * DFS สามารถ ทำให้ graph ใดๆ เป็น rooted tree ตามทางที่ search ไปได้ด้วย และ tree นั้นเรียกว่า DFS tree
 
 > Example: DFS บน Graph ทั่วไป
-<img src="../../assets/graph-traversal/dfs-recursive.webp" alt = "" width="800">
+<img src="../assets/graph-traversal/dfs-recursive.webp" alt = "" width="800">
 
 กด “ขั้นถัดไป” เพื่อดู recursive DFS ทีละขั้น เส้นสีเขียวคือ edge ของ DFS tree
 
@@ -121,7 +121,7 @@ int main(){
 Time Complexity : $\mathcal{O}(n + m)$
 
 > Example: DFS บน Tree
-<img src="../../assets/graph-traversal/dfs-recursive-tree.webp" alt="" width="800">
+<img src="../assets/graph-traversal/dfs-recursive-tree.webp" alt="" width="800">
 
 ### DFS โดยใช้ Stack
 
@@ -313,7 +313,7 @@ Time Complexity : $\mathcal{O}(n + m)$
 * BFS สามารถ ทำให้ graph ใดๆ เป็น Rooted Tree ตามทางที่ search ไปได้ด้วย Tree นั้นเรียกว่า BFS Tree
 
 > Example: BFS บน Graph ทั่วไป
-<img src="../../assets/graph-traversal/bfs-queue.webp" alt="" width="800">
+<img src="../assets/graph-traversal/bfs-queue.webp" alt="" width="800">
 
 กด “ขั้นถัดไป” เพื่อดูว่าใน queue มีอะไรบ้าง สังเกตว่า BFS เยี่ยม vertex ที่อยู่ใกล้จุดเริ่มต้นครบก่อน
 

@@ -33,7 +33,7 @@ level: Beginner
 3. ใน Terminal (ที่พึ่งเปิดขึ้นมาของ MSYS2) ให้รัน
 
 ```shell
-pacman -S --needed base-devel mingw-w64-ucrt-x86_64-gcc
+pacman -S --needed base-devel mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-gdb
 ```
 
 4. กด Enter เมื่อถามว่า `Enter a selection (default=all)` แล้วจึงกด Y หากถามว่าจะทำต่อหรือไม่ จนเสร็จสิ้น
@@ -47,9 +47,10 @@ pacman -S --needed base-devel mingw-w64-ucrt-x86_64-gcc
 ```bash
 gcc --version
 g++ --version
+gdb --version
 ```
 
-หากติดตั้งสำเร็จ จะได้ version ของ GCC, G++
+หากติดตั้งสำเร็จ จะได้ version ของ GCC, G++, GDB
 
 ### Linux (Ubuntu)
 
@@ -61,7 +62,7 @@ g++ --version
 
 **การติดตั้ง Compiler**
 
-1. รัน `sudo apt-get update && sudo apt-get install build-essential`
+1. รัน `sudo apt-get update && sudo apt-get install build-essential gdb`
 
 ### MacOS
 
@@ -79,7 +80,7 @@ g++ --version
 
 <div style="margin: 1em 0;">
     <video controls muted loop style="width:100%; border:1px solid #ccc; border-radius:6px;">
-        <source src="../../../assets/vscode.mp4" type="video/mp4" />
+        <source src="../../assets/vscode.mp4" type="video/mp4" />
     เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอนี้
     </video>
 </div>
