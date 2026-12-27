@@ -1,12 +1,109 @@
 /* Hide vertical scrollbar but keep scrolling */
 .md-sidebar__scrollwrap {
-  overflow-y: scroll;          /* allow scrolling */
-  scrollbar-width: none;       /* Firefox */
-  -ms-overflow-style: none;    /* IE 10+ */
+    overflow-y: scroll; /* allow scrolling */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
 }
 
 /* Chrome, Edge, Safari */
 .md-sidebar__scrollwrap::-webkit-scrollbar {
-  width: 0px;
-  background: transparent;     /* optional: just to be safe */
+    width: 0px;
+    background: transparent; /* optional: just to be safe */
+}
+
+/* Problem list filter chips (js/problem-filter.js) */
+.problem-filter {
+    margin: 1em 0;
+    padding: 0.8rem;
+    border: 0.05rem solid var(--md-default-fg-color--lightest);
+    border-radius: 0.5rem;
+}
+
+.problem-filter__row {
+    display: flex;
+    gap: 0.4rem 0.8rem;
+    margin-bottom: 0.6rem;
+}
+
+.problem-filter__name {
+    flex: 0 0 4.5rem;
+    padding-top: 0.2rem;
+    font-weight: 700;
+    color: var(--md-default-fg-color--light);
+}
+
+.problem-filter__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+
+.problem-filter__chip {
+    position: relative;
+    cursor: pointer;
+}
+
+/* hidden, but still focusable and announced */
+.problem-filter__chip input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.problem-filter__chip span {
+    display: block;
+    padding: 0.15rem 0.6rem;
+    border: 0.05rem solid var(--md-default-fg-color--lightest);
+    border-radius: 2rem;
+    transition:
+        background-color 0.15s,
+        border-color 0.15s;
+}
+
+.problem-filter__chip small {
+    margin-left: 0.35rem;
+    opacity: 0.65;
+}
+
+.problem-filter__chip:hover span {
+    border-color: var(--md-primary-fg-color);
+}
+
+/* darker than the theme green so white text stays readable */
+.problem-filter__chip input:checked + span {
+    background: #2e7d32;
+    border-color: #2e7d32;
+    color: #fff;
+}
+
+.problem-filter__chip input:checked + span small {
+    opacity: 0.85;
+}
+
+.problem-filter__chip input:focus-visible + span {
+    outline: 0.1rem solid var(--md-accent-fg-color);
+    outline-offset: 0.1rem;
+}
+
+.problem-filter__status {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.8rem;
+    color: var(--md-default-fg-color--light);
+}
+
+.problem-filter__clear {
+    color: var(--md-typeset-a-color);
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 44.984375em) {
+    .problem-filter__row {
+        flex-direction: column;
+    }
+
+    .problem-filter__name {
+        flex-basis: auto;
+    }
 }
