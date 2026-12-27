@@ -20,9 +20,9 @@ Sorting Algorithms หรืออัลกอริทึมการเรี�
 ### รูปแบบการใช้งาน
 
 ```cpp
-for (int i = 0; i < n; i++) {
-    for (int j = 0; j < n-1; j++) {
-        if (array[j] > array[j+1]) {
+for (int i = 0; i < n; i++){
+    for (int j = 0; j < n-1; j++){
+        if (array[j] > array[j+1]){
             swap(array[j],array[j+1]);
         }
     }
@@ -33,7 +33,7 @@ for (int i = 0; i < n; i++) {
 
 <div style="margin: 1em 0;">
     <video controls muted loop style="max-width:480px; width:100%; border:1px solid #ccc; border-radius:6px;">
-        <source src="../../assets/bubble-sort.mp4" type="video/mp4" />
+        <source src="../assets/bubble-sort.mp4" type="video/mp4" />
     เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอนี้
     </video>
 </div>

@@ -1,0 +1,16 @@
+{#-
+  Theme copy of this partial, plus the link to the credits page
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }} · <a href="{{ 'credits/' | url }}">ที่มา</a>
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  {% endif %}
+</div>

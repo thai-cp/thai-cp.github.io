@@ -2,5 +2,6 @@
 .venv/
 venv/
 /site
+.cache/
 __pycache__/
 config.sh

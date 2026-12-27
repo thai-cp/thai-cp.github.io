@@ -60,8 +60,8 @@ Binary search สามารถทำได้โดยมีขั้นตอ
 
 ถ้าเกิดมีหนังสือ n เล่ม
 
-- วิธีที่ 1 (sequential search) ตรวจสอบอย่างมาก n ครั้ง หรือ $O(n)$
-- วิธีที่ 2 (binary search) ตรวจสอบอย่างมาก $\lceil \log_2 n\rceil$ ครั้ง หรือ $O(\log n)$
+- วิธีที่ 1 (sequential search) ตรวจสอบอย่างมาก n ครั้ง หรือ $\mathcal{O}(n)$
+- วิธีที่ 2 (binary search) ตรวจสอบอย่างมาก $\lceil \log_2 n\rceil$ ครั้ง หรือ $\mathcal{O}(\log n)$
 
 !!! info "ข้อสังเกต"
     Binary search สามารถใช้ได้กับข้อมูลที่มีการเรียงแล้วเท่านั้น
@@ -77,9 +77,9 @@ Binary search สามารถทำได้โดยมีขั้นตอ
 
     $1 \leq a_1, ..., a_n \leq 10^9$
 
-สังเกตว่า ในโจทย์ข้อนี้ ถ้าหากตรวจสอบทุกตัวเลข ในแต่ละคำถาม จะใช้เวลา $O(nq)$ ซึ่งไม่พอต่อขอบเขตข้อมูลของโจทย์
+สังเกตว่า ในโจทย์ข้อนี้ ถ้าหากตรวจสอบทุกตัวเลข ในแต่ละคำถาม จะใช้เวลา $\mathcal{O}(nq)$ ซึ่งไม่พอต่อขอบเขตข้อมูลของโจทย์
 
-เราสามารถหาว่า มีเลขกี่ตัวที่น้อยกว่าหรือเท่ากับ $A$ ได้ ใน $O(\log n)$ ด้วย binary search โดย:
+เราสามารถหาว่า มีเลขกี่ตัวที่น้อยกว่าหรือเท่ากับ $A$ ได้ ใน $\mathcal{O}(\log n)$ ด้วย binary search โดย:
 
 1. กำหนดตำแหน่งข้อมูลที่น้อย และมากที่สุดที่เป็นไปได้ (ให้ $L=0,R=n$)
 2. หาค่าตรงกลาง ระหว่าง $L$ กับ $R$ ให้ค่านี้เป็น $mid$
@@ -96,10 +96,10 @@ Binary search สามารถทำได้โดยมีขั้นตอ
 
 สรุป Time complexity:
 
-- การรับข้อมูล: $O(n)$
-- ถามแต่ละคำถาม: $O(\log n) \rightarrow$ ถาม 2$q$ ครั้ง จะได้ time complexity เป็น $O(q \log n)$
+- การรับข้อมูล: $\mathcal{O}(n)$
+- ถามแต่ละคำถาม: $\mathcal{O}(\log n) \rightarrow$ ถาม 2$q$ ครั้ง จะได้ time complexity เป็น $\mathcal{O}(q \log n)$
 
-Time complexity รวม: $O(n+q \log n)$ ซึ่งเพียงพอต่อความต้องการของโจทย์
+Time complexity รวม: $\mathcal{O}(n+q \log n)$ ซึ่งเพียงพอต่อความต้องการของโจทย์
 
 ตัวอย่างโค้ด (ไม่ใช้ `std::upper_bound`)
 
@@ -110,11 +110,11 @@ using namespace std;
 
 int n, q, arr[100001];
 
-int search(int num) {
+int search(int num){
     int l = 0, r = n;
-    while(l < r) {
+    while(l < r){
         int mid = (l+r)/2;
-        if(arr[mid] <= num) {
+        if(arr[mid] <= num){
             l = mid+1;
         } else {
             r = mid;
@@ -122,13 +122,13 @@ int search(int num) {
     }
     return l;
 }
-int main() {
+int main(){
     cin >> n >> q;
-    for(int i=0; i<n; i++) {
+    for(int i=0; i<n; i++){
         cin >> arr[i];
     }
     sort(arr, arr+n);
-    for(int i=0; i<q; i++) {
+    for(int i=0; i<q; i++){
         int a, b;
         cin >> a >> b;
         cout << search(b) - search(a-1) << "\n";
@@ -148,14 +148,14 @@ using namespace std;
 
 int n, q, arr[100001];
 
-int main() {
+int main(){
     int n, q;
     cin >> n >> q;
-    for(int i=0; i<n; i++) {
+    for(int i=0; i<n; i++){
         cin >> arr[i];
     }
     sort(arr, arr+n);
-    for(int i=0; i<q; i++) {
+    for(int i=0; i<q; i++){
         int x, y;
         cin >> x >> y;
         cout << upper_bound(arr, arr+n, y) - upper_bound(arr, arr+n, x-1) << "\n";
@@ -164,7 +164,7 @@ int main() {
 ```
 
 !!! note "คำแนะนำ"
-    ถ้าเกิดข้อมูลไม่ได้เรียงมาให้ กล่าวคือ $a_i \leq a_{i+1}$ ไม่เป็นจริงเสมอไป สามารถจัดเรียงข้อมูลโดยใช้ `std::sort` (หรืออาจเป็นฟังก์ชั่นอื่นในภาษาอื่น) ก่อน เพื่อทำขึ้นตอนต่อไปได้ ซึ่งมี Time complexity เป็น $O(n \log n)$
+    ถ้าเกิดข้อมูลไม่ได้เรียงมาให้ กล่าวคือ $a_i \leq a_{i+1}$ ไม่เป็นจริงเสมอไป สามารถจัดเรียงข้อมูลโดยใช้ `std::sort` (หรืออาจเป็นฟังก์ชั่นอื่นในภาษาอื่น) ก่อน เพื่อทำขึ้นตอนต่อไปได้ ซึ่งมี Time complexity เป็น $\mathcal{O}(n \log n)$
 
 !problems [CF-706B, TOI14-nbk, TOI18-shopping, CF-2112C]
 
@@ -181,11 +181,11 @@ int main() {
 
     $1\leq t_i\leq 10^6$ สำหรับ $1\leq i\leq m$
 
-ถ้าเกิดลองเปลี่ยนโจทย์ จากหาเวลาที่น้อยที่สุด เป็น จงหาว่า เวลา $k$ นาที สามารถนำสินค้าขึ้นเรือทันหรือไม่ จะเป็นโจทย์ที่ง่ายขึ้นมาก สามารถแก้ได้ใน $O(m)$ โดยกุลีคนที่ $i$ สามารถขนสินค้าได้ $\lfloor \frac{k}{t_i}\rfloor$ ชิ้น ตามโค้ดด้านล่าง (ให้ arr[i] แทนค่า $t_i$)
+ถ้าเกิดลองเปลี่ยนโจทย์ จากหาเวลาที่น้อยที่สุด เป็น จงหาว่า เวลา $k$ นาที สามารถนำสินค้าขึ้นเรือทันหรือไม่ จะเป็นโจทย์ที่ง่ายขึ้นมาก สามารถแก้ได้ใน $\mathcal{O}(m)$ โดยกุลีคนที่ $i$ สามารถขนสินค้าได้ $\lfloor \frac{k}{t_i}\rfloor$ ชิ้น ตามโค้ดด้านล่าง (ให้ arr[i] แทนค่า $t_i$)
 
 ```cpp
 long long sum = 0;
-for(int i=1; i<=m; i++) {
+for(int i=1; i<=m; i++){
     sum += k/arr[i];
 }
 return sum;
@@ -229,7 +229,7 @@ return sum;
 
 สรุป $L = R = 24$ คำตอบคือ 24 นาที
 
-Time Complexity ของวิธีนี้ จะได้ว่า ในตรวจสอบ 1 ครั้งใช้เวลา $O(m)$ และจะทำการรันฟังก์ชันทั้งหมด $\log (n\min(t_i))$ ครั้ง ทำให้ Time complexity รวมเป็น $O(m \log (n\min(t_i)))$ หรือประมาณ $O(m \log n)$ ซึ่งเพียงพอต่อความต้องการของโจทย์
+Time Complexity ของวิธีนี้ จะได้ว่า ในตรวจสอบ 1 ครั้งใช้เวลา $\mathcal{O}(m)$ และจะทำการรันฟังก์ชันทั้งหมด $\log (n\min(t_i))$ ครั้ง ทำให้ Time complexity รวมเป็น $\mathcal{O}(m \log (n\min(t_i)))$ หรือประมาณ $\mathcal{O}(m \log n)$ ซึ่งเพียงพอต่อความต้องการของโจทย์
 
 ตัวอย่างโค้ด
 
@@ -240,23 +240,23 @@ using namespace std;
 
 long long n, m, arr[1000010], l=1, r=1e18, mid; // ให้ค่า R เป็น 10^18 ไปเลย
 
-long long find_sum(long long k) {
+long long find_sum(long long k){
     long long sum = 0;
-    for(int i=1; i<=m; i++) {
+    for(int i=1; i<=m; i++){
         sum += k/arr[i];
     }
     return sum;
 }
 
-int main() {
+int main(){
     cin.tie(0)->sync_with_stdio(0);
     cin >> m >> n;
-    for(int i=1; i<=m; i++) {
+    for(int i=1; i<=m; i++){
         cin >> arr[i];
     }
-    while(l < r) {
+    while(l < r){
         mid = (l+r)/2;
-        if(find_sum(mid) < n) {
+        if(find_sum(mid) < n){
             l = mid+1;
         } else {
             r = mid;
@@ -272,3 +272,13 @@ int main() {
     - ควรคิดถึงเคสพิเศษ ก่อนลงมือเขียนโค้ด เช่น $n=0, m=0$ (ซึ่งในโจทย์ข้อนี้ไม่มี)
 
 !problems [CSES-1620, c2-ds66-3M, prog-1107, CSES-2422, TOI19-merge, CF-1486D, o58-evergreen]
+
+## โจทย์ฝึกฝน (Practice Problems)
+
+- [Factory Machines](https://cses.fi/problemset/task/1620)
+- [Array Division](https://cses.fi/problemset/task/1085)
+- [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
+- [CF 1201C: Maximum Median](https://codeforces.com/problemset/problem/1201/C)
+- [Multiplication Table](https://cses.fi/problemset/task/2422)
+- [ABC149 E: Handshake](https://atcoder.jp/contests/abc149/tasks/abc149_e)
+- [CF 1370D: Odd-Even Subsequence](https://codeforces.com/problemset/problem/1370/D)

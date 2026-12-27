@@ -17,11 +17,11 @@ Function (ฟังก์ชัน) คือกลุ่มของคำส�
 ```c
 #include <stdio.h>
 
-void hello() { 
+void hello(){ 
     printf("Hello!\n"); 
 }
 
-int main() {
+int main(){
     hello(); // เรียกใช้ฟังก์ชัน
 }
 // output คือ Hello!
@@ -34,11 +34,11 @@ int main() {
 ```c
 #include <stdio.h>
 
-void hello() { 
+void hello(){ 
     printf("Hello!\n"); 
 }
 
-int main() {
+int main(){
     hello();
     hello();
     hello();
@@ -56,7 +56,7 @@ Hello!
 แน่นอนว่า ฟังก์ชันสามารถรับค่าเข้าไปประมวลผล และคืนค่าออกมาได้ ลองดูโครงสร้างฟังก์ชันดังต่อไปนี้
 
 ```c
-return_type function_name(parameter1, parameter2, ...) {
+return_type function_name(parameter1, parameter2, ...){
     // คำสั่งต่าง ๆ
     return value; // ส่งค่ากลับ (ถ้ามี)
 }
@@ -73,11 +73,11 @@ return_type function_name(parameter1, parameter2, ...) {
 #include <stdio.h>
 
 // มี parameter แต่ไม่มี return
-void printSum(int a, int b) { 
+void printSum(int a, int b){ 
     printf("%d + %d = %d\n", a, b, a+b); 
 }
 
-int main() {
+int main(){
     printSum(5, 7); // output คือ "5 + 7 = 12"
 }
 ```
@@ -90,11 +90,11 @@ int main() {
 #include <stdio.h>
 
 // มี parameter และมี return
-int add(int x, int y) { 
+int add(int x, int y){ 
     return x+y; 
 }
 
-int main() {
+int main(){
     int result = add(10, 20); // สามารถนำค่านี้ไปใช้ต่อได้
     printf("%d\n", result); // output คือ 30
 }
@@ -108,26 +108,26 @@ int main() {
 #include <stdio.h>
 
 // ไม่มี parameter และไม่มี return
-void hello() { 
+void hello(){ 
     printf("Hello!\n"); 
 }
 
 // มี parameter แต่ไม่มี return
-void printSum(int a, int b) { 
+void printSum(int a, int b){ 
     printf("%d + %d = %d\n", a, b, a+b); 
 }
 
 // ไม่มี parameter แต่มี return
-int getNum() { 
+int getNum(){ 
     return 42; 
 }
 
 // มี parameter และมี return
-int add(int x, int y) { 
+int add(int x, int y){ 
     return x+y; 
 }
 
-int main() {
+int main(){
     // เรียกใช้แต่ละฟังก์ชัน
     hello(); // output คือ "Hello!"
     
@@ -147,8 +147,8 @@ int main() {
     พิจารณาโค้ดตัวอย่างต่อไปนี้
 
     ```c
-    void checkAge(int age) {
-        if(age < 18) {
+    void checkAge(int age){
+        if(age < 18){
             printf("Not allowed\n");
         } else {
             printf("Allowed\n");
@@ -157,8 +157,8 @@ int main() {
     ```
 
     ```c
-    void checkAge(int age) {
-        if(age < 18) {
+    void checkAge(int age){
+        if(age < 18){
             printf("Not allowed\n");
             return; // หยุดการทำงานของฟังก์ชันไปในตัว
         }
@@ -174,11 +174,11 @@ int main() {
     ```c
     #include <stdio.h>
 
-    float triangle_area(int H, int B) { // ประกาศฟังก์ชัน ชื่อว่า "triangle_area" ซึ่งรับค่าเป็นจำนวนเต็ม 2 ตัว และคืนค่าออกมาเป็นทศนิยม
+    float triangle_area(int H, int B){ // ประกาศฟังก์ชัน ชื่อว่า "triangle_area" ซึ่งรับค่าเป็นจำนวนเต็ม 2 ตัว และคืนค่าออกมาเป็นทศนิยม
         return ((float) H) * B / 2; // เปลี่ยน H ให้เป็นทศนิยมก่อน เพื่อที่จะได้คำตอบออกมาเป็นทศนิยม แล้วนำไปเข้าสูตร พื้นที่ = 1/2 * ฐาน * สูง
     }
 
-    int main() {
+    int main(){
         printf("%.2f\n", triangle_area(5, 10)); // จะได้ output ออกมาเป็น 25.00
     }
     ```
@@ -192,9 +192,9 @@ int main() {
 ```c
 #include <stdio.h>
 
-int main() {
+int main(){
     int x = 5;
-    if(x == 5) {
+    if(x == 5){
         int y = 2;
     }
     printf("%d", y) // compile error
@@ -208,9 +208,9 @@ int main() {
 ```c
 #include <stdio.h>
 
-int main() {
+int main(){
     int x = 5, y;
-    if(x == 5) {
+    if(x == 5){
         y = 2;
     }
     printf("%d", y); // output คือ 2
@@ -228,11 +228,11 @@ int main() {
 
 int count = 0;
 
-void increase_count() {
+void increase_count(){
     count = count + 1; // เพิ่มค่า count ด้วย 1
 }
 
-int main() {
+int main(){
     increase_count(); // count = 0 + 1 = 1
     increase_count(); // count = 1 + 1 = 2
     increase_count(); // count = 2 + 1 = 3
@@ -256,11 +256,11 @@ int main() {
 
 int add(int, int);
 
-int main() {
+int main(){
     printf("%d", add(1, 2)); // output คือ 3
 }
 
-int add(int x, int y) {
+int add(int x, int y){
     return x+y;
 }
 ```
@@ -274,7 +274,7 @@ prototype เป็นเหมือนประโยคที่บอกข�
 Recursive Function คือฟังก์ชันที่ เรียกใช้งานตัวเอง ภายในฟังก์ชันเดียวกัน ใช้เมื่อปัญหาสามารถแบ่งออกเป็นปัญหาย่อยๆ ที่มีลักษณะเหมือนกัน
 
 ```c
-return_type function_name(parameters) {
+return_type function_name(parameters){
     if (เงื่อนไขหยุดทำงาน)  // base case หรือกรณีฐาน
         return ค่าบางอย่าง;
     else
@@ -292,12 +292,12 @@ return_type function_name(parameters) {
 ```c
 #include <stdio.h>
 
-int factorial(int n) {
+int factorial(int n){
     if (n == 0) return 1;        // base case คือ เมื่อ n เป็น 0 ให้คืนค่า 1
     return n * factorial(n - 1); // recursive case คือ เมื่อ n > 0 ให้คืนค่า n * factorial(n-1) [จาก n! = n * (n-1)!]
 }
 
-int main() {
+int main(){
     int num = 5;
     printf("%d! = %d\n", num, factorial(num)); // จะได้ output คือ "5! = 120"
     return 0;
@@ -323,11 +323,11 @@ factorial(5)
     ```c
     #include <stdio.h>
 
-    int factorial(int n) {
+    int factorial(int n){
         return n * factorial(n - 1);
     }
 
-    int main() {
+    int main(){
         int num = 5;
         printf("%d! = %d\n", num, factorial(num));
         return 0;
@@ -369,7 +369,7 @@ factorial(5)
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main(){
     printf("abs(-12) = %d\n", abs(-12));          // 12
 
     char a[] = "123";
@@ -410,19 +410,19 @@ void qsort(
         #include <stdio.h>
         #include <stdlib.h>
 
-        int cmp_asc(const void *p1, const void *p2) {
+        int cmp_asc(const void *p1, const void *p2){
             int a = *(const int*)p1;
             int b = *(const int*)p2;
             return a - b; // น้อยไปมาก
         }
 
-        int cmp_desc(const void *p1, const void *p2) {
+        int cmp_desc(const void *p1, const void *p2){
             int a = *(const int*)p1;
             int b = *(const int*)p2;
             return b - a; // มากไปน้อย (สลับลำดับ)
         }
 
-        int main() {
+        int main(){
             int asc[] = {5, 2, 9, 1, 5, 6};
             int desc[] = {5, 2, 9, 1, 5, 6};
             int n = sizeof(asc)/sizeof(asc[0]);
@@ -471,7 +471,7 @@ void qsort(
 #include <stdio.h>
 #include <math.h>
 
-int main() {
+int main(){
     printf("%.2f\n", fmin(5, 108)); // 5.00
     printf("%.2f\n", pow(2, 10)); // 1024.00
     printf("%.2f\n", sqrt(2)); // 1.41
@@ -494,7 +494,7 @@ int main() {
 #include <stdio.h>
 #include <ctype.h>
 
-int main() {
+int main(){
     char c = 'A';
     if(islower(c)) 
         printf("Lower! ");
@@ -511,9 +511,9 @@ int main() {
 
 * `strlen(s)` หาความยาว string (จะนับจากตัวแรกจนถึง '\0' ไม่ได้นับความยาวของ Array เช่น `char str[5] = "IJK";` จะคืนค่า 3)
 * `strcmp(a, b)` เป็นการเทียบสตริง
-  * หาก a มาก่อน b ตามลำดับพจนานุกรม จะคืนค่าที่น้อยกว่า 0
-  * หาก a เหมือนกับ b (เป็น string เดียวกัน) จะคืนค่า 0
-  * หาก a มาหลัง b ตามลำดับพจนานุกรม จะคืนค่าที่มากกว่า 0
+    * หาก a มาก่อน b ตามลำดับพจนานุกรม จะคืนค่าที่น้อยกว่า 0
+    * หาก a เหมือนกับ b (เป็น string เดียวกัน) จะคืนค่า 0
+    * หาก a มาหลัง b ตามลำดับพจนานุกรม จะคืนค่าที่มากกว่า 0
 * `strcpy(dest, src)` คือการ copy string ของ src ไปใส่ dest เช่น
 
 ```c

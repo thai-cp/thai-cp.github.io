@@ -80,7 +80,7 @@ gdb --version
 
 <div style="margin: 1em 0;">
     <video controls muted loop style="width:100%; border:1px solid #ccc; border-radius:6px;">
-        <source src="../../../assets/vscode.mp4" type="video/mp4" />
+        <source src="../../assets/vscode.mp4" type="video/mp4" />
     เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอนี้
     </video>
 </div>

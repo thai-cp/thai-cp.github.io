@@ -1,2 +1,2 @@
-mkdocs-material
-PyYAML
+zensical==0.1.8
+PyYAML==6.0.5

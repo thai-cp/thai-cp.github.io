@@ -4,7 +4,7 @@ author: Black Cat & Neighborhood's Cat
 level:
 ---
 
-<img src="../../assets/linked_list.jpg" alt="">
+<img src="../assets/linked_list.jpg" alt="">
 
 Linked list คือ ระบบการจัดเก็บข้อมูลรูปแบบหนึ่ง ที่นำข้อมูลมาเรียงต่อกันไปเป็น list ได้อย่างไม่สิ้นสุด ซึ่งจะประกอบด้วย node ที่เป็น struct หลาย ๆ node มาเชื่อมเข้าด้วยกันด้วย pointer ที่อยู่ใน struct แต่ละตัวอีกทีเป็นห่วงโซ่ต่อเนื่องกัน
 
@@ -20,7 +20,7 @@ Linked list คือ ระบบการจัดเก็บข้อมู�
 
 มีขั้นตอนดังนี้
 
-<img src="../../assets/linked_list2.jpg" alt="">
+<img src="../assets/linked_list2.jpg" alt="">
 
 1. สร้าง node ที่จะนำมาต่อกันเป็น list
 
@@ -144,3 +144,12 @@ Linked list คือ ระบบการจัดเก็บข้อมู�
 
     !!! warning "หมายเหตุ"
         - เนื่องจากในตัวอย่าง และ linked list ส่วนมาก จะเป็น linked list ทางเดียว (เนื่องจากการเขียน 2-way linked list นั้นทั้งเพิ่มขั้นตอนและเปลือง memory) ทำให้ head ของ list สำคัญมาก ๆ ในการเข้าถึง node ต่าง ๆ ใน list จึงไม่ควรแก้ไขข้อมูลใน head node หรือย้ายตำแหน่งของ *head โดยไม่มีเหตุจำเป็นที่สมควร
+
+## โจทย์ฝึกฝน (Practice Problems)
+
+- [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+- [Delete the Middle Node](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/)
+- [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)
+- [Reorder List](https://leetcode.com/problems/reorder-list/)
+- [LRU Cache](https://leetcode.com/problems/lru-cache/)
+- [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/)

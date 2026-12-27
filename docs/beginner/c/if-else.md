@@ -9,9 +9,9 @@ level:
 ## โครงสร้างของคำสั่ง `if - else`
 
 ```c
-if (เงื่อนไข 1) {
+if (เงื่อนไข 1){
     // คำสั่งที่จะทำเมื่อเงื่อนไขเป็นจริง
-} else if (เงื่อนไข 2) {
+} else if (เงื่อนไข 2){
     // คำสั่งที่จะทำเมื่อเงื่อนไขเป็นจริง หากเงื่อนไขก่อนหน้านี้ทั้งหมดเป็นเท็จ
 } else {
     // คำสั่งที่จะทำเมื่อเงื่อนไขก่อนหน้านี้ทั้งหมดเป็นเท็จ
@@ -26,7 +26,7 @@ if (เงื่อนไข 1) {
 ## โครงสร้างของคำสั่ง `switch`
 
 ```c
-switch (expression) {
+switch (expression){
     case ค่าที่1:
         // คำสั่งเมื่อ expression มีค่าเท่ากับ ค่าที่1
         break; // ออกจาก switch
@@ -54,7 +54,7 @@ switch (expression) {
     ```c
     #include <stdio.h>
 
-    int main() {
+    int main(){
         int d;
         scanf("%d", &d);
         if(d == 1) printf("Monday");
@@ -72,10 +72,10 @@ switch (expression) {
     ```c
     #include <stdio.h>
 
-    int main() {
+    int main(){
         int d;
         scanf("%d", &d);
-        switch (d) {
+        switch (d){
             case 1: printf("Monday"); break;
             case 2: printf("Tuesday"); break;
             case 3: printf("Wednesday"); break;

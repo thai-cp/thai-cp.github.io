@@ -8,7 +8,7 @@ level:
 
 ## Stack
 
-**Stack** ใน C++ จะถูก include อยู่ใน library `<stack>` ซึ่ง Stack มีการทำงานแบบ "Last In First Out" (LIFO) นั่นคือ ช่องที่เรานำข้อมูลมาใส่ จะเป็นช่องเดียวกันกับทางที่เราดึงข้อมูลออกมา ซึ่งทั้งการเพิ่มข้อมูล การเอาข้อมูลออก และการเรียกข้อมูลตัวแรก จะใช้ Time Complexity เพียง $O(1)$
+**Stack** ใน C++ จะถูก include อยู่ใน library `<stack>` ซึ่ง Stack มีการทำงานแบบ "Last In First Out" (LIFO) นั่นคือ ช่องที่เรานำข้อมูลมาใส่ จะเป็นช่องเดียวกันกับทางที่เราดึงข้อมูลออกมา ซึ่งทั้งการเพิ่มข้อมูล การเอาข้อมูลออก และการเรียกข้อมูลตัวแรก จะใช้ Time Complexity เพียง $\mathcal{O}(1)$
 
 ### Operations
 
@@ -21,7 +21,7 @@ level:
         node* next;
     };
     
-    int main() {
+    int main(){
         node* stack = nullptr;
     }
     ```
@@ -30,7 +30,7 @@ level:
 
     ```cpp
     // นำค่าใหม่ใส่ใน Stack
-    void push(node* &stack, int val) {
+    void push(node* &stack, int val){
         node* newNode = new node();
         newNode->data = val;
         newNode->next = stack;
@@ -42,7 +42,7 @@ level:
 
     ```cpp
     // pop ตัวบนสุดทิ้ง
-    void pop(node* &stack) {
+    void pop(node* &stack){
         if (stack == nullptr) return;
         node* temp = stack;
         stack = stack->next;
@@ -54,8 +54,8 @@ level:
 
     ```cpp
     // เรียกค่าบนสุดใน Stack
-    int top(node* stack) {
-        if (stack == nullptr) {
+    int top(node* stack){
+        if (stack == nullptr){
             cout << "Stack is empty!" << endl;
             return -1;
         }
@@ -67,7 +67,7 @@ level:
 
     ```cpp
     // ตรวจสอบว่า Stack ว่างหรือไม่
-    bool empty(node* stack) {
+    bool empty(node* stack){
         return stack == nullptr;
     }
     ```
@@ -86,7 +86,7 @@ level:
     };
 
     // นำค่าใหม่ใส่ใน Stack
-    void push(node* &stack, int val) {
+    void push(node* &stack, int val){
         node* newNode = new node();
         newNode->data = val;
         newNode->next = stack;
@@ -94,7 +94,7 @@ level:
     }
 
     // pop ตัวบนสุดทิ้ง
-    void pop(node* &stack) {
+    void pop(node* &stack){
         if (stack == nullptr) return;
         node* temp = stack;
         stack = stack->next;
@@ -102,8 +102,8 @@ level:
     }
 
     // เรียกค่าตัวบนสุดใน Stack
-    int top(node* stack) {
-        if (stack == nullptr) {
+    int top(node* stack){
+        if (stack == nullptr){
             cout << "Stack is empty!" << endl;
             return -1;
         }
@@ -111,11 +111,11 @@ level:
     }
 
     // ตรวจสอบว่า Stack ว่างหรือไม่
-    bool empty(node* stack) {
+    bool empty(node* stack){
         return stack == nullptr;
     }
 
-    int main() {
+    int main(){
         node* stack = nullptr;
 
         push(stack, 10);
@@ -123,7 +123,7 @@ level:
         push(stack, 30);
 
         cout << "Stack top: " << top(stack) << endl;
-        cout << "Popped: " << pop(stack) << endl;
+        pop(stack);
         cout << "Stack top after pop: " << top(stack) << endl;
     }
     ```
@@ -138,8 +138,10 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
 
     ```cpp
     #include <stack>
-    
-    int main() {
+
+    using namespace std;
+
+    int main(){
         stack<int> st;
     }
     ```
@@ -167,7 +169,7 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
 - `empty()`: ใช้ในการตรวจสอบว่า Stack ว่างหรือไม่
 
     ```cpp
-    if (st.empty()) {
+    if (st.empty()){
         cout << "Stack is empty!" << endl;
     }
     ```
@@ -186,7 +188,7 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
 
     using namespace std;
 
-    int main() {
+    int main(){
         stack<int> st;
 
         st.push(10);
@@ -200,7 +202,7 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
         cout << "Stack top after pop: " << st.top() << endl;
         cout << "Stack size: " << st.size() << endl;
         
-        if (!st.empty()) {
+        if (!st.empty()){
             cout << "Stack is not empty!" << endl;
         }
 
@@ -208,6 +210,45 @@ C++ มี Stack ที่มีการทำงานเหมือนกั
     }
     ```
 
+## ลองเล่น
+
+ลองใส่ค่าชุดเดียวกันลงทั้ง stack และ queue แล้วกด pop เพื่อเทียบว่าแต่ละตัวนำค่าใดออก
+
+<div class="widget" data-widget="stack-queue"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
+## การประยุกต์ใช้
+
+### ตรวจวงเล็บ
+
+ข้อความ `{[()()]}` มีวงเล็บถูกต้องหรือไม่ อ่านทีละตัว ถ้าเป็นวงเล็บเปิดให้ push ถ้าเป็นวงเล็บปิดต้องคู่กับตัวบนสุดของ stack แล้ว pop เมื่ออ่านจบ stack ต้องว่าง (เลือกโหมด “ตรวจวงเล็บด้วย stack” ใน widget ด้านบนเพื่อดูทีละขั้น)
+
+```cpp
+bool valid(const string& s){
+    stack<char> st;
+    for (char c : s){
+        if (c == '(' || c == '[' || c == '{'){
+            st.push(c);
+        } else {
+            if (st.empty()) return false;
+            char open = st.top();
+            st.pop();
+            if ((c == ')' && open != '(') || (c == ']' && open != '[') ||
+                (c == '}' && open != '{')) return false;
+        }
+    }
+    return st.empty();
+}
+```
+
 ## โจทย์
 
-!unfinished
+- [สามวงเล็บ (threeparen)](https://programming.in.th/tasks/1121)
+- [เติมวงเล็บ](https://programming.in.th/tasks/1169)
+- [มาซู่ (mazu)](https://programming.in.th/tasks/1069)
+- [Nearest Smaller Values](https://cses.fi/problemset/task/1645)
+- [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
+- [Min Stack](https://leetcode.com/problems/min-stack/)
+- [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
+- [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
+- [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+- [CF 5C: Longest Regular Bracket Sequence](https://codeforces.com/problemset/problem/5/C)

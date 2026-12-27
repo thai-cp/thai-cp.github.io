@@ -45,7 +45,7 @@ int age = 20; // ค่าของตัวแปรชื่อ age เป็�
     ```c
     #include <stdio.h>
 
-    int main() {
+    int main(){
         float a = 0.1;
         printf("%.10f", a); // ให้แสดงผลทศนิยม 10 หลักของตัวแปร a
     }

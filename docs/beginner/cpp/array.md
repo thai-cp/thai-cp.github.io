@@ -15,10 +15,10 @@ level:
 
 ```cpp
 int arr[10]; // สร้างชุดข้อมูลเป็นจำนวนเต็ม เก็บ 10 ช่อง (0-9)
-for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
+for (int i = 0; i <= 9; i++){ // วนตั้งแต่ 0-9
     cin >> arr[i]; // รับ Input ตัวที่ i
 }
-for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
+for (int i = 0; i <= 9; i++){ // วนตั้งแต่ 0-9
     cout << arr[i] << ' ';
 }
 ```
@@ -35,7 +35,7 @@ for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
 
     int arr[100]; // ทุกตัวใน Array มีค่าเป็น 0
 
-    int main() {
+    int main(){
         // ...
     }
     ```
@@ -43,7 +43,9 @@ for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
     ```cpp
     #include <iostream>
 
-    int main() {
+    using namespace std;
+
+    int main(){
         int n;
         cin >> n;
         int arr[n];
@@ -60,7 +62,7 @@ for (int i = 0; i <= 9; i++) { // วนตั้งแต่ 0-9
 
 using namespace std;
 
-int main() {
+int main(){
     string sentence = "Hello, "; // ประกาศ string ชื่อ sentence
     string Name; // ประกาศ string ชื่อ Name
     cin >> Name; // รับค่า Name
@@ -79,13 +81,13 @@ int main() {
 
 ```cpp
 int arr[10][10]; // ประกาศตารางขนาด 10 x 10
-for (int i = 0; i <= 9; i++) { // วนตามแต่ละแถว
-    for (int j = 0; j <= 9; j++) { // วนตามแต่ละหลัก
+for (int i = 0; i <= 9; i++){ // วนตามแต่ละแถว
+    for (int j = 0; j <= 9; j++){ // วนตามแต่ละหลัก
         cin >> arr[i][j]; // รับค่าช่องที่ i, j
     }
 }
-for (int i = 0; i <= 9; i++) { // วนตามแต่ละแถว
-    for (int j = 0; j <= 9; j++) { // วนตามแต่ละหลัก
+for (int i = 0; i <= 9; i++){ // วนตามแต่ละแถว
+    for (int j = 0; j <= 9; j++){ // วนตามแต่ละหลัก
         cout << arr[i][j] << ' '; // พิมพ์ค่าออกมา
     }
     cout << '\n'; // ขึ้นบรรทัดใหม่ เมื่อจบแถวนั้นแล้ว
