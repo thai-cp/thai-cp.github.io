@@ -9,7 +9,7 @@
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
       
-        <meta name="author" content="Tossaporn Saengja">
+        <meta name="author" content="Tossaporn Saengja & Pasit Sangprachathanarak">
       
       
         <link rel="canonical" href="https://thai-cp.github.io/dev/dp/knapsack/">
@@ -17,10 +17,10 @@
       
       
       
-        <link rel="prev" href="../intro/">
+        <link rel="prev" href="../grid-dp/">
       
       
-        <link rel="next" href="../lcs/">
+        <link rel="next" href="../knapsack-advanced/">
       
       
         
@@ -2173,6 +2173,33 @@
 
                 
               
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/mst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Minimum Spanning Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
             </ul>
           </nav>
         
@@ -2266,6 +2293,33 @@
                   
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../grid-dp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Grid DP
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
     
   
   
@@ -2326,10 +2380,98 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#01-knapsack" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0/1 Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#array-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ลดเหลือ array 1 มิติ
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#knapsack-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Knapsack 2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unbounded-knapsack" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Unbounded Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subset-sum" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Subset Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        โจทย์
+        นับจำนวนวิธี
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        พอดี กับ ไม่เกิน
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        หาว่าหยิบชิ้นไหนบ้าง
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        เพิ่มเติม
       </span>
     </span>
   </a>
@@ -2345,12 +2487,78 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="โจทย์ฝึกฝน (Practice Problems)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#01-knapsack_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0/1 Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unbounded-knapsack_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Unbounded Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#subset-sum_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Subset Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../knapsack-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Knapsack
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2584,10 +2792,98 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#01-knapsack" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0/1 Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#array-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ลดเหลือ array 1 มิติ
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#knapsack-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Knapsack 2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unbounded-knapsack" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Unbounded Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subset-sum" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Subset Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        โจทย์
+        นับจำนวนวิธี
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        พอดี กับ ไม่เกิน
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        หาว่าหยิบชิ้นไหนบ้าง
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        เพิ่มเติม
       </span>
     </span>
   </a>
@@ -2602,6 +2898,45 @@
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="โจทย์ฝึกฝน (Practice Problems)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#01-knapsack_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0/1 Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unbounded-knapsack_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Unbounded Knapsack
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#subset-sum_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Subset Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2622,13 +2957,14 @@
     <h1 style="margin-bottom: 0.1em; font-weight: bold;">Knapsack</h1>
     
         <p style="margin-top: 0em;">
-            Author: Tossaporn Saengja
+            Author: Tossaporn Saengja & Pasit Sangprachathanarak
         </p>
     
     <hr>
     <p>ควรอ่าน <a href="../intro/">Introduction to DP</a> มาก่อน</p>
-<h2 id="_1"><a href="https://atcoder.jp/contests/dp/tasks/dp_d">โจทย์</a></h2>
-<p>มีของ <span class="arithmatex">\(n\)</span> ชิ้น ชิ้นที่ <span class="arithmatex">\(i\)</span> หนัก <span class="arithmatex">\(w_i\)</span> มีมูลค่า <span class="arithmatex">\(v_i\)</span> ใส่กระเป๋าที่รับน้ำหนักได้ <span class="arithmatex">\(W\)</span> ให้มูลค่ารวมมากที่สุด แต่ละชิ้นเลือกได้ครั้งเดียว จึงเรียกว่า <strong>0/1 knapsack</strong> (ไม่หยิบก็หยิบ)</p>
+<p>โจทย์ knapsack ทุกแบบมีโครงเดียวกัน คือเลือกของโดยที่น้ำหนักรวมต้องไม่เกินความจุ หน้านี้รวมแบบพื้นฐานที่เจอบ่อย ส่วนแบบที่ซับซ้อนขึ้นอยู่ใน <a href="../knapsack-advanced/">Advanced Knapsack</a></p>
+<h2 id="01-knapsack"><a href="https://atcoder.jp/contests/dp/tasks/dp_d">0/1 Knapsack</a></h2>
+<p>มีของ <span class="arithmatex">\(n\)</span> ชิ้น ชิ้นที่ <span class="arithmatex">\(i\)</span> หนัก <span class="arithmatex">\(w_i\)</span> มีมูลค่า <span class="arithmatex">\(v_i\)</span> ใส่กระเป๋าที่รับน้ำหนักได้ <span class="arithmatex">\(W\)</span> ให้มูลค่ารวมมากที่สุด แต่ละชิ้นเลือกได้ครั้งเดียว จึงเรียกว่า <strong>0/1 knapsack</strong> (หยิบหรือไม่หยิบ)</p>
 <p>ตัวอย่าง: กระเป๋ารับได้ <span class="arithmatex">\(W = 6\)</span> มีของ 3 ชิ้น</p>
 <table>
 <thead>
@@ -2716,28 +3052,340 @@
 </tbody>
 </table>
 <p>ช่องสุดท้ายมาจาก <span class="arithmatex">\(\max(40,\ 27 + 25) = 52\)</span> คือหยิบชิ้นที่ 3 แล้วใช้ที่ว่างอีก 3 หน่วยกับชิ้นที่ 2</p>
-<div class="language-cpp highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">dp</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">));</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="o">++</span><span class="p">){</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="p">];</span><span class="w">  </span><span class="c1">// ไม่หยิบชิ้นที่ i</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]){</span><span class="w">          </span><span class="c1">// หยิบชิ้นที่ i</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">            </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">],</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">        </span><span class="p">}</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="p">}</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="p">}</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">n</span><span class="p">][</span><span class="n">W</span><span class="p">];</span>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// w และ v ใช้ index 1..n</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">dp</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">));</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">        </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="p">];</span><span class="w">  </span><span class="c1">// ไม่หยิบชิ้นที่ i</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]){</span><span class="w">          </span><span class="c1">// หยิบชิ้นที่ i</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">            </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">],</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="p">}</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">n</span><span class="p">][</span><span class="n">W</span><span class="p">];</span>
 </span></code></pre></div>
 <p>ตารางมีประมาณ <span class="arithmatex">\(n \times W\)</span> ช่อง แต่ละช่องเทียบแค่สองทาง จึงใช้เวลา <span class="arithmatex">\(\mathcal{O}(nW)\)</span></p>
+<p>มูลค่ารวมอาจเกินขอบเขตของ <code>int</code> เช่นใน EDPC D ที่ของ 100 ชิ้นมีมูลค่าชิ้นละได้ถึง <span class="arithmatex">\(10^{9}\)</span> จึงต้องใช้ <code>long long</code></p>
+<h2 id="array-1">ลดเหลือ array 1 มิติ</h2>
+<p>แถว <code>i</code> อ่านค่าจากแถว <code>i-1</code> แถวเดียว จึงไม่ต้องเก็บทั้งตาราง ใช้ <code>dp[c]</code> แถวเดียวแล้วเขียนทับไปทีละชิ้นได้ memory จะลดจาก <span class="arithmatex">\(\mathcal{O}(nW)\)</span> เหลือ <span class="arithmatex">\(\mathcal{O}(W)\)</span></p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">dp</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">];</span><span class="w"> </span><span class="n">c</span><span class="o">--</span><span class="p">){</span><span class="w">  </span><span class="c1">// ไล่จากมากไปน้อย</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">        </span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="p">],</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">}</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">W</span><span class="p">];</span>
+</span></code></pre></div>
+<p>ลำดับของ loop <code>c</code> สำคัญมาก ตอนคำนวณ <code>dp[c]</code> เราต้องการให้ <code>dp[c - w[i]]</code> ยังเป็นค่า <strong>ก่อน</strong> พิจารณาชิ้นที่ <code>i</code> พอไล่จากมากไปน้อย ช่องทางซ้ายยังไม่ถูกเขียนทับ ของแต่ละชิ้นจึงถูกใช้ได้ครั้งเดียว</p>
+<p>ถ้าไล่จากน้อยไปมาก ดูของชิ้นที่ 2 (หนัก 3 มูลค่า 27) จะได้ <code>dp[3] = 27</code> ก่อน แล้ว <code>dp[6] = dp[3] + 27 = 54</code> เท่ากับหยิบชิ้นเดิมสองครั้ง</p>
+<p>ลองเลือกทิศของ loop ด้านล่าง แล้วดูว่าช่องไหนหยิบของชิ้นเดิมซ้ำ</p>
+<div class="widget" data-widget="knapsack-1d"><noscript>เปิด JavaScript เพื่อใช้งานแบบฝึกโต้ตอบนี้</noscript></div>
+
+<h2 id="knapsack-2"><a href="https://atcoder.jp/contests/dp/tasks/dp_e">Knapsack 2</a></h2>
+<p>โจทย์เดียวกับ 0/1 knapsack แต่ constraint เปลี่ยน</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><span class="arithmatex">\(n\)</span></th>
+<th><span class="arithmatex">\(W\)</span></th>
+<th><span class="arithmatex">\(w_i\)</span></th>
+<th><span class="arithmatex">\(v_i\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knapsack 1 (EDPC D)</td>
+<td><span class="arithmatex">\(\le 100\)</span></td>
+<td><span class="arithmatex">\(\le 10^{5}\)</span></td>
+<td><span class="arithmatex">\(\le W\)</span></td>
+<td><span class="arithmatex">\(\le 10^{9}\)</span></td>
+</tr>
+<tr>
+<td>Knapsack 2 (EDPC E)</td>
+<td><span class="arithmatex">\(\le 100\)</span></td>
+<td><span class="arithmatex">\(\le 10^{9}\)</span></td>
+<td><span class="arithmatex">\(\le W\)</span></td>
+<td><span class="arithmatex">\(\le 10^{3}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>ข้อนี้ <span class="arithmatex">\(nW\)</span> อาจถึง <span class="arithmatex">\(10^{11}\)</span> สร้าง <code>dp[c]</code> ไม่ได้ แต่มูลค่าเล็กมาก มูลค่ารวม <span class="arithmatex">\(V = \sum v_i\)</span> ไม่เกิน <span class="arithmatex">\(100 \times 10^{3} = 10^{5}\)</span> จึงสลับหน้าที่กัน เอา <strong>มูลค่าเป็น index</strong> แล้วเก็บ <strong>น้ำหนักเป็นค่า</strong> ใน array</p>
+<p>จากเดิมที่ถามว่า "น้ำหนักเท่านี้ ได้มูลค่ามากสุดเท่าไร" ก็ถามกลับว่า "อยากได้มูลค่าเท่านี้ ต้องแบกน้ำหนักน้อยสุดเท่าไร" ของที่เบากว่าแต่มูลค่าเท่ากันดีกว่าเสมอ เราจึงเก็บแค่ค่าน้อยสุดพอ</p>
+<ol>
+<li><strong>State</strong>: <code>light[s]</code> = น้ำหนักรวมน้อยที่สุดที่ทำมูลค่า <span class="arithmatex">\(s\)</span> พอดีได้</li>
+<li><strong>Transition</strong>: ไม่หยิบชิ้นที่ <span class="arithmatex">\(i\)</span> ได้ <code>light[s]</code> เดิม หยิบได้ <code>light[s - v_i] + w_i</code> เอาค่าที่น้อยกว่า</li>
+<li><strong>Base case</strong>: <code>light[0] = 0</code> ช่องอื่นเป็น <span class="arithmatex">\(\infty\)</span></li>
+<li><strong>Answer</strong>: <span class="arithmatex">\(s\)</span> ที่มากที่สุดซึ่ง <code>light[s]</code> <span class="arithmatex">\(\le W\)</span></li>
+</ol>
+<p>ตัวอย่าง: <span class="arithmatex">\(W = 10^{9}\)</span> มีของ 3 ชิ้น</p>
+<table>
+<thead>
+<tr>
+<th>ชิ้นที่</th>
+<th>น้ำหนัก</th>
+<th>มูลค่า</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span class="arithmatex">\(6 \times 10^{8}\)</span></td>
+<td>3</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span class="arithmatex">\(5 \times 10^{8}\)</span></td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span class="arithmatex">\(4 \times 10^{8}\)</span></td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>ค่าในตาราง <code>light</code> (หน่วยเป็น <span class="arithmatex">\(10^{8}\)</span>)</p>
+<table>
+<thead>
+<tr>
+<th>ของที่พิจารณาแล้ว</th>
+<th><span class="arithmatex">\(s=0\)</span></th>
+<th><span class="arithmatex">\(1\)</span></th>
+<th><span class="arithmatex">\(2\)</span></th>
+<th><span class="arithmatex">\(3\)</span></th>
+<th><span class="arithmatex">\(4\)</span></th>
+<th><span class="arithmatex">\(5\)</span></th>
+<th><span class="arithmatex">\(6\)</span></th>
+<th><span class="arithmatex">\(7\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ยังไม่มี</td>
+<td>0</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+</tr>
+<tr>
+<td>ชิ้นที่ 1</td>
+<td>0</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td>6</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+</tr>
+<tr>
+<td>ชิ้นที่ 1-2</td>
+<td>0</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td>5</td>
+<td>6</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td>11</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+</tr>
+<tr>
+<td>ชิ้นที่ 1-3</td>
+<td>0</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td>4</td>
+<td>6</td>
+<td>9</td>
+<td>10</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<p>ความจุคือ 10 หน่วย ช่องขวาสุดที่ค่าไม่เกิน 10 คือ <span class="arithmatex">\(s = 5\)</span> (หยิบชิ้นที่ 1 กับ 3) คำตอบจึงเป็น 5</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;bits/stdc++.h&gt;</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(){</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">;</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">W</span><span class="p">;</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">W</span><span class="p">;</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">w</span><span class="p">(</span><span class="n">n</span><span class="p">);</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">v</span><span class="p">(</span><span class="n">n</span><span class="p">);</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">V</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">        </span><span class="n">V</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">dp</span><span class="p">(</span><span class="n">V</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">LLONG_MAX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="w">    </span><span class="n">dp</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">V</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">];</span><span class="w"> </span><span class="n">s</span><span class="o">--</span><span class="p">){</span><span class="w">  </span><span class="c1">// ไล่จากมากไปน้อย เพราะหยิบได้ชิ้นละครั้ง</span>
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="w">            </span><span class="n">dp</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">min</span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">s</span><span class="p">],</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">s</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>
+</span><span id="__span-2-25"><a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">best</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-2-26"><a id="__codelineno-2-26" name="__codelineno-2-26" href="#__codelineno-2-26"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">V</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-2-27"><a id="__codelineno-2-27" name="__codelineno-2-27" href="#__codelineno-2-27"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">W</span><span class="p">)</span><span class="w"> </span><span class="n">best</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">s</span><span class="p">;</span>
+</span><span id="__span-2-28"><a id="__codelineno-2-28" name="__codelineno-2-28" href="#__codelineno-2-28"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-2-29"><a id="__codelineno-2-29" name="__codelineno-2-29" href="#__codelineno-2-29"></a><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">best</span><span class="p">;</span>
+</span><span id="__span-2-30"><a id="__codelineno-2-30" name="__codelineno-2-30" href="#__codelineno-2-30"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Time complexity <span class="arithmatex">\(\mathcal{O}(nV)\)</span> และ memory <span class="arithmatex">\(\mathcal{O}(V)\)</span></p>
+<p>ก่อนเลือก state ให้ดู constraint ว่าตัวไหนเล็ก ถ้า <span class="arithmatex">\(W\)</span> เล็กใช้แบบ Knapsack 1 ถ้ามูลค่ารวมเล็กใช้แบบ Knapsack 2</p>
+<h2 id="unbounded-knapsack"><a href="https://www.geeksforgeeks.org/problems/rod-cutting0840/1">Unbounded Knapsack</a></h2>
+<p>ถ้าของแต่ละแบบหยิบได้ <strong>ไม่จำกัดจำนวนครั้ง</strong> การใช้ชิ้นเดิมซ้ำก็คือสิ่งที่เราต้องการ จึงกลับทิศ loop ให้ไล่จากน้อยไปมาก</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">dp</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">];</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="o">++</span><span class="p">){</span><span class="w">  </span><span class="c1">// ไล่จากน้อยไปมาก</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">        </span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">max</span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="p">],</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">}</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">W</span><span class="p">];</span>
+</span></code></pre></div>
+<p>ของชุดเดียวกับตัวอย่างแรก ถ้าหยิบซ้ำได้คำตอบจะเป็น 54 (ชิ้นที่ 2 สองครั้ง) time complexity ยังเป็น <span class="arithmatex">\(\mathcal{O}(nW)\)</span></p>
+<h2 id="subset-sum">Subset Sum</h2>
+<p>ถ้าโจทย์ถามแค่ว่า "เลือกของให้น้ำหนักรวมเป็น <span class="arithmatex">\(s\)</span> พอดีได้ไหม" ก็ไม่ต้องมีมูลค่า ให้ <code>can[s]</code> เป็น <code>true</code> เมื่อทำผลรวม <span class="arithmatex">\(s\)</span> ได้ โครงเดิมแค่เปลี่ยน <code>max</code> เป็น "หรือ"</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="w"> </span><span class="n">can</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">);</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">can</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">];</span><span class="w"> </span><span class="n">s</span><span class="o">--</span><span class="p">){</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">can</span><span class="p">[</span><span class="n">s</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]])</span><span class="w"> </span><span class="n">can</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">;</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="_1">นับจำนวนวิธี</h2>
+<p>เปลี่ยน <code>max</code> เป็น <strong>บวก</strong> และเริ่มที่ <code>ways[0] = 1</code> เช่น นับจำนวน subset ที่ผลรวมเป็น <span class="arithmatex">\(W\)</span> พอดี</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ways</span><span class="p">(</span><span class="n">W</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">ways</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">];</span><span class="w"> </span><span class="n">s</span><span class="o">--</span><span class="p">){</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">        </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">]])</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="n">MOD</span><span class="p">;</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>เมื่อของใช้ซ้ำได้ ต้องดูด้วยว่าโจทย์ <strong>สนใจลำดับ</strong> ไหม เช่น เหรียญ <span class="arithmatex">\(\{1, 2\}\)</span> ทอน 3 บาท</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">ไม่สนใจลำดับ (2 วิธี)</label><label for="__tabbed_1_2">สนใจลำดับ (3 วิธี)</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><code>1+1+1</code> และ <code>1+2</code> ให้ loop เหรียญอยู่นอก เหรียญแต่ละแบบจะถูกเพิ่มเข้ามาตามลำดับเดียวเสมอ</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">coin</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">coins</span><span class="p">){</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">coin</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">        </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">coin</span><span class="p">])</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="n">MOD</span><span class="p">;</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p><code>1+1+1</code>, <code>1+2</code> และ <code>2+1</code> ให้ loop ผลรวมอยู่นอก ทุกผลรวมจะได้ลองเหรียญสุดท้ายทุกแบบ</p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">s</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">coin</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">coins</span><span class="p">){</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">coin</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">s</span><span class="p">)</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ways</span><span class="p">[</span><span class="n">s</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">coin</span><span class="p">])</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="n">MOD</span><span class="p">;</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<h2 id="_2">พอดี กับ ไม่เกิน</h2>
+<p>ตัวอย่างด้านบนให้ <code>dp</code> เริ่มที่ 0 ทุกช่อง ความหมายคือน้ำหนักรวม <strong>ไม่เกิน</strong> <span class="arithmatex">\(c\)</span> ถ้าโจทย์บังคับให้น้ำหนักรวม <strong>เท่ากับ</strong> <span class="arithmatex">\(c\)</span> พอดี ต้องให้ช่องอื่นนอกจาก <code>dp[0]</code> เริ่มจากค่าที่แปลว่าทำไม่ได้</p>
+<table>
+<thead>
+<tr>
+<th>โจทย์ถาม</th>
+<th><code>dp[0]</code></th>
+<th>ช่องอื่น</th>
+<th>รวมทางเลือกด้วย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>มูลค่ามากสุด น้ำหนักไม่เกิน <span class="arithmatex">\(c\)</span></td>
+<td>0</td>
+<td>0</td>
+<td><code>max</code></td>
+</tr>
+<tr>
+<td>มูลค่ามากสุด น้ำหนัก <span class="arithmatex">\(c\)</span> พอดี</td>
+<td>0</td>
+<td><span class="arithmatex">\(-\infty\)</span></td>
+<td><code>max</code></td>
+</tr>
+<tr>
+<td>จำนวนของน้อยสุด น้ำหนัก <span class="arithmatex">\(c\)</span> พอดี</td>
+<td>0</td>
+<td><span class="arithmatex">\(\infty\)</span></td>
+<td><code>min</code></td>
+</tr>
+<tr>
+<td>ทำน้ำหนัก <span class="arithmatex">\(c\)</span> ได้ไหม</td>
+<td><code>true</code></td>
+<td><code>false</code></td>
+<td>หรือ</td>
+</tr>
+<tr>
+<td>มีกี่วิธี</td>
+<td>1</td>
+<td>0</td>
+<td>บวก</td>
+</tr>
+</tbody>
+</table>
+<p>แถว "จำนวนของน้อยสุด" คือโจทย์ Coin Change ใน <a href="../intro/">Introduction to DP</a></p>
+<h2 id="_3">หาว่าหยิบชิ้นไหนบ้าง</h2>
+<p>ใช้ตาราง 2 มิติแล้วย้อนรอยจากช่องคำตอบ ถ้า <code>dp[i][c]</code> ต่างจาก <code>dp[i-1][c]</code> แปลว่าต้องหยิบชิ้นที่ <code>i</code></p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">chosen</span><span class="p">;</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">W</span><span class="p">;</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">--</span><span class="p">){</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">dp</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="p">]){</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">        </span><span class="n">chosen</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">i</span><span class="p">);</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">        </span><span class="n">c</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">w</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>array 1 มิติย้อนรอยแบบนี้ไม่ได้ เพราะค่าของชิ้นก่อนหน้าถูกเขียนทับไปแล้ว</p>
+<h2 id="_4">เพิ่มเติม</h2>
+<ul>
+<li><a href="https://usaco.guide/gold/knapsack">Knapsack DP</a> (USACO Guide)</li>
+</ul>
 <h2 id="practice-problems">โจทย์ฝึกฝน (Practice Problems)</h2>
+<h3 id="01-knapsack_1">0/1 Knapsack</h3>
 <ul>
 <li><a href="https://atcoder.jp/contests/dp/tasks/dp_d">EDPC D: Knapsack 1</a></li>
-<li><a href="https://leetcode.com/problems/partition-equal-subset-sum/">Subset Sum: Partition Equal Subset Sum</a></li>
-<li><a href="https://leetcode.com/problems/target-sum/">Target Sum</a></li>
 <li><a href="https://atcoder.jp/contests/dp/tasks/dp_e">EDPC E: Knapsack 2</a></li>
-<li><a href="https://cses.fi/problemset/task/1093">Two Sets II</a></li>
-<li><a href="https://oj.uz/problem/view/NOI18_knapsack">NOI 2018 Knapsack</a></li>
 <li><a href="https://cses.fi/problemset/task/1158">Book Shop</a></li>
+<li><a href="https://programming.in.th/tasks/tocpc_woody">Woody</a> (สองเงื่อนไข ดู <a href="../knapsack-advanced/">Advanced Knapsack</a>)</li>
+<li><a href="https://programming.in.th/tasks/toi20_sculpture">ประติมากรรม (TOI20)</a></li>
+</ul>
+<h3 id="unbounded-knapsack_1">Unbounded Knapsack</h3>
+<ul>
+<li><a href="https://www.geeksforgeeks.org/problems/rod-cutting0840/1">Rod Cutting</a></li>
+<li><a href="https://cses.fi/problemset/task/1634">Minimizing Coins</a></li>
+<li><a href="https://leetcode.com/problems/coin-change/">Coin Change</a></li>
+<li><a href="https://cses.fi/problemset/task/1635">Coin Combinations I</a> (สนใจลำดับ)</li>
+<li><a href="https://cses.fi/problemset/task/1636">Coin Combinations II</a> (ไม่สนใจลำดับ)</li>
+<li><a href="https://leetcode.com/problems/coin-change-ii/">Coin Change II</a></li>
+<li><a href="https://programming.in.th/tasks/codecube_120">COI COIN Change</a></li>
+</ul>
+<h3 id="subset-sum_1">Subset Sum</h3>
+<ul>
 <li><a href="https://cses.fi/problemset/task/1745">Money Sums</a></li>
+<li><a href="https://leetcode.com/problems/partition-equal-subset-sum/">Partition Equal Subset Sum</a></li>
+<li><a href="https://leetcode.com/problems/target-sum/">Target Sum</a></li>
+<li><a href="https://cses.fi/problemset/task/1093">Two Sets II</a></li>
+<li><a href="https://programming.in.th/tasks/codecube_048">ร้านสะดวกซื้อ (Convenience Store)</a></li>
+<li><a href="https://programming.in.th/tasks/1150">Pangpu</a></li>
+<li><a href="http://www.usaco.org/index.php?page=viewproblem2&amp;cpid=574">USACO Gold: Fruit Feast</a></li>
+<li><a href="https://codeforces.com/contest/687/problem/C">CF 687C: The Values You Can Make</a></li>
+<li><a href="https://programming.in.th/tasks/codecube_136">New Year Party</a></li>
 </ul>
 
               </article>
@@ -2828,6 +3476,8 @@
         <script src="../../js/widgets/heap.js"></script>
       
         <script src="../../js/widgets/interval-scheduling.js"></script>
+      
+        <script src="../../js/widgets/knapsack-1d.js"></script>
       
         <script src="../../js/widgets/recursion-tree.js"></script>
       

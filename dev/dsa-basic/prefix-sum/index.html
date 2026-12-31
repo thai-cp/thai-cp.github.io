@@ -1778,7 +1778,46 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#prefix-sum-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Prefix Sum 2 มิติ
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Prefix Sum 2 มิติ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        สร้างตาราง
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ตอบคำถาม
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
         โจทย์เพิ่มเติม
@@ -2293,6 +2332,33 @@
 
                 
               
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/mst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Minimum Spanning Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
             </ul>
           </nav>
         
@@ -2386,6 +2452,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../dp/grid-dp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Grid DP
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../dp/knapsack/" class="md-nav__link">
         
   
@@ -2394,6 +2487,33 @@
     
   
   Knapsack
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dp/knapsack-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Knapsack
 
     
   </span>
@@ -2695,7 +2815,46 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#prefix-sum-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Prefix Sum 2 มิติ
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Prefix Sum 2 มิติ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        สร้างตาราง
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ตอบคำถาม
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
         โจทย์เพิ่มเติม
@@ -2744,27 +2903,64 @@
 </span></code></pre></div>
 <h2 id="_2">วิธีการแก้ปัญหา</h2>
 <ol>
-<li>ขั้นตอนแรกสร้างอาเรย์ <code>prefix[]</code> ที่เก็บผลรวมสะสม เพื่อใช้สำหรับตอบคำถาม โดยจะทำการสร้างอะเรย์ขึ้นมาจำนวน <span class="arithmatex">\(n+1\)</span> ช่อง เพื่อเก็บผลรวมของข้อมูลนำเข้าจากตำแหน่งที่ <span class="arithmatex">\(1\)</span> ไปถึงตำแหน่งที่ <span class="arithmatex">\(k\)</span> มีขั้นตอนดังนี้<ul>
+<li>
+<p>ขั้นตอนแรกสร้างอาเรย์ <code>prefix[]</code> ที่เก็บผลรวมสะสม เพื่อใช้สำหรับตอบคำถาม โดยจะทำการสร้างอะเรย์ขึ้นมาจำนวน <span class="arithmatex">\(n+1\)</span> ช่อง เพื่อเก็บผลรวมของข้อมูลนำเข้าจากตำแหน่งที่ <span class="arithmatex">\(1\)</span> ไปถึงตำแหน่งที่ <span class="arithmatex">\(k\)</span> มีขั้นตอนดังนี้</p>
+<ul>
 <li>กำหนด <code>prefix[0] = 0</code></li>
 <li>
 <p>สำหรับ <span class="arithmatex">\(1 \le k \le N\)</span></p>
 <p><span class="arithmatex">\(\text{prefix}[k] = \sum_{i=1}^{k}\text{arr}[i] = \text{prefix}[k-1] + \text{arr}[k]\)</span></p>
 <p>โดยขั้นตอนนี้ สามารถทำได้โดยการนำค่าของผลรวมช่องก่อนหน้า <span class="arithmatex">\(\text{prefix}[k-1]\)</span> มารวมกับ <span class="arithmatex">\(\text{arr}[k]\)</span> ซึ่งขั้นตอนนี้จะใช้เวลา <span class="arithmatex">\(\mathcal{O}(n)\)</span></p>
 </li>
-</ul>
+<li>
+<p>ตัวอย่างข้อมูลนำเข้าดังนี้</p>
 </li>
-</ol>
-<p>### ตัวอย่างข้อมูลนำเข้าดังนี้</p>
-<div class="language-text highlight"><pre><span></span><code>จากค่า arr ดังกล่าว เราสามารถสร้าง Array สำหรับ Prefix Sum ได้ดังนี้
-
-| index   | 0 | 1 | 2 | 3  | 4  | 5  | 6  | 7  | 8  |
-|---------|---|---|---|----|----|----|----|----|----|
-| arr     | 0 | 1 | 4 | 7  | 6  | 3  | 9  | 5  | 2  |
-| prefix  | 0 | 1 | 5 | 12 | 18 | 21 | 30 | 35 | 37 |
-
-เช่น การคำนวน $\text{prefix}[3] = \text{prefix}[2] + \text{arr}[2] = 5 + 7 = 12$
-</code></pre></div>
-<ol>
+</ul>
+<p>จากค่า arr ดังกล่าว เราสามารถสร้าง Array สำหรับ Prefix Sum ได้ดังนี้</p>
+<table>
+<thead>
+<tr>
+<th>index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arr</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>7</td>
+<td>6</td>
+<td>3</td>
+<td>9</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>prefix</td>
+<td>0</td>
+<td>1</td>
+<td>5</td>
+<td>12</td>
+<td>18</td>
+<td>21</td>
+<td>30</td>
+<td>35</td>
+<td>37</td>
+</tr>
+</tbody>
+</table>
+<p>เช่น การคำนวน <span class="arithmatex">\(\text{prefix}[3] = \text{prefix}[2] + \text{arr}[2] = 5 + 7 = 12\)</span></p>
+</li>
 <li>
 <p>เมื่อเราคำนวณออกมาแล้ว เราสามารถอบคำถามผลรวมตั้งแต่ <span class="arithmatex">\(l\)</span> ถึง <span class="arithmatex">\(r\)</span> ได้โดย</p>
 <p><span class="arithmatex">\(\sum_{i=l}^{r}\text{arr}[i] = \text{prefix}[r] - \text{prefix}[l-1]\)</span></p>
@@ -2796,9 +2992,98 @@
 </span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="w">   </span><span class="p">}</span>
 </span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a><span class="p">}</span>
 </span></code></pre></div>
-<h2 id="_4">โจทย์เพิ่มเติม</h2>
+<h2 id="prefix-sum-2">Prefix Sum 2 มิติ</h2>
+<p>ถ้าข้อมูลเป็นตาราง และถามผลรวมของสี่เหลี่ยมตั้งแต่แถว <span class="arithmatex">\(r_1\)</span> ถึง <span class="arithmatex">\(r_2\)</span> คอลัมน์ <span class="arithmatex">\(c_1\)</span> ถึง <span class="arithmatex">\(c_2\)</span> ให้ <code>p[r][c]</code> เป็นผลรวมของสี่เหลี่ยมตั้งแต่มุม <span class="arithmatex">\((1, 1)\)</span> ถึง <span class="arithmatex">\((r, c)\)</span></p>
+<h3 id="_4">สร้างตาราง</h3>
+<p>เอาสี่เหลี่ยมด้านบนบวกด้านซ้าย ส่วนมุมซ้ายบนถูกนับสองครั้งจึงต้องลบออกหนึ่งครั้ง</p>
+<div class="arithmatex">\[
+p[r][c] = a[r][c] + p[r-1][c] + p[r][c-1] - p[r-1][c-1]
+\]</div>
+<h3 id="_5">ตอบคำถาม</h3>
+<p>เอาสี่เหลี่ยมใหญ่ ลบส่วนที่อยู่เหนือและส่วนที่อยู่ซ้าย แล้วบวกมุมที่ถูกลบซ้ำกลับ</p>
+<div class="arithmatex">\[
+\text{sum} = p[r_2][c_2] - p[r_1-1][c_2] - p[r_2][c_1-1] + p[r_1-1][c_1-1]
+\]</div>
+<p>ตัวอย่าง</p>
+<table>
+<thead>
+<tr>
+<th><code>a</code></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th></th>
+<th><code>p</code></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td></td>
+<td>2</td>
+<td>5</td>
+<td>12</td>
+<td>21</td>
+</tr>
+<tr>
+<td>3</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td></td>
+<td>3</td>
+<td>12</td>
+<td>27</td>
+<td>45</td>
+</tr>
+</tbody>
+</table>
+<p>ผลรวมแถว 2 ถึง 3 คอลัมน์ 2 ถึง 3 คือ <span class="arithmatex">\(45 - 6 - 12 + 1 = 28\)</span> ตรงกับ <span class="arithmatex">\(5 + 6 + 8 + 9\)</span></p>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;bits/stdc++.h&gt;</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(){</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="n">q</span><span class="p">;</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">q</span><span class="p">;</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="c1">// แถวและคอลัมน์ที่ 0 เป็น 0 ไว้ จะได้ไม่ต้องเช็คขอบ</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">p</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="p">(</span><span class="n">m</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">));</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">r</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">m</span><span class="p">;</span><span class="w"> </span><span class="n">c</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">            </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">            </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">            </span><span class="n">p</span><span class="p">[</span><span class="n">r</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r</span><span class="p">][</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span>
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">q</span><span class="o">--</span><span class="p">){</span>
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">r1</span><span class="p">,</span><span class="w"> </span><span class="n">c1</span><span class="p">,</span><span class="w"> </span><span class="n">r2</span><span class="p">,</span><span class="w"> </span><span class="n">c2</span><span class="p">;</span>
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">r1</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">c1</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">r2</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">c2</span><span class="p">;</span>
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r2</span><span class="p">][</span><span class="n">c2</span><span class="p">]</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c2</span><span class="p">]</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r2</span><span class="p">][</span><span class="n">c1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">p</span><span class="p">[</span><span class="n">r1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">][</span><span class="n">c1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"</span><span class="se">\n</span><span class="s">"</span><span class="p">;</span>
+</span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>สร้างตารางใช้ <span class="arithmatex">\(\mathcal{O}(nm)\)</span> หลังจากนั้นตอบได้คำถามละ <span class="arithmatex">\(\mathcal{O}(1)\)</span></p>
+<h2 id="_6">โจทย์เพิ่มเติม</h2>
 <ul>
 <li><a href="https://cses.fi/problemset/task/1646">Static Range Sum Queries</a></li>
+<li><a href="https://programming.in.th/tasks/1024">Factory</a></li>
+<li><a href="https://programming.in.th/tasks/1077">กุญแจ (2 มิติ)</a></li>
 <li><a href="https://cses.fi/problemset/task/1652">Forest Queries (2 มิติ)</a></li>
 <li><a href="https://codeforces.com/problemset/problem/295/A">CF 295A: Greg and Array (difference array)</a></li>
 <li><a href="https://cses.fi/problemset/task/1662">Subarray Divisibility</a></li>
@@ -2894,6 +3179,8 @@
         <script src="../../js/widgets/heap.js"></script>
       
         <script src="../../js/widgets/interval-scheduling.js"></script>
+      
+        <script src="../../js/widgets/knapsack-1d.js"></script>
       
         <script src="../../js/widgets/recursion-tree.js"></script>
       

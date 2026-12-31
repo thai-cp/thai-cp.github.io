@@ -2287,6 +2287,33 @@
 
                 
               
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/mst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Minimum Spanning Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
             </ul>
           </nav>
         
@@ -2380,6 +2407,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../dp/grid-dp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Grid DP
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../dp/knapsack/" class="md-nav__link">
         
   
@@ -2388,6 +2442,33 @@
     
   
   Knapsack
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dp/knapsack-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Knapsack
 
     
   </span>
@@ -2723,9 +2804,9 @@
 <figcaption>Hash table แบบ chaining: key ที่ได้ช่องเดียวกันถูกเก็บต่อกันเป็น list</figcaption>
 </figure>
 <p>การหาช่องมีสองขั้นตอน</p>
-<div class="language-text highlight"><pre><span></span><code>hash  = hash_function(key)    // แปลง key เป็นจำนวนเต็ม
-index = hash % array_size     // จำกัดให้อยู่ในช่วง 0 ถึง array_size - 1
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>hash  = hash_function(key)    // แปลง key เป็นจำนวนเต็ม
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>index = hash % array_size     // จำกัดให้อยู่ในช่วง 0 ถึง array_size - 1
+</span></code></pre></div>
 <p>hash function ที่ดีต้องมีสองคุณสมบัติ</p>
 <ul>
 <li><strong>Deterministic</strong>: key เดิมต้องได้ค่าเดิมทุกครั้ง ไม่เช่นนั้นจะหาข้อมูลที่เคยเก็บไว้ไม่เจอ (จึงสุ่มค่าใหม่ทุกครั้งที่เรียกไม่ได้)</li>
@@ -2733,8 +2814,8 @@ index = hash % array_size     // จำกัดให้อยู่ในช�
 </ul>
 <h2 id="_2">แปลงข้อความเป็นตัวเลข</h2>
 <p>วิธีที่นิยมคือ <strong>polynomial hashing</strong> เลือกค่าคงที่ <span class="arithmatex">\(A\)</span> กับจำนวนช่อง <span class="arithmatex">\(B\)</span> แล้วอ่านข้อความทีละตัวอักษร</p>
-<div class="language-text highlight"><pre><span></span><code>ค่าใหม่ = (ค่าเดิม * A + รหัส ASCII ของตัวอักษร) % B
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>ค่าใหม่ = (ค่าเดิม * A + รหัส ASCII ของตัวอักษร) % B
+</span></code></pre></div>
 <p>ตัวอย่าง: คำว่า <code>ALLEY</code> เมื่อ <span class="arithmatex">\(A = 3\)</span> และ <span class="arithmatex">\(B = 97\)</span> เริ่มจากค่า 0</p>
 <table>
 <thead>
@@ -2807,8 +2888,8 @@ index = hash % array_size     // จำกัดให้อยู่ในช�
 </span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>ได้ output แบบนี้</p>
-<div class="language-text highlight"><pre><span></span><code>Hash value of ALLEY is 52
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Hash value of ALLEY is 52
+</span></code></pre></div>
 <h2 id="collision">Collision</h2>
 <p>บางครั้ง key สองตัวก็ได้ช่องเดียวกัน เรียกว่า <strong>collision</strong> เช่น ถ้าตารางมี 7 ช่องและใช้ <code>key % 7</code> ทั้ง 7 และ 14 จะได้ช่อง 0 เหมือนกัน</p>
 <p>แล้วจะเก็บทั้งสองตัวอย่างไร มีสองวิธีหลัก</p>
@@ -2924,6 +3005,8 @@ index = hash % array_size     // จำกัดให้อยู่ในช�
         <script src="../../js/widgets/heap.js"></script>
       
         <script src="../../js/widgets/interval-scheduling.js"></script>
+      
+        <script src="../../js/widgets/knapsack-1d.js"></script>
       
         <script src="../../js/widgets/recursion-tree.js"></script>
       

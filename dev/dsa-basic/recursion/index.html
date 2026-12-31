@@ -2315,6 +2315,33 @@
 
                 
               
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/mst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Minimum Spanning Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
             </ul>
           </nav>
         
@@ -2408,6 +2435,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../dp/grid-dp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Grid DP
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../dp/knapsack/" class="md-nav__link">
         
   
@@ -2416,6 +2470,33 @@
     
   
   Knapsack
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dp/knapsack-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Knapsack
 
     
   </span>
@@ -2802,12 +2883,12 @@ n \times (n - 1)! &amp; \text{ otherwise}
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>ลำดับการทำงานของ <code>factorial(4)</code> จะลงไปจนถึง base case ก่อน แล้วค่อยคูณกลับขึ้นมา</p>
-<div class="language-text highlight"><pre><span></span><code>factorial(4) = 4 * factorial(3)
-             = 4 * (3 * factorial(2))
-             = 4 * (3 * (2 * factorial(1)))
-             = 4 * (3 * (2 * 1))
-             = 24
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>factorial(4) = 4 * factorial(3)
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>             = 4 * (3 * factorial(2))
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>             = 4 * (3 * (2 * factorial(1)))
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>             = 4 * (3 * (2 * 1))
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>             = 24
+</span></code></pre></div>
 <p>ระหว่างนั้น call stack ลึกสุด 4 ชั้น: <code>factorial(4) → factorial(3) → factorial(2) → factorial(1)</code></p>
 <p>ระวัง: factorial โตเร็วมาก <code>int</code> เก็บได้ถึงแค่ <span class="arithmatex">\(12!\)</span> และ <code>long long</code> เก็บได้ถึง <span class="arithmatex">\(20!\)</span> โจทย์จึงมักให้ตอบเป็นเศษจากการหารด้วย <span class="arithmatex">\(10^{9} + 7\)</span></p>
 <h2 id="fibonacci">Fibonacci</h2>
@@ -2887,18 +2968,18 @@ f(n - 1) + f(n - 2) &amp; \text{ otherwise}
 </span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(){</span><span class="w"> </span><span class="n">gen</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 <p>ผลลัพธ์มี <span class="arithmatex">\(3^{3} = 27\)</span> บรรทัด</p>
-<div class="language-text highlight"><pre><span></span><code>0 0 0
-0 0 1
-...
-2 2 2
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>0 0 0
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>0 0 1
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>...
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>2 2 2
+</span></code></pre></div>
 <h3 id="base-case">ไม่มี base case หรือปัญหาไม่เล็กลง</h3>
 <p>ฟังก์ชันจะเรียกตัวเองไม่รู้จบจน call stack เต็ม (stack overflow)</p>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kt">int</span><span class="w"> </span><span class="nf">factorial</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">){</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">factorial</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="p">}</span><span class="w">  </span><span class="c1">// ไม่มี base case</span>
 </span></code></pre></div>
 <p>จะเกิด error เช่น</p>
-<div class="language-text highlight"><pre><span></span><code>"./a.out" terminated by signal SIGSEGV (Address boundary error)
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>"./a.out" terminated by signal SIGSEGV (Address boundary error)
+</span></code></pre></div>
 <p>ถึงโค้ดจะถูก แต่ถ้าเรียกซ้อนกันหลักแสนถึงล้านชั้นก็อาจ stack overflow ได้ กรณีนี้ให้เปลี่ยนไปใช้ loop</p>
 <h2 id="_2">โจทย์แนะนำ</h2>
 <ul>
@@ -3033,6 +3114,8 @@ f(n - 1) + f(n - 2) &amp; \text{ otherwise}
         <script src="../../js/widgets/heap.js"></script>
       
         <script src="../../js/widgets/interval-scheduling.js"></script>
+      
+        <script src="../../js/widgets/knapsack-1d.js"></script>
       
         <script src="../../js/widgets/recursion-tree.js"></script>
       
