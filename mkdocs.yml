@@ -63,7 +63,9 @@ nav:
       - Shortest Path: graph/shortest-path.md
   - Dynamic Programming:
       - Introduction to DP: dp/intro.md
+      - Grid DP: dp/grid-dp.md
       - Knapsack: dp/knapsack.md
+      - Advanced Knapsack: dp/knapsack-advanced.md
       - LCS: dp/lcs.md
       - LIS: dp/lis.md
       - Interval DP: dp/interval.md
@@ -170,6 +172,7 @@ extra_javascript:
   - js/widgets/hash-table.js
   - js/widgets/heap.js
   - js/widgets/interval-scheduling.js
+  - js/widgets/knapsack-1d.js
   - js/widgets/recursion-tree.js
   - js/widgets/stack-queue.js
   - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js

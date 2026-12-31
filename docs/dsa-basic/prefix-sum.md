@@ -83,9 +83,67 @@ int main(){
 }
 ```
 
+## Prefix Sum 2 มิติ
+
+ถ้าข้อมูลเป็นตาราง และถามผลรวมของสี่เหลี่ยมตั้งแต่แถว $r_1$ ถึง $r_2$ คอลัมน์ $c_1$ ถึง $c_2$ ให้ `p[r][c]` เป็นผลรวมของสี่เหลี่ยมตั้งแต่มุม $(1, 1)$ ถึง $(r, c)$
+
+### สร้างตาราง
+
+เอาสี่เหลี่ยมด้านบนบวกด้านซ้าย ส่วนมุมซ้ายบนถูกนับสองครั้งจึงต้องลบออกหนึ่งครั้ง
+
+$$
+p[r][c] = a[r][c] + p[r-1][c] + p[r][c-1] - p[r-1][c-1]
+$$
+
+### ตอบคำถาม
+
+เอาสี่เหลี่ยมใหญ่ ลบส่วนที่อยู่เหนือและส่วนที่อยู่ซ้าย แล้วบวกมุมที่ถูกลบซ้ำกลับ
+
+$$
+\text{sum} = p[r_2][c_2] - p[r_1-1][c_2] - p[r_2][c_1-1] + p[r_1-1][c_1-1]
+$$
+
+ตัวอย่าง
+
+| `a` | 1 | 2 | 3 | | `p` | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 2 | 3 | | 1 | 1 | 3 | 6 |
+| 2 | 4 | 5 | 6 | | 2 | 5 | 12 | 21 |
+| 3 | 7 | 8 | 9 | | 3 | 12 | 27 | 45 |
+
+ผลรวมแถว 2 ถึง 3 คอลัมน์ 2 ถึง 3 คือ $45 - 6 - 12 + 1 = 28$ ตรงกับ $5 + 6 + 8 + 9$
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n, m, q;
+    cin >> n >> m >> q;
+    // แถวและคอลัมน์ที่ 0 เป็น 0 ไว้ จะได้ไม่ต้องเช็คขอบ
+    vector<vector<long long>> p(n + 1, vector<long long>(m + 1, 0));
+    for (int r = 1; r <= n; r++){
+        for (int c = 1; c <= m; c++){
+            long long x;
+            cin >> x;
+            p[r][c] = x + p[r - 1][c] + p[r][c - 1] - p[r - 1][c - 1];
+        }
+    }
+    while (q--){
+        int r1, c1, r2, c2;
+        cin >> r1 >> c1 >> r2 >> c2;
+        cout << p[r2][c2] - p[r1 - 1][c2] - p[r2][c1 - 1] + p[r1 - 1][c1 - 1] << "\n";
+    }
+}
+```
+
+สร้างตารางใช้ $\mathcal{O}(nm)$ หลังจากนั้นตอบได้คำถามละ $\mathcal{O}(1)$
+
 ## โจทย์เพิ่มเติม
 
 - [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
+- [Factory](https://programming.in.th/tasks/1024)
+- [กุญแจ (2 มิติ)](https://programming.in.th/tasks/1077)
 - [Forest Queries (2 มิติ)](https://cses.fi/problemset/task/1652)
 - [CF 295A: Greg and Array (difference array)](https://codeforces.com/problemset/problem/295/A)
 - [Subarray Divisibility](https://cses.fi/problemset/task/1662)

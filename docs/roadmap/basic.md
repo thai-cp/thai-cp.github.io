@@ -77,7 +77,9 @@ title: พื้นฐาน (Basic)
 ## Dynamic Programming
 
 - [Introduction to DP](../dp/intro.md)
+- [Grid DP](../dp/grid-dp.md)
 - [Knapsack](../dp/knapsack.md)
+- [Advanced Knapsack](../dp/knapsack-advanced.md)
 - [Longest Common Subsequence (LCS)](../dp/lcs.md)
 - [Longest Increasing Subsequence (LIS)](../dp/lis.md)
 - [Interval DP](../dp/interval.md)
