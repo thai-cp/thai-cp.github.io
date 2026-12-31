@@ -73,6 +73,7 @@ title: พื้นฐาน (Basic)
 - [Binary Search Tree](../graph/binary-search-tree.md)
 - [Disjoint Set Union](../graph/dsu.md)
 - [Shortest Path](../graph/shortest-path.md)
+- [Minimum Spanning Tree](../graph/mst.md)
 
 ## Dynamic Programming
 
